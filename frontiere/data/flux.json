@@ -1,5 +1,26 @@
 [
   {
+    "id": "nber-https-www-nber-org-papers-w36056-fromrss",
+    "titre": "Chips & Tokens at the Fault Lines: Two Stacks in One Fragmenting World",
+    "url": "https://www.nber.org/papers/w36056#fromrss",
+    "source": "NBER, nouveaux working papers",
+    "type": "papier",
+    "date_publication": "2026-11-28",
+    "resume_fr": "Les États-Unis et la Chine ont chacun construit la capacité d'infliger des dommages économiques graves à l'autre, ce qui crée une vulnérabilité mutuelle contraignant désormais les deux puissances et empêchant un découplage économique supplémentaire, selon une analyse des appels de résultats d'entreprises mondiaux et des deux piliers que sont l'économie réelle des semi-conducteurs et des terres rares d'une part, et la finance numérique dominée par le dollar d'autre part. L'auteur soutient que la finance numérique pourrait basculer cet équilibre fragile dans l'un ou l'autre sens, tandis que les deux pays maintiennent des politiques internes contradictoires, les États-Unis fermant leur porte au commerce tout en gardant un compte financier ouvert et la Chine faisant l'inverse, des configurations jugées insoutenables à long terme.",
+    "angle_eco": "La vulnérabilité économique mutuelle entre les États-Unis et la Chine, qui s'étend à travers les chaînes de valeur des semiconducteurs et des terres rares ainsi que les systèmes de finance numérique, contraint désormais les deux puissances et empêche un découplage économique supplémentaire, bien que l'évolution de la finance numérique et les incohérences des politiques internes de chaque pays risquent de déstabiliser cet équilibre précaire.",
+    "themes": [
+      "llm",
+      "macro-finance"
+    ],
+    "score": 3,
+    "nb_eco": 3,
+    "nb_ia": 1,
+    "auteurs": "Fabio Natalucci, Alessandro Rebucci",
+    "signal": false,
+    "llm": "claude-haiku-4-5",
+    "angle_eco_en": "Mutual economic vulnerability between the United States and China across computing, semiconductors, rare earths, and financial systems constrains both sides from pursuing further economic decoupling while creating internal policy inconsistencies that threaten the stability of this equilibrium."
+  },
+  {
     "id": "arxiv-2611.34234v1",
     "titre": "AI, Automation, and Fiscal Pressure",
     "url": "https://arxiv.org/abs/2611.34234v1",
@@ -44,6 +65,28 @@
     "llm": "claude-haiku-4-5",
     "resume_en": "A pre-registered survey experiment with 1,435 German firm managers found that complex tasks requiring professional judgment reduce firms' willingness to substitute entry-level workers with AI by 0.54 points on a five-point scale compared to standardized tasks, while increasing the perceived importance of human oversight by 0.15 points. Managers expect AI availability to reduce hiring of both entry-level and experienced workers, though the reduction is significantly larger for entry-level positions.",
     "angle_eco_en": "Firms' propensity to substitute entry-level workers with AI tools decreases when tasks require professional judgement, contextual knowledge, and independent problem-solving rather than being well-structured and standardised."
+  },
+  {
+    "id": "arxiv-2611.34799v1",
+    "titre": "Split-RL: Local Conflict Resolution in Reinforcement Learning",
+    "url": "https://arxiv.org/abs/2611.34799v1",
+    "source": "arXiv cs.LG / cs.CL / stat.ML (filtre economie)",
+    "type": "papier",
+    "date_publication": "2026-11-25",
+    "resume_fr": "Les auteurs introduisent Split-RL, un algorithme basé sur les arbres de gradient boosting qui utilise des étiquettes de guidance pour isoler localement les signaux contradictoires dans l'apprentissage par renforcement, là où les réseaux de neurones standards ne disposent pas du mécanisme structurel nécessaire. Split-RL intègre ces étiquettes dans la construction des arbres en routant les mises à jour vers des régions disjointes de l'espace d'état, et démontre théoriquement comment cette approche prévient l'interférence des signaux dans les contextes d'apprentissage par renforcement contraint et hors ligne avec des ensembles de données mixtes.",
+    "angle_eco": "L'apprentissage par renforcement fait face à un défi majeur lorsque des objectifs contradictoires sont localisés dans l'espace et le temps, comme lorsqu'un robot doit arbitrer entre la vitesse en zone dégagée et la précision en espace confiné, ce que les réseaux de neurones ne peuvent pas résoudre efficacement car leurs paramètres partagent les retours de tous les objectifs.",
+    "themes": [
+      "politique-publique",
+      "donnees"
+    ],
+    "score": 4,
+    "nb_eco": 2,
+    "nb_ia": 2,
+    "auteurs": "Benjamin Fuhrer, Chen Tessler, Gal Dalal",
+    "signal": false,
+    "llm": "claude-haiku-4-5",
+    "resume_en": "Split-RL is a Gradient Boosting Trees algorithm that uses guidance labels to locally isolate conflicting reinforcement learning signals by routing updates into disjoint state-space regions, addressing limitations of standard neural networks whose shared parameters cannot partition feedback by objective. The method demonstrates consistent improvements over existing approaches in constrained and offline reinforcement learning tasks with spatially, temporally, or rarely localized conflicting objectives.",
+    "angle_eco_en": "Reinforcement learning policies trained on spatially and temporally localized contradictory objectives suffer from gradient signal interference when standard neural networks aggregate feedback from conflicting sources before propagating it through their shared parameters."
   },
   {
     "id": "arxiv-2611.33050v1",
@@ -109,6 +152,29 @@
     "signal": false,
     "llm": "gemini-3.6-flash",
     "angle_eco_en": "Endogenous automation of the production of goods and ideas can drive explosive economic growth, but tasks that remain performed by labor act as weak links that slow this acceleration."
+  },
+  {
+    "id": "arxiv-2611.31613v1",
+    "titre": "Training decision models for simulating human respondents",
+    "url": "https://arxiv.org/abs/2611.31613v1",
+    "source": "arXiv econ.EM / econ.GN",
+    "type": "papier",
+    "date_publication": "2026-11-23",
+    "resume_fr": "Des chercheurs entraînent des modèles de décision (architectures Système Un) sur des données microéconomiques de choix individuels historiques par maximum de vraisemblance conditionnelle, afin de réduire les biais des données de choix synthétiques générées par les grands modèles de langage utilisés comme répondants dans les études de marché et les expériences aléatoires. L'entraînement sur deux expériences de choix discret abaisse l'erreur d'effet de traitement de 22 à 89 pour cent sur quatre études retenues dans de nouveaux domaines, et un petit modèle entraîné surpasse un modèle généraliste beaucoup plus volumineux sur trois des quatre études.",
+    "angle_eco": "L'entraînement de modèles de décision sur des données de choix microéconomiques historiques réduit les biais des modèles de langage utilisés comme répondants synthétiques dans l'analyse conjointe et les expériences aléatoires, en fournissant un point de départ plus robuste pour l'inférence économétrique que les modèles génériques non entraînés.",
+    "themes": [
+      "llm",
+      "donnees"
+    ],
+    "score": 6,
+    "nb_eco": 3,
+    "nb_ia": 2,
+    "auteurs": "Davood Wadi, Yu Ma",
+    "signal": true,
+    "llm": "claude-haiku-4-5",
+    "resume_en": "Researchers trained decision models on historical choice microdata using conditional maximum likelihood to improve the accuracy of synthetic respondents generated by large language models for market research and experiments. Across multiple model scales and held-out studies in new domains, choice-trained models reduced treatment-effect error by 22% to 89% compared to off-the-shelf models, with smaller trained models outperforming much larger untrained alternatives on most studies.",
+    "angle_eco_en": "Off-the-shelf large language models produce biased synthetic choice data that distorts econometric estimates of treatment effects in market research and experiments, a problem that training decision models on historical choice microdata can substantially mitigate.",
+    "deja_signal": true
   },
   {
     "id": "arxiv-2611.23354v1",
@@ -2108,28 +2174,5 @@
     "llm": "gemini-3.6-flash",
     "resume_en": "Evaluating nine foundation model variants across electricity markets in Germany, Poland, and Spain from 2021 to 2025, a study shows that only TabPFN models consistently outperform state-of-the-art market-specific benchmarks in statistical forecasting accuracy. However, foundation models cannot universally replace market-specific models because their economic value in battery storage arbitrage depends on risk tolerance, with a distributional deep neural network benchmark generating higher profits under lower risk preferences.",
     "angle_eco_en": "The divergence between statistical forecasting accuracy in zero-shot foundation models and actual profitability in battery storage arbitrage demonstrates that statistical dominance does not guarantee economic superiority across different risk tolerances and decision strategies."
-  },
-  {
-    "id": "voxeu--exposure-predicting-ai-adoption-based-comparative-advantage",
-    "titre": "Beyond exposure: Predicting AI adoption based on comparative advantage",
-    "url": "https://cepr.org/voxeu/columns/beyond-exposure-predicting-ai-adoption-based-comparative-advantage",
-    "source": "VoxEU / CEPR",
-    "type": "article",
-    "date_publication": "2026-08-29",
-    "resume_fr": "Les prédictions sur l'impact de l'intelligence artificielle sur le marché du travail se fondent généralement sur les capacités technologiques mesurées par l'exposition des métiers à l'IA, mais l'adoption dépend aussi de la rentabilité relative de l'IA par rapport au travail humain. À partir de données représentatives sur les travailleurs allemands, l'auteur montre que l'avantage comparatif est un bien meilleur prédicteur de l'adoption de l'IA que l'avantage absolu fondé sur l'exposition seule.",
-    "angle_eco": "L'adoption de l'intelligence artificielle dépend non seulement de l'exposition technologique des métiers mais aussi de l'avantage comparatif de l'IA par rapport au travail humain.",
-    "themes": [
-      "prevision",
-      "travail-emploi",
-      "donnees"
-    ],
-    "score": 3,
-    "nb_eco": 3,
-    "nb_ia": 1,
-    "auteurs": "Ilse Lindenlaub, Ryungha Oh, Maria Alejandra Rodriguez, Laura Veldkamp",
-    "signal": false,
-    "llm": "claude-haiku-4-5",
-    "resume_en": "Predictions of artificial intelligence's workplace impact typically rely on occupational exposure to the technology, but analysis of German worker data demonstrates that adoption decisions also depend on the relative cost-effectiveness of AI compared to human labour. Comparative advantage proves to be a substantially stronger predictor of AI adoption than absolute advantage measured by exposure alone.",
-    "angle_eco_en": "Comparative advantage in the relative productivity of artificial intelligence versus human labour predicts occupational adoption of AI technology better than exposure measures based solely on what the technology can accomplish."
   }
 ]

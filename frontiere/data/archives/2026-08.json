@@ -164,6 +164,29 @@
     "signal": false
   },
   {
+    "id": "voxeu--exposure-predicting-ai-adoption-based-comparative-advantage",
+    "titre": "Beyond exposure: Predicting AI adoption based on comparative advantage",
+    "url": "https://cepr.org/voxeu/columns/beyond-exposure-predicting-ai-adoption-based-comparative-advantage",
+    "source": "VoxEU / CEPR",
+    "type": "article",
+    "date_publication": "2026-08-29",
+    "resume_fr": "Les prédictions sur l'impact de l'intelligence artificielle sur le marché du travail se fondent généralement sur les capacités technologiques mesurées par l'exposition des métiers à l'IA, mais l'adoption dépend aussi de la rentabilité relative de l'IA par rapport au travail humain. À partir de données représentatives sur les travailleurs allemands, l'auteur montre que l'avantage comparatif est un bien meilleur prédicteur de l'adoption de l'IA que l'avantage absolu fondé sur l'exposition seule.",
+    "angle_eco": "L'adoption de l'intelligence artificielle dépend non seulement de l'exposition technologique des métiers mais aussi de l'avantage comparatif de l'IA par rapport au travail humain.",
+    "themes": [
+      "prevision",
+      "travail-emploi",
+      "donnees"
+    ],
+    "score": 3,
+    "nb_eco": 3,
+    "nb_ia": 1,
+    "auteurs": "Ilse Lindenlaub, Ryungha Oh, Maria Alejandra Rodriguez, Laura Veldkamp",
+    "signal": false,
+    "llm": "claude-haiku-4-5",
+    "resume_en": "Predictions of artificial intelligence's workplace impact typically rely on occupational exposure to the technology, but analysis of German worker data demonstrates that adoption decisions also depend on the relative cost-effectiveness of AI compared to human labour. Comparative advantage proves to be a substantially stronger predictor of AI adoption than absolute advantage measured by exposure alone.",
+    "angle_eco_en": "Comparative advantage in the relative productivity of artificial intelligence versus human labour predicts occupational adoption of AI technology better than exposure measures based solely on what the technology can accomplish."
+  },
+  {
     "id": "arxiv-2608.28115v1",
     "titre": "Causal Non-causal State Space Models and the Modelling of Financial Bubbles",
     "url": "https://arxiv.org/abs/2608.28115v1",

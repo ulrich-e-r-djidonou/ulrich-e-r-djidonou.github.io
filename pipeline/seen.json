@@ -7962,5 +7962,17 @@
   "voxeu--eu-economic-outlook-weathering-shock-eroding-fiscal-buffers": {
     "score": 0,
     "traite": true
+  },
+  "arxiv-2611.31613v1": {
+    "score": 6,
+    "traite": true
+  },
+  "arxiv-2611.34799v1": {
+    "score": 4,
+    "traite": true
+  },
+  "nber-https-www-nber-org-papers-w36056-fromrss": {
+    "score": 3,
+    "traite": true
   }
 }
