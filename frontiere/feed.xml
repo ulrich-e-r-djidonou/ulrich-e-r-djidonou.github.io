@@ -6,6 +6,34 @@
     <description>Veille automatisee IA, economie et machine learning, selon des criteres thematiques definis par un economiste.</description>
     <language>fr-ca</language>
     <item>
+      <title>An Introduction to Double/Debiased Machine Learning</title>
+      <link>https://doi.org/10.1257/jel.20261758</link>
+      <guid isPermaLink="false">aea-10-1257-jel-20261758</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Le double/debiased machine learning (DML) constitue une approche générale d'inférence sur un paramètre cible en présence de fonctions de nuisance, telles que les variables de confusion ou les instruments. En atténuant deux biais liés à l'estimation de ces fonctions, cette méthode permet d'employer des algorithmes d'apprentissage automatique flexibles sur des données non tabulaires, ce que l'article illustre par des simulations, des exemples empiriques et des recommandations pratiques.</description>
+    </item>
+    <item>
+      <title>Using Machine Learning to Generate, Clarify, and Improve Economic Models</title>
+      <link>https://doi.org/10.1257/jel.20261783</link>
+      <guid isPermaLink="false">aea-10-1257-jel-20261783</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Cet article examine la manière dont l'apprentissage automatique et les méthodes computationnelles améliorent la modélisation économique, notamment en évaluant la distance aux limites prédictives, en testant les faiblesses théoriques, en créant des modèles hybrides et en utilisant de grands modèles de langage pour simuler des réponses humaines ou générer des hypothèses. Malgré le potentiel de ces outils pour déceler des structures omises par les modèles standards, la transformation de ces intuitions algorithmiques en une compréhension économique interprétable nécessite toujours le jugement humain.</description>
+    </item>
+    <item>
+      <title>Algorithms for Predictive Analytics: Communication, Privacy and Weights</title>
+      <link>https://www.nber.org/papers/w36078#fromrss</link>
+      <guid isPermaLink="false">nber-https-www-nber-org-papers-w36078-fromrss</guid>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+      <description>Les auteurs proposent les poids de prédiction, une mesure transparente évaluant la contribution de chaque observation du jeu d'entraînement à la génération d'une prédiction pour des méthodes économétriques et d'apprentissage automatique. En utilisant des données de l'industrie cinématographique et du marché immobilier, l'étude montre que ces poids permettent de comprendre l'extraction d'information par les algorithmes et d'évaluer leur crédibilité sans en dévoiler les détails techniques complexes.</description>
+    </item>
+    <item>
+      <title>What Would Jeeves Do? Inflation Expectations, AI Advice, and Household Spending</title>
+      <link>https://www.nber.org/papers/w36084#fromrss</link>
+      <guid isPermaLink="false">nber-https-www-nber-org-papers-w36084-fromrss</guid>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+      <description>À partir d'une expérience contrôlée randomisée, cette étude montre que les conseils d'une intelligence artificielle générative incitent généralement les ménages à réduire leurs dépenses, modifiant ainsi la façon dont leurs anticipations d'inflation se traduisent en achats prévus et réels. Toutefois, ces échanges laissent l'incertitude et la compréhension des concepts économiques largement inchangées, ce qui suggère que les ménages peuvent anticiper la hausse des prix sans savoir quelle décision adopter sans aide.</description>
+    </item>
+    <item>
       <title>Chips &amp; Tokens at the Fault Lines: Two Stacks in One Fragmenting World</title>
       <link>https://www.nber.org/papers/w36056#fromrss</link>
       <guid isPermaLink="false">nber-https-www-nber-org-papers-w36056-fromrss</guid>
@@ -186,34 +214,6 @@
       <guid isPermaLink="false">fmi-10-5089-9798229065016-001</guid>
       <pubDate>Sun, 01 Nov 2026 00:00:00 +0000</pubDate>
       <description>Pour permettre l'estimation bayésienne complète des modèles trimestriels de projection utilisés par les banques centrales, une nouvelle méthodologie combine un algorithme de doublage préservant la structure, la différenciation automatique, l'échantillonneur NUTS et un lissage par algorithme EM. Appliquée à un modèle d'économie ouverte pour le Brésil sur la période 2004Q1-2025Q2, cette démarche situe l'écart de production dans l'enveloppe publiée par la Banque centrale du Brésil pour environ 84 % de l'échantillon et surpasse un VAR bayésien sur la prévision du taux directeur.</description>
-    </item>
-    <item>
-      <title>Generative AI, Managerial Expectations, and Economic Activity</title>
-      <link>https://www.nber.org/papers/w35949#fromrss</link>
-      <guid isPermaLink="false">nber-https-www-nber-org-papers-w35949-fromrss</guid>
-      <pubDate>Sat, 31 Oct 2026 00:00:00 +0000</pubDate>
-      <description>Les auteurs extraient les attentes économiques des dirigeants à partir de plus de 120 000 transcriptions d'appels de conférence d'entreprises en utilisant l'intelligence artificielle générative, et construisent un indice d'économie fondé sur ces attentes qui prédit la croissance du PIB, la production, l'emploi et les salaires cinq trimestres ou plus à l'avance, au-delà des prévisions d'enquêtes et d'autres mesures existantes. La prévisibilité se concentre parmi les dirigeants historiquement plus précis et moins biaisés, ce qui suggère que les attentes managériales offrent des informations supplémentaires sur l'activité économique avec des implications pour la prise de décision macroéconomique et microéconomique.</description>
-    </item>
-    <item>
-      <title>Training Your Replacement: Worker Incentives and the Pace of Automation</title>
-      <link>https://www.nber.org/papers/w35950#fromrss</link>
-      <guid isPermaLink="false">nber-https-www-nber-org-papers-w35950-fromrss</guid>
-      <pubDate>Sat, 31 Oct 2026 00:00:00 +0000</pubDate>
-      <description>Les auteurs modélisent une situation où une entreprise demande à un travailleur de former un système d'IA qui le remplacera, en montrant que le travailleur peut choisir de coopérer, de s'abstenir ou d'entraver la formation tout en restant productif, ce qui affaiblit la menace de licenciement comme sanction et oblige l'entreprise à augmenter la rente du travailleur. Ils démontrent que l'IA peut créer des emplois rémunérés au-delà de leur productivité et en éliminer d'autres sans jamais les automatiser, mais qu'un bonus de fin de formation crédible égal à la rente du travailleur sans IA peut éliminer à la fois le gain du travailleur et le ralentissement de la formation.</description>
-    </item>
-    <item>
-      <title>The boom before the bust: From the Roaring Twenties to the Great Depression</title>
-      <link>https://cepr.org/voxeu/columns/boom-bust-roaring-twenties-great-depression</link>
-      <guid isPermaLink="false">voxeu-rg-voxeu-columns-boom-bust-roaring-twenties-great-depression</guid>
-      <pubDate>Sat, 31 Oct 2026 00:00:00 +0000</pubDate>
-      <description>Durant les années 1920, la croissance rapide de l'innovation de procédé et la stagnation de l'innovation de produit ont alimenté un boom de l'investissement reposant sur des attentes de demande future non concrétisées. La contraction brutale qui a suivi explique ainsi le déclenchement de la Grande Dépression et offre une mise en garde face au boom actuel des investissements dans l'intelligence artificielle.</description>
-    </item>
-    <item>
-      <title>AI to the rescue: How the countries of Europe and Central Asia can grow more prosperous as they grow older</title>
-      <link>https://cepr.org/voxeu/columns/ai-rescue-how-countries-europe-and-central-asia-can-grow-more-prosperous-they-grow</link>
-      <guid isPermaLink="false">voxeu-s-europe-and-central-asia-can-grow-more-prosperous-they-grow</guid>
-      <pubDate>Fri, 30 Oct 2026 00:00:00 +0000</pubDate>
-      <description>Face au vieillissement rapide et au déclin de la main-d'œuvre dans une grande partie de l'Europe en développement et de l'Asie centrale, l'intelligence artificielle peut compenser en partie ce défi démographique en renforçant les compétences, en abaissant le coût de l'expertise et en étendant la vie active productive. L'adoption et l'adaptation productives de cette technologie par davantage d'entreprises nécessitent toutefois de solides compétences fondamentales et de gestion, des infrastructures de calcul ainsi qu'un environnement des affaires favorable.</description>
     </item>
   </channel>
 </rss>
