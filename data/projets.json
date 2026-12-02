@@ -1,5 +1,5 @@
 {
-  "derniere_verification": "2026-11-30",
+  "derniere_verification": "2026-12-02",
   "projets": {
     "fedspeak": {
       "etat": "Communiqués analysés jusqu'au 28 octobre 2026",
@@ -8,15 +8,15 @@
       "source": "https://raw.githubusercontent.com/ulrich-e-r-djidonou/bdc-fedspeak/main/data/processed/tone_index.csv"
     },
     "geoecon": {
-      "etat": "Mise à jour le 29 novembre 2026",
-      "etat_en": "Updated on November 29, 2026",
-      "date_donnees": "2026-11-29",
+      "etat": "Mise à jour le 1er décembre 2026",
+      "etat_en": "Updated on December 1, 2026",
+      "date_donnees": "2026-12-01",
       "source": "https://ulrich-e-r-djidonou.github.io/geoecon-pulse/data/indicators.json"
     },
     "icie": {
-      "etat": "Données jusqu'au 8 novembre 2026",
-      "etat_en": "Data through November 8, 2026",
-      "date_donnees": "2026-11-08",
+      "etat": "Données jusqu'au 22 novembre 2026",
+      "etat_en": "Data through November 22, 2026",
+      "date_donnees": "2026-11-22",
       "source": "https://ulrich-e-r-djidonou.github.io/icie-dashboard/etat.json"
     }
   }
