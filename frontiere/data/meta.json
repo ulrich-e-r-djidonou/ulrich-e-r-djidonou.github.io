@@ -1,15 +1,15 @@
 {
-  "derniere_mise_a_jour": "2026-12-01",
-  "nb_entrees_flux": 92,
+  "derniere_mise_a_jour": "2026-12-04",
+  "nb_entrees_flux": 86,
   "compte_par_theme": {
     "inference-causale": 12,
-    "llm": 49,
-    "prevision": 17,
-    "travail-emploi": 27,
-    "politique-publique": 37,
-    "outils-recherche": 24,
-    "donnees": 36,
-    "macro-finance": 14
+    "llm": 44,
+    "prevision": 13,
+    "travail-emploi": 29,
+    "politique-publique": 36,
+    "outils-recherche": 20,
+    "donnees": 32,
+    "macro-finance": 16
   },
   "mois_archives": [
     "2026-06",
@@ -17,14 +17,16 @@
     "2026-08",
     "2026-09",
     "2026-10",
-    "2026-11"
+    "2026-11",
+    "2026-12"
   ],
   "compte_par_archive": {
     "2026-06": 2,
     "2026-07": 61,
     "2026-08": 379,
-    "2026-09": 377,
+    "2026-09": 386,
     "2026-10": 449,
-    "2026-11": 423
+    "2026-11": 433,
+    "2026-12": 44
   }
 }

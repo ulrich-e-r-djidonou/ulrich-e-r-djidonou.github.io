@@ -41,6 +41,13 @@
       <description>Les États-Unis et la Chine ont chacun construit la capacité d'infliger des dommages économiques graves à l'autre, ce qui crée une vulnérabilité mutuelle contraignant désormais les deux puissances et empêchant un découplage économique supplémentaire, selon une analyse des appels de résultats d'entreprises mondiaux et des deux piliers que sont l'économie réelle des semi-conducteurs et des terres rares d'une part, et la finance numérique dominée par le dollar d'autre part. L'auteur soutient que la finance numérique pourrait basculer cet équilibre fragile dans l'un ou l'autre sens, tandis que les deux pays maintiennent des politiques internes contradictoires, les États-Unis fermant leur porte au commerce tout en gardant un compte financier ouvert et la Chine faisant l'inverse, des configurations jugées insoutenables à long terme.</description>
     </item>
     <item>
+      <title>The demographics of technology adoption and productivity growth</title>
+      <link>https://cepr.org/voxeu/columns/demographics-technology-adoption-and-productivity-growth</link>
+      <guid isPermaLink="false">voxeu-mns-demographics-technology-adoption-and-productivity-growth</guid>
+      <pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
+      <description>Des données issues des marchés locaux du travail américains montrent que les travailleurs jeunes adoptent les nouvelles technologies à un rythme très supérieur à celui des plus âgés, stimulant l'innovation et la croissance salariale. Un modèle calibré attribue ainsi environ un quart du boom de productivité américain de la fin des années 1990 à la jeunesse de la génération du baby-boom, indiquant que le vieillissement de la main-d'œuvre constitue un frein à la croissance portée par l'adoption sans pour autant annihiler les gains d'une rupture technologique comme l'intelligence artificielle.</description>
+    </item>
+    <item>
       <title>AI, Automation, and Fiscal Pressure</title>
       <link>https://arxiv.org/abs/2611.34234v1</link>
       <guid isPermaLink="false">arxiv-2611.34234v1</guid>
@@ -88,6 +95,13 @@
       <guid isPermaLink="false">arxiv-2611.31613v1</guid>
       <pubDate>Mon, 23 Nov 2026 00:00:00 +0000</pubDate>
       <description>Des chercheurs entraînent des modèles de décision (architectures Système Un) sur des données microéconomiques de choix individuels historiques par maximum de vraisemblance conditionnelle, afin de réduire les biais des données de choix synthétiques générées par les grands modèles de langage utilisés comme répondants dans les études de marché et les expériences aléatoires. L'entraînement sur deux expériences de choix discret abaisse l'erreur d'effet de traitement de 22 à 89 pour cent sur quatre études retenues dans de nouveaux domaines, et un petit modèle entraîné surpasse un modèle généraliste beaucoup plus volumineux sur trois des quatre études.</description>
+    </item>
+    <item>
+      <title>Inside fiscal policy: A new dataset on government actions</title>
+      <link>https://cepr.org/voxeu/columns/inside-fiscal-policy-new-dataset-government-actions</link>
+      <guid isPermaLink="false">voxeu--columns-inside-fiscal-policy-new-dataset-government-actions</guid>
+      <pubDate>Mon, 23 Nov 2026 00:00:00 +0000</pubDate>
+      <description>La base de données *Global Fiscal Actions* recense les mesures fiscales et de dépenses de 142 pays depuis 1990 grâce à des modèles linguistiques, révélant que les actions budgétaires sont fréquentes, généralement de faible ampleur, principalement expansionnistes et axées sur les dépenses, bien que la viabilité budgétaire soit la motivation la plus invoquée. Au cours de la dernière décennie, les interventions sur les dépenses sont devenues moins procycliques alors que les mesures fiscales restent acycliques, la synchronisation entre pays n'apparaissant que lors des récessions mondiales et les multiplicateurs variant davantage au sein des groupes de revenus qu'entre eux.</description>
     </item>
     <item>
       <title>AI, Specialization, and the Organization of Knowledge Work: Evidence from Legal Services</title>
@@ -200,20 +214,6 @@
       <guid isPermaLink="false">bce-ww-ecb-europa-eu-pub-pdf-scpwps-ecb-wp3304-9082a5f181-en-pdf</guid>
       <pubDate>Mon, 02 Nov 2026 00:00:00 +0000</pubDate>
       <description>Cette étude analyse la perception de la Banque centrale européenne à l'égard des intermédiaires financiers non bancaires entre 1998 et 2025 grâce à un indice élaboré par traitement automatique de ses discours publics. L'indice révèle une perception majoritairement négative et déclinante au fil du temps, particulièrement depuis la crise financière mondiale en raison d'inquiétudes liées à la stabilité financière et aux besoins de réglementation, malgré la reconnaissance de leur contribution à l'innovation financière et au fonctionnement des marchés.</description>
-    </item>
-    <item>
-      <title>The Causal Effects of Global Supply Chain Disruptions on Macroeconomic Outcomes: Evidence and Theory</title>
-      <link>https://doi.org/10.1257/aer.20250081</link>
-      <guid isPermaLink="false">aea-10-1257-aer-20250081</guid>
-      <pubDate>Sun, 01 Nov 2026 00:00:00 +0000</pubDate>
-      <description>Les auteurs évaluent les effets des perturbations des chaînes d'approvisionnement mondiales en combinant un nouvel indice de congestion portuaire basé sur le suivi des navires porte-conteneurs et un modèle théorique à frictions de recherche entre producteurs et détaillants. Selon les résultats, les chocs de demande et d'offre ont provoqué la désinflation aux États-Unis en 2020, tandis que la poussée d'inflation de 2021 a été principalement entraînée par les chocs sur les chaînes d'approvisionnement.</description>
-    </item>
-    <item>
-      <title>From Calibration to Estimation</title>
-      <link>https://doi.org/10.5089/9798229065016.001</link>
-      <guid isPermaLink="false">fmi-10-5089-9798229065016-001</guid>
-      <pubDate>Sun, 01 Nov 2026 00:00:00 +0000</pubDate>
-      <description>Pour permettre l'estimation bayésienne complète des modèles trimestriels de projection utilisés par les banques centrales, une nouvelle méthodologie combine un algorithme de doublage préservant la structure, la différenciation automatique, l'échantillonneur NUTS et un lissage par algorithme EM. Appliquée à un modèle d'économie ouverte pour le Brésil sur la période 2004Q1-2025Q2, cette démarche situe l'écart de production dans l'enveloppe publiée par la Banque centrale du Brésil pour environ 84 % de l'échantillon et surpasse un VAR bayésien sur la prévision du taux directeur.</description>
     </item>
   </channel>
 </rss>

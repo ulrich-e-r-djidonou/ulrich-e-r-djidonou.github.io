@@ -5520,6 +5520,53 @@
     "signal": false
   },
   {
+    "id": "arxiv-2609.05235v1",
+    "titre": "PRICE: A Systematic Study of LLM Adaptation Choices for Bitcoin Price Forecasting",
+    "url": "https://arxiv.org/abs/2609.05235v1",
+    "source": "arXiv cs.LG / cs.CL / stat.ML (filtre economie)",
+    "type": "papier",
+    "date_publication": "2026-09-04",
+    "resume_fr": "Les auteurs présentent PRICE, une approche structurée d'adaptation des modèles de langage de grande taille pour la prévision à court terme du prix du Bitcoin, combinant l'ajustement paramétrique efficace avec adaptation de bas rang, l'inférence récursive multi-étapes, la représentation numérique arrondie à l'entier, l'incitation au format contexte-tâche et le décodage à température zéro. Les études d'ablation montrent que chaque composant contribue à la précision des prévisions, et l'évaluation comparative révèle que PRICE atteint les erreurs de prévision les plus faibles sur les ensembles de validation et de test par rapport à huit modèles fondamentaux basés sur les transformateurs et les séries temporelles.",
+    "angle_eco": "L'adaptation systématique des modèles de langage de grande taille aux marchés financiers volatiles requiert d'identifier comment les choix de fine-tuning, de représentation numérique, d'incitation textuelle, d'inférence et de décodage interagissent pour améliorer la prévision des prix des actifs numériques.",
+    "themes": [
+      "llm",
+      "prevision",
+      "donnees"
+    ],
+    "score": 3,
+    "nb_eco": 1,
+    "nb_ia": 3,
+    "auteurs": "Maryam Fakhari, Mehran Safayani",
+    "signal": false,
+    "llm": "claude-haiku-4-5",
+    "resume_en": "The study introduces PRICE, a systematic framework that adapts a 4-bit quantized LLaMA-3 8B model for Bitcoin price forecasting by combining fine-tuning with Low-Rank Adaptation, recursive multi-step inference, integer-rounded numerical representation, Context-Task-Format prompting, and zero-temperature decoding. Ablation studies demonstrate that each component contributes to forecasting accuracy, and comparative evaluation shows that PRICE achieves lower forecasting errors than eight transformer-based and time-series foundation models on both validation and test sets.",
+    "angle_eco_en": "The extreme volatility and non-stationary dynamics of cryptocurrency markets create forecasting challenges that require systematic investigation of how multiple adaptation choices in large language models jointly affect prediction accuracy."
+  },
+  {
+    "id": "arxiv-2609.05189v1",
+    "titre": "Can Large Language Models Anticipate Behavioral Responses to Social Policies? A Case of Pension Enrollment Prediction among China's Flexible Workers",
+    "url": "https://arxiv.org/abs/2609.05189v1",
+    "source": "arXiv cs.LG / cs.CL / stat.ML (filtre economie)",
+    "type": "papier",
+    "date_publication": "2026-09-04",
+    "resume_fr": "Les auteurs proposent d'utiliser des modèles de langage de grande taille comme outils d'évaluation des politiques sociales et présentent FlexPension-LLM, un modèle spécialisé pour prédire l'adhésion aux régimes de retraite parmi les travailleurs flexibles en Chine, en injectant dans les invites des indices fondés sur la politique incluant les effets marginaux dérivés d'un Probit et les règles de retraite selon le hukou et la province. Sur l'ensemble de test en aveugle de l'enquête CHFS 2019, FlexPension-LLM atteint un F1 composite de 0,9316, surpassant son modèle enseignant Claude Sonnet 4.5 et 15 des 17 modèles de référence, tandis que l'analyse des composantes montre que les gains proviennent principalement de l'injection d'indices fondés sur la politique et de la supervision filtrée par les erreurs.",
+    "angle_eco": "L'utilisation de modèles de langage de grande taille comme outils d'évaluation des politiques sociales offre une alternative aux méthodes économétriques peu fiables en extrapolation et aux programmes pilotes coûteux, en particulier pour prédire les réponses comportementales à des changements de politique de retraite parmi les travailleurs flexibles en Chine.",
+    "themes": [
+      "llm",
+      "prevision",
+      "politique-publique"
+    ],
+    "score": 6,
+    "nb_eco": 3,
+    "nb_ia": 2,
+    "auteurs": "Yumiao Li, Peixin Liu, Donglin Di, Chen Li, Runhuan Feng",
+    "signal": false,
+    "llm": "claude-haiku-4-5",
+    "resume_en": "The authors develop FlexPension-LLM, a specialized large language model designed to predict pension enrollment decisions among China's flexible workers by incorporating policy-grounded cues such as marginal effects and hukou-province pension rules into the model training process. On a blind test split from the China Household Finance Survey 2019, the model achieves a Composite F1 score of 0.9316, outperforming most baselines and performing comparably to Claude Opus 4.6, while demonstrating consistent performance across external surveys with an average Composite F1 of 0.7549.",
+    "angle_eco_en": "Predicting how flexible workers will respond to changes in pension enrollment policies presents difficulties for policymakers who cannot reliably extrapolate from econometric models or afford the costs of field pilot programs.",
+    "deja_signal": true
+  },
+  {
     "id": "arxiv-2609.04136v1",
     "titre": "Natural Disasters and the Nonprofit Sector",
     "url": "https://arxiv.org/abs/2609.04136v1",
@@ -5860,6 +5907,118 @@
     "signal": false
   },
   {
+    "id": "arxiv-2609.04061v1",
+    "titre": "When Models Edit Too Much: On the Fidelity of Minimal Code Edits",
+    "url": "https://arxiv.org/abs/2609.04061v1",
+    "source": "arXiv cs.LG / cs.CL / stat.ML (filtre economie)",
+    "type": "papier",
+    "date_publication": "2026-09-03",
+    "resume_fr": "Une évaluation menée sur 400 problèmes de code montre que les grands modèles de langage ont tendance à réécrire excessivement le code lors de la correction de bugs, un comportement généralisé y compris chez des modèles performants comme GPT-5.5. L'ajout d'une instruction de préservation réduit la distance de Levenshtein excédentaire moyenne de 0,195 à 0,131 tout en augmentant le Pass@1 de 2,3 points, tandis que l'apprentissage par renforcement s'avère la méthode post-entraînement la plus efficace pour inciter les modèles à réaliser des modifications minimales.",
+    "angle_eco": "La sur-édition du code par les grands modèles de langage génère une complexité cognitive inutile lors des corrections, constituant un enjeu de fidélité d'édition que l'apprentissage par renforcement permet de résoudre plus efficacement que le réglage fin supervisé ou l'augmentation de la taille des modèles.",
+    "themes": [
+      "llm",
+      "outils-recherche"
+    ],
+    "score": 3,
+    "nb_eco": 1,
+    "nb_ia": 3,
+    "auteurs": "Tongyao Zhu, Wei Hern Lim, Min-Yen Kan",
+    "signal": false,
+    "llm": "gemini-3.6-flash",
+    "resume_en": "Evaluating frontier large language models on 400 code-repair tasks reveals that models frequently rewrite code beyond what is required, adding unnecessary cognitive complexity despite high correctness scores. Adding a preservation instruction significantly reduces unnecessary code edits while boosting repair accuracy, and reinforcement learning achieves the best out-of-domain edit fidelity compared to supervised fine-tuning.",
+    "angle_eco_en": "The tendency of large language models to over-edit code beyond what is required to fix a bug increases unnecessary cognitive complexity despite high functional correctness, though explicit preservation instructions and reinforcement learning can significantly improve minimal edit fidelity."
+  },
+  {
+    "id": "arxiv-2609.04013v1",
+    "titre": "LLM4CKD: Large Language Models for Early Stage Chronic Kidney Disease Screening",
+    "url": "https://arxiv.org/abs/2609.04013v1",
+    "source": "arXiv cs.LG / cs.CL / stat.ML (filtre economie)",
+    "type": "papier",
+    "date_publication": "2026-09-03",
+    "resume_fr": "Cette étude évalue l'efficacité des grands modèles de langage pour le dépistage précoce de la maladie rénale chronique sans entraînement spécifique, grâce à des invites structurées et des caractéristiques tabulaires cliniques. Les résultats montrent que ces modèles égalent ou dépassent les méthodes d'apprentissage automatique traditionnelles dans les contextes à faible volume de données, bien que leur stabilité diminue avec des entrées plus complexes.",
+    "angle_eco": "L'arbitrage entre l'économie de données annotées et la stabilité des prédictions caractérise l'utilisation des grands modèles de langage pour le dépistage précoce de la maladie rénale chronique, car leur capacité à fonctionner sans entraînement spécifique réduit les coûts d'apprentissage tout en offrant une alternative flexible mais moins stable que les méthodes traditionnelles d'apprentissage automatique face à des données complexes.",
+    "themes": [
+      "llm",
+      "outils-recherche",
+      "donnees"
+    ],
+    "score": 5,
+    "nb_eco": 1,
+    "nb_ia": 5,
+    "auteurs": "Muhammad Ashad Kabir, Sirajam Munira",
+    "signal": false,
+    "llm": "gemini-3.6-flash",
+    "resume_en": "The study evaluates a framework that applies large language models using structured prompt templates and clinically selected tabular features to screen for chronic kidney disease in zero-shot and few-shot settings without task-specific training. The findings demonstrate that while large language models match or outperform traditional machine learning methods when labeled data are limited, their performance is less stable and more model-dependent as input complexity increases.",
+    "angle_eco_en": "The trade-off between data efficiency and prediction stability when using large language models for early chronic kidney disease screening shows that zero-shot and few-shot learning can reduce reliance on labeled training data, even though performance remains less stable under higher input complexity than traditional machine learning models."
+  },
+  {
+    "id": "arxiv-2609.03851v1",
+    "titre": "Pushing the (Decision) Boundaries: Dynamically Calibrating Differentially Private Noise to Explainability in Federated Learning",
+    "url": "https://arxiv.org/abs/2609.03851v1",
+    "source": "arXiv cs.LG / cs.CL / stat.ML (filtre economie)",
+    "type": "papier",
+    "date_publication": "2026-09-03",
+    "resume_fr": "Pour résoudre la dégradation des explications causée par le bruit de confidentialité différentielle en apprentissage fédéré, cet article présente XCal-FL, un algorithme qui ajuste dynamiquement ce bruit durant l'entraînement à partir de trois signaux d'explicabilité complémentaires. Des expériences menées sur trois jeux de données d'imagerie médicale montrent que cet algorithme améliore la performance prédictive de plus de 10 % et la fidélité des explications jusqu'à 5 fois par rapport aux méthodes à bruit statique, tout en optimisant l'efficacité du budget de confidentialité.",
+    "angle_eco": "La calibration dynamique du bruit de confidentialité différentielle à partir de la sensibilité des frontières de décision et de la cohérence de l'attention optimise l'usage du budget de confidentialité dans l'apprentissage fédéré, améliorant simultanément la précision des modèles distribués et la fidélité de leurs explications.",
+    "themes": [
+      "inference-causale",
+      "prevision",
+      "donnees"
+    ],
+    "score": 4,
+    "nb_eco": 2,
+    "nb_ia": 2,
+    "auteurs": "Michael Khavkin, Kichang Lee, Jaeho Jin, JeongGil Ko, Eran Toch",
+    "signal": false,
+    "llm": "gemini-3.6-flash",
+    "resume_en": "The paper introduces XCal-FL, a local training algorithm for cross-silo federated learning that dynamically calibrates differential privacy noise using prediction logit variations, counterfactual margins, and saliency concentration. Evaluated on medical imaging datasets, XCal-FL improves predictive performance by over 10 percent and enhances explanation fidelity by up to five times compared to static-noise federated learning approaches.",
+    "angle_eco_en": "The trade-off between data confidentiality and model explainability in federated learning can be mitigated by dynamically adjusting privacy-preserving noise during training based on prediction logit variations, counterfactual margins, and saliency concentration."
+  },
+  {
+    "id": "voxeu--ai-fragmenting-world-why-connector-economies-can-still-gain",
+    "titre": "AI in a fragmenting world: Why ‘connector’ economies can still gain",
+    "url": "https://cepr.org/voxeu/columns/ai-fragmenting-world-why-connector-economies-can-still-gain",
+    "source": "VoxEU / CEPR",
+    "type": "article",
+    "date_publication": "2026-09-03",
+    "resume_fr": "L'innovation en intelligence artificielle se concentre dans un petit nombre d'économies, tandis que les gains qui en découlent reposent sur la circulation transfrontalière de technologies, d'intrants intermédiaires, de données, d'investissements et de savoir-faire dans une économie mondiale de plus en plus fragmentée. Cette fragmentation façonne ainsi l'ampleur et la répartition des bénéfices mondiaux de l'intelligence artificielle, faisant du maintien de liens économiques diversifiés une option précieuse pour les pays éloignés de la frontière technologique.",
+    "angle_eco": "La fragmentation de l'économie mondiale et la concentration de l'innovation en intelligence artificielle déterminent l'ampleur et la répartition des gains globaux, rendant la préservation de liens transfrontaliers diversifiés essentielle pour les pays situés en dehors de la frontière technologique.",
+    "themes": [
+      "donnees"
+    ],
+    "score": 3,
+    "nb_eco": 3,
+    "nb_ia": 1,
+    "auteurs": "Barry Eichengreen, Jingyuan Cui, Asmaa El-Ganainy, Yevgeniya Korniyenko, Elyad Shojaei, Li Zeng, Shihangyin Zhang",
+    "signal": false,
+    "llm": "gemini-3.6-flash",
+    "resume_en": "Artificial intelligence innovation is concentrated in a small number of economies, even as obtaining the benefits from AI requires cross-border movements of technology, intermediate inputs, data, investment, and know-how. Because global economic fragmentation shapes both the size and international distribution of AI benefits, preserving diversified cross-border links provides valuable economic optionality for countries not at the technological frontier.",
+    "angle_eco_en": "Global economic fragmentation alters the scale and distribution of gains from concentrated artificial intelligence innovation by restricting cross-border movements of inputs, data, and know-how, making diversified trade links valuable for non-frontier economies."
+  },
+  {
+    "id": "voxeu-oxeu-columns-generative-ai-learning-penalty-secondary-school",
+    "titre": "The generative AI learning penalty in secondary school",
+    "url": "https://cepr.org/voxeu/columns/generative-ai-learning-penalty-secondary-school",
+    "source": "VoxEU / CEPR",
+    "type": "article",
+    "date_publication": "2026-09-03",
+    "resume_fr": "Une étude portant sur plus de 25 000 élèves du secondaire en Chine montre que l'utilisation autonome de l'intelligence artificielle générative réduit le temps consacré aux devoirs et améliore leurs notes, mais entraîne une baisse de leurs résultats aux examens. Bien que cet impact négatif soit initialement faible, il s'amplifie à mesure que les élèves maîtrisent ces outils et assimilent la suite du programme, ce qui suggère que les études de courte durée sous-estiment les coûts d'apprentissage à long terme de l'IA générative.",
+    "angle_eco": "L'utilisation de l'intelligence artificielle générative pour les devoirs scolaires réduit le temps de travail et augmente les notes immédiates, mais elle détériore progressivement les performances des élèves aux examens, révélant un coût d'apprentissage à long terme que les études de courte durée sous-estiment.",
+    "themes": [
+      "llm",
+      "outils-recherche",
+      "donnees"
+    ],
+    "score": 3,
+    "nb_eco": 3,
+    "nb_ia": 1,
+    "auteurs": "David Strömberg, Victor Lei, Yanhui Wu",
+    "signal": false,
+    "llm": "gemini-3.6-flash",
+    "resume_en": "Analyzing data from over 25,000 7th to 12th grade students in China, the paper finds that self-directed use of generative AI reduced homework time and increased homework scores, but ultimately decreased exam scores. This negative impact on exam performance expands as students become more proficient with AI tools, suggesting that short-duration studies may underestimate the long-run learning costs of generative AI.",
+    "angle_eco_en": "Self-directed use of generative artificial intelligence reduces students' homework time and raises their homework scores while ultimately lowering their exam scores, generating long-run learning costs that grow with tool proficiency and accumulated course material."
+  },
+  {
     "id": "arxiv-2609.02797v1",
     "titre": "Dutch Books for Language Models",
     "url": "https://arxiv.org/abs/2609.02797v1",
@@ -6089,6 +6248,50 @@
     "nb_ia": 0,
     "auteurs": "Damian Sójka, Marc Masana, Bartłomiej Twardowski, Sebastian Cygert",
     "signal": false
+  },
+  {
+    "id": "arxiv-2609.02580v1",
+    "titre": "Competitive Market Behavior of LLMs",
+    "url": "https://arxiv.org/abs/2609.02580v1",
+    "source": "arXiv econ.EM / econ.GN",
+    "type": "papier",
+    "date_publication": "2026-09-02",
+    "resume_fr": "En répliquant des expériences d'économie expérimentale de double enchère dans lesquelles les sujets humains sont remplacés par des agents fondés sur de grands modèles de langage, cette étude évalue leur compatibilité avec les mécanismes de marché. Les résultats montrent que les marchés composés de ces agents convergent plus lentement ou ne convergent pas vers l'équilibre, générant ainsi des allocations de ressources moins efficaces que les marchés humains.",
+    "angle_eco": "L'intégration d'agents fondés sur des grands modèles de langage dans des mécanismes d'enchères doubles permet d'évaluer leur alignement économique, révélant une convergence plus lente voire inexistante vers l'équilibre du marché et une allocation des ressources moins efficace qu'avec des participants humains.",
+    "themes": [
+      "llm",
+      "politique-publique",
+      "outils-recherche"
+    ],
+    "score": 6,
+    "nb_eco": 3,
+    "nb_ia": 2,
+    "auteurs": "Pawel Struski, Jakub Swistak, Inez Okulska, Przemyslaw Biecek",
+    "signal": false,
+    "llm": "gemini-3.6-flash",
+    "resume_en": "By replicating double auction experiments with large language model agents, this study finds that markets populated by language models exhibit slower or no convergence toward market equilibrium, yielding less efficient resource allocations than human markets. Further analysis reveals substantial behavioral heterogeneity across model families and indicates that an agent's decision to execute a trade reflects a lexical shift from strategic considerations toward urgency.",
+    "angle_eco_en": "Deploying large language models as economic agents in double auction environments results in slower or absent convergence toward market equilibrium and lower allocative efficiency compared to markets populated by humans.",
+    "deja_signal": true
+  },
+  {
+    "id": "fed-inear-econometric-models-against-machine-learning-models-htm",
+    "titre": "FEDS Paper: Linear and Nonlinear Econometric Models versus Machine-Learning Models: Evidence from Realized-Volatility Forecasting(Revised)",
+    "url": "https://www.federalreserve.gov/econres/feds/linear-and-nonlinear-econometric-models-against-machine-learning-models.htm",
+    "source": "Reserve federale americaine (Fed), working papers",
+    "type": "papier",
+    "date_publication": "2026-09-02",
+    "resume_fr": "Cette étude compare l'efficacité de modèles économétriques linéaires et non linéaires à celle d'algorithmes d'apprentissage automatique pour prévoir la volatilité réalisée de l'indice S&P 500 et de quarante actions américaines. Les résultats révèlent que la performance dépend principalement de l'horizon de prévision, le modèle HAR à changement de régime dominant à court terme et le modèle ARFIMA à l'horizon mensuel, sans que l'apprentissage automatique ne surpasse systématiquement l'ensemble des modèles économétriques.",
+    "angle_eco": "L'efficacité de la prévision de la volatilité réalisée repose principalement sur la modélisation de la persistance et des dynamiques non linéaires adaptées à chaque horizon temporel, un domaine où les modèles économétriques spécialisés rivalisent avantageusement avec les méthodes d'apprentissage automatique.",
+    "themes": [
+      "prevision"
+    ],
+    "score": 3,
+    "nb_eco": 3,
+    "nb_ia": 1,
+    "auteurs": "Rehim Kilic",
+    "signal": false,
+    "llm": "claude-haiku-4-5",
+    "angle_eco_en": "Realized-volatility forecasting performance depends on whether models adequately capture the persistence and nonlinear dynamics that vary across prediction horizons, with Markov-switching specifications excelling at short horizons, ARFIMA at monthly horizons, and machine-learning approaches failing to consistently outperform econometric models designed for long memory and regime dependence."
   },
   {
     "id": "arxiv-2609.01943v1",
