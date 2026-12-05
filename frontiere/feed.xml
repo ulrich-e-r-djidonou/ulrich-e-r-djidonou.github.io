@@ -20,6 +20,20 @@
       <description>Cet article examine la manière dont l'apprentissage automatique et les méthodes computationnelles améliorent la modélisation économique, notamment en évaluant la distance aux limites prédictives, en testant les faiblesses théoriques, en créant des modèles hybrides et en utilisant de grands modèles de langage pour simuler des réponses humaines ou générer des hypothèses. Malgré le potentiel de ces outils pour déceler des structures omises par les modèles standards, la transformation de ces intuitions algorithmiques en une compréhension économique interprétable nécessite toujours le jugement humain.</description>
     </item>
     <item>
+      <title>The Global Tax Policy and Revenue Evaluation Database (TAPRED)</title>
+      <link>https://doi.org/10.5089/9798229068017.001</link>
+      <guid isPermaLink="false">fmi-10-5089-9798229068017-001</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Ce document présente TAPRED, une base de données recensant 3 922 mesures de politique fiscale dans 193 pays entre 1997 et 2024, extraites des rapports du FMI par une méthode mêlant modèles linguistiques et validation manuelle. Les travaux de validation démontrent que les rendements budgétaires attendus enregistrés dans cette base prédisent de manière significative les variations des recettes fiscales réelles.</description>
+    </item>
+    <item>
+      <title>The Political Economy of Tax Reforms</title>
+      <link>https://doi.org/10.5089/9798229068949.001</link>
+      <guid isPermaLink="false">fmi-10-5089-9798229068949-001</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <description>À partir d'une base de données couvrant plus de 7 800 réformes fiscales dans l'ensemble des pays de l'OCDE de 1990 à 2025, l'étude montre que le mécontentement suscité par les hausses d'impôts est moindre lorsque celles-ci ciblent l'assiette plutôt que les taux, concernent des prélèvements directs et ne visent pas la consolidation budgétaire. Par ailleurs, l'accueil initial de l'opinion publique constitue un indicateur fiable de la crédibilité de la mesure, prédisant sa mise en œuvre réussie et un risque réduit d'annulation, sans qu'un sentiment négatif ne se traduise inévitablement par des pertes électorales.</description>
+    </item>
+    <item>
       <title>Algorithms for Predictive Analytics: Communication, Privacy and Weights</title>
       <link>https://www.nber.org/papers/w36078#fromrss</link>
       <guid isPermaLink="false">nber-https-www-nber-org-papers-w36078-fromrss</guid>
@@ -200,20 +214,6 @@
       <guid isPermaLink="false">nber-https-www-nber-org-papers-w35966-fromrss</guid>
       <pubDate>Mon, 02 Nov 2026 00:00:00 +0000</pubDate>
       <description>En analysant les dépenses de la NASA durant la course à l'espace entre 1947 et 1992, cette étude montre que les brevets financés par l'agence spatiale américaine étaient systématiquement plus intenses en automatisation que les autres brevets des mêmes classes technologiques. Les industries et régions les plus exposées à ce programme ont ensuite connu une baisse durable de la part du travail sans modification systématique de la composition des qualifications, démontrant qu'une recherche publique orientée par une mission peut diriger le changement technologique et avoir des effets redistributifs durables.</description>
-    </item>
-    <item>
-      <title>Green Tastes, Beliefs, and Portfolios: Evidence from Synthetic Investors</title>
-      <link>https://www.nber.org/papers/w35982#fromrss</link>
-      <guid isPermaLink="false">nber-https-www-nber-org-papers-w35982-fromrss</guid>
-      <pubDate>Mon, 02 Nov 2026 00:00:00 +0000</pubDate>
-      <description>En utilisant des modèles de langage pour simuler 480 identités d'investisseurs particuliers et 60 d'investisseurs institutionnels, l'étude montre que les institutions détiennent des portefeuilles plus verts que les particuliers malgré des préférences écologiques plus faibles, en raison de pressions extérieures. Si ces préférences écologiques varient peu entre 2014 et 2025, les croyances concernant les rendements des portefeuilles verts deviennent plus pessimistes après 2020.</description>
-    </item>
-    <item>
-      <title>ECB perception of non-banks: a machine learning-based approach</title>
-      <link>https://www.ecb.europa.eu//pub/pdf/scpwps/ecb.wp3304~9082a5f181.en.pdf</link>
-      <guid isPermaLink="false">bce-ww-ecb-europa-eu-pub-pdf-scpwps-ecb-wp3304-9082a5f181-en-pdf</guid>
-      <pubDate>Mon, 02 Nov 2026 00:00:00 +0000</pubDate>
-      <description>Cette étude analyse la perception de la Banque centrale européenne à l'égard des intermédiaires financiers non bancaires entre 1998 et 2025 grâce à un indice élaboré par traitement automatique de ses discours publics. L'indice révèle une perception majoritairement négative et déclinante au fil du temps, particulièrement depuis la crise financière mondiale en raison d'inquiétudes liées à la stabilité financière et aux besoins de réglementation, malgré la reconnaissance de leur contribution à l'innovation financière et au fonctionnement des marchés.</description>
     </item>
   </channel>
 </rss>

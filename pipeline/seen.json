@@ -8386,5 +8386,17 @@
   "voxeu--columns-inside-fiscal-policy-new-dataset-government-actions": {
     "score": 3,
     "traite": true
+  },
+  "fmi-10-5089-9798229068017-001": {
+    "score": 3,
+    "traite": true
+  },
+  "fmi-10-5089-9798229068949-001": {
+    "score": 4,
+    "traite": true
+  },
+  "voxeu-s-cepr-org-multimedia-ai-climate-problem-or-climate-solution": {
+    "score": 0,
+    "traite": true
   }
 }

@@ -1,5 +1,22 @@
 [
   {
+    "id": "voxeu-s-cepr-org-multimedia-ai-climate-problem-or-climate-solution",
+    "titre": "Is AI a Climate Problem or a Climate Solution?",
+    "url": "https://cepr.org/multimedia/ai-climate-problem-or-climate-solution",
+    "source": "VoxEU / CEPR",
+    "type": "article",
+    "date_publication": "2026-12-04",
+    "themes": [
+      "prevision",
+      "donnees"
+    ],
+    "score": 0,
+    "nb_eco": 3,
+    "nb_ia": 0,
+    "auteurs": "",
+    "signal": false
+  },
+  {
     "id": "arxiv-2612.06239v1",
     "titre": "Multi-View Representation Learning for Regional Opportunity Spaces and Industrial Path Development",
     "url": "https://arxiv.org/abs/2612.06239v1",

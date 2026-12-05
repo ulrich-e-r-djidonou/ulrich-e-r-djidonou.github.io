@@ -46,6 +46,52 @@
     "deja_signal": true
   },
   {
+    "id": "fmi-10-5089-9798229068017-001",
+    "titre": "The Global Tax Policy and Revenue Evaluation Database (TAPRED)",
+    "url": "https://doi.org/10.5089/9798229068017.001",
+    "source": "IMF Working Papers",
+    "type": "papier",
+    "date_publication": "2026-12-01",
+    "resume_fr": "Ce document présente TAPRED, une base de données recensant 3 922 mesures de politique fiscale dans 193 pays entre 1997 et 2024, extraites des rapports du FMI par une méthode mêlant modèles linguistiques et validation manuelle. Les travaux de validation démontrent que les rendements budgétaires attendus enregistrés dans cette base prédisent de manière significative les variations des recettes fiscales réelles.",
+    "angle_eco": "L'analyse des rendements attendus des réformes fiscales dans 193 pays permet de prédire de manière significative les variations des recettes publiques réelles et d'offrir un cadre d'étude comparative des politiques budgétaires.",
+    "themes": [
+      "inference-causale",
+      "llm",
+      "politique-publique"
+    ],
+    "score": 3,
+    "nb_eco": 3,
+    "nb_ia": 1,
+    "auteurs": "Jean-Marc Atsebi, Radhika Goyal",
+    "signal": false,
+    "llm": "gemini-3.6-flash",
+    "resume_en": "The paper introduces the Global Tax Policy and Revenue Evaluation Database (TAPRED), a large-scale dataset documenting 3,922 tax policy measures and their expected revenue yields across 193 countries from 1997 to 2024. Extracted from IMF documents using a hybrid workflow of large language models and manual validation, TAPRED provides detailed measure-level metadata and records expected yields that significantly predict changes in actual tax revenues.",
+    "angle_eco_en": "Expected revenue yields from tax policy measures significantly predict changes in actual tax revenues, providing a empirical basis for systematic cross-country research on tax policy and revenue mobilization."
+  },
+  {
+    "id": "fmi-10-5089-9798229068949-001",
+    "titre": "The Political Economy of Tax Reforms",
+    "url": "https://doi.org/10.5089/9798229068949.001",
+    "source": "IMF Working Papers",
+    "type": "papier",
+    "date_publication": "2026-12-01",
+    "resume_fr": "À partir d'une base de données couvrant plus de 7 800 réformes fiscales dans l'ensemble des pays de l'OCDE de 1990 à 2025, l'étude montre que le mécontentement suscité par les hausses d'impôts est moindre lorsque celles-ci ciblent l'assiette plutôt que les taux, concernent des prélèvements directs et ne visent pas la consolidation budgétaire. Par ailleurs, l'accueil initial de l'opinion publique constitue un indicateur fiable de la crédibilité de la mesure, prédisant sa mise en œuvre réussie et un risque réduit d'annulation, sans qu'un sentiment négatif ne se traduise inévitablement par des pertes électorales.",
+    "angle_eco": "La réaction du public face aux réformes fiscales varie selon leur ampleur, leur structure et leurs objectifs, et constitue un indicateur majeur de crédibilité qui détermine la réussite de leur mise en œuvre ainsi que le risque de leur annulation ultérieure.",
+    "themes": [
+      "llm",
+      "politique-publique",
+      "donnees"
+    ],
+    "score": 4,
+    "nb_eco": 4,
+    "nb_ia": 1,
+    "auteurs": "Ghislain Afavi, Clara Arroyo, Tohid Atashbar, Canghao Chen, Faizaan Kisat, Aleksandra Zdzienicka",
+    "signal": false,
+    "llm": "gemini-3.6-flash",
+    "resume_en": "Based on a dataset of more than 7,800 OECD tax reforms from 1990 to 2025, research shows that public sentiment toward revenue-raising tax reforms is generally negative, though resistance is milder for direct taxes, tax base adjustments, smaller reforms, and non-consolidation motives. Furthermore, favorable initial public reception strongly predicts successful policy implementation and a lower risk of subsequent reversal, whereas initial negative sentiment does not inevitably result in electoral losses.",
+    "angle_eco_en": "Public opposition to revenue-raising tax reforms is shaped by reform scale, structural design, and underlying motivations, while early public sentiment serves as a key indicator of policy credibility that predicts successful implementation and lowers the risk of legislative reversal."
+  },
+  {
     "id": "nber-https-www-nber-org-papers-w36078-fromrss",
     "titre": "Algorithms for Predictive Analytics: Communication, Privacy and Weights",
     "url": "https://www.nber.org/papers/w36078#fromrss",
@@ -63,10 +109,11 @@
     "nb_eco": 3,
     "nb_ia": 2,
     "auteurs": "Weili Ding, Steven F. Lehrer, Tian Xie",
-    "signal": false,
+    "signal": true,
     "llm": "gemini-3.6-flash",
     "resume_en": "The paper proposes prediction weights as a transparent metric to measure the contribution of each observation's outcome variable in a training dataset when generating predictions. After deriving prediction weight formulas for econometric and machine learning methods, the authors use film industry and housing market data to show how this metric communicates an algorithm's information extraction and credibility without revealing complex technical details.",
-    "angle_eco_en": "Prediction weights, which quantify the contribution of each training observation's outcome to an algorithmic prediction, offer a transparent and interpretable metric for explaining complex machine learning decisions and evaluating their credibility without exposing underlying technical details."
+    "angle_eco_en": "Prediction weights, which quantify the contribution of each training observation's outcome to an algorithmic prediction, offer a transparent and interpretable metric for explaining complex machine learning decisions and evaluating their credibility without exposing underlying technical details.",
+    "deja_signal": true
   },
   {
     "id": "nber-https-www-nber-org-papers-w36084-fromrss",
@@ -129,7 +176,7 @@
     "nb_eco": 6,
     "nb_ia": 1,
     "auteurs": "Nils H. Lehr",
-    "signal": true,
+    "signal": false,
     "llm": "gemini-3.6-flash",
     "resume_en": "Evidence from United States local labor markets shows that younger workforces adopt more technology, see faster wage growth, and generate more innovation than older workforces. A calibrated model attributes about one quarter of the late-1990s United States productivity boom to the baby boom's youth wave, indicating that workforce aging presents a headwind to adoption-driven growth.",
     "angle_eco_en": "Workforce aging poses a headwind to technology-driven productivity growth because younger workers adopt new technologies, generate innovation, and experience wage growth at far higher rates than older workers.",
