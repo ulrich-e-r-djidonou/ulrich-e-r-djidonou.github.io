@@ -1,5 +1,21 @@
 [
   {
+    "id": "nber-https-www-nber-org-papers-w35995-fromrss",
+    "titre": "The Innovation Engel Curve",
+    "url": "https://www.nber.org/papers/w35995#fromrss",
+    "source": "NBER, nouveaux working papers",
+    "type": "papier",
+    "date_publication": "2026-12-08",
+    "themes": [
+      "macro-finance"
+    ],
+    "score": 0,
+    "nb_eco": 4,
+    "nb_ia": 0,
+    "auteurs": "Vasco M. Carvalho, Nir Jaimovich, Sergio Rebelo",
+    "signal": false
+  },
+  {
     "id": "voxeu-s-cepr-org-multimedia-ai-climate-problem-or-climate-solution",
     "titre": "Is AI a Climate Problem or a Climate Solution?",
     "url": "https://cepr.org/multimedia/ai-climate-problem-or-climate-solution",
@@ -14,6 +30,380 @@
     "nb_eco": 3,
     "nb_ia": 0,
     "auteurs": "",
+    "signal": false
+  },
+  {
+    "id": "arxiv-2612.07787v1",
+    "titre": "Identification and Estimation of Social Interactions in Binary Choice Games with Egocentric Network Data",
+    "url": "https://arxiv.org/abs/2612.07787v1",
+    "source": "arXiv econ.EM / econ.GN",
+    "type": "papier",
+    "date_publication": "2026-12-04",
+    "themes": [
+      "inference-causale",
+      "donnees",
+      "macro-finance"
+    ],
+    "score": 0,
+    "nb_eco": 1,
+    "nb_ia": 0,
+    "auteurs": "Shuo Qi",
+    "signal": false
+  },
+  {
+    "id": "arxiv-2612.07557v1",
+    "titre": "Semiparametrically Efficient Difference-in-Differences Estimation with Multiple Time Points under Right Censoring",
+    "url": "https://arxiv.org/abs/2612.07557v1",
+    "source": "arXiv econ.EM / econ.GN",
+    "type": "papier",
+    "date_publication": "2026-12-04",
+    "themes": [
+      "inference-causale",
+      "politique-publique",
+      "outils-recherche"
+    ],
+    "score": 0,
+    "nb_eco": 2,
+    "nb_ia": 0,
+    "auteurs": "Emilie Wessel, Frank Eriksson, Helene Charlotte Wiese Rytgaard",
+    "signal": false
+  },
+  {
+    "id": "arxiv-2612.07188v1",
+    "titre": "Persons or institutions? Novelty in the ECB's monetary policy statements",
+    "url": "https://arxiv.org/abs/2612.07188v1",
+    "source": "arXiv econ.EM / econ.GN",
+    "type": "papier",
+    "date_publication": "2026-12-04",
+    "themes": [
+      "politique-publique",
+      "macro-finance"
+    ],
+    "score": 0,
+    "nb_eco": 2,
+    "nb_ia": 0,
+    "auteurs": "Martin Feldkircher",
+    "signal": false
+  },
+  {
+    "id": "arxiv-2612.07035v1",
+    "titre": "cuSpQCP and Diff-cuSpQCP: A CUDA Interior-Point Solver and Differentiable Layer for Parametric Cone Programs",
+    "url": "https://arxiv.org/abs/2612.07035v1",
+    "source": "arXiv econ.EM / econ.GN",
+    "type": "papier",
+    "date_publication": "2026-12-04",
+    "themes": [
+      "prevision"
+    ],
+    "score": 0,
+    "nb_eco": 0,
+    "nb_ia": 0,
+    "auteurs": "Fan Zhao",
+    "signal": false
+  },
+  {
+    "id": "arxiv-2612.06698v1",
+    "titre": "Band-Edge Aliasing and Whittle Estimation",
+    "url": "https://arxiv.org/abs/2612.06698v1",
+    "source": "arXiv econ.EM / econ.GN",
+    "type": "papier",
+    "date_publication": "2026-12-04",
+    "themes": [],
+    "score": 0,
+    "nb_eco": 0,
+    "nb_ia": 0,
+    "auteurs": "Terence D. Agbeyegbe",
+    "signal": false
+  },
+  {
+    "id": "arxiv-2612.07921v1",
+    "titre": "Formatting Instructions For Workshop on Neural Network Artifacts as a New Data Modality",
+    "url": "https://arxiv.org/abs/2612.07921v1",
+    "source": "arXiv cs.LG / cs.CL / stat.ML (filtre economie)",
+    "type": "papier",
+    "date_publication": "2026-12-04",
+    "themes": [
+      "inference-causale",
+      "llm",
+      "donnees"
+    ],
+    "score": 2,
+    "nb_eco": 1,
+    "nb_ia": 2,
+    "auteurs": "Amartya Hatua",
+    "signal": false
+  },
+  {
+    "id": "arxiv-2612.07896v1",
+    "titre": "Sparse Autoencoder Features Causally Influence Active-Site Token Predictions",
+    "url": "https://arxiv.org/abs/2612.07896v1",
+    "source": "arXiv cs.LG / cs.CL / stat.ML (filtre economie)",
+    "type": "papier",
+    "date_publication": "2026-12-04",
+    "themes": [
+      "inference-causale",
+      "prevision"
+    ],
+    "score": 0,
+    "nb_eco": 1,
+    "nb_ia": 0,
+    "auteurs": "Amartya Hatua, Ashley Nicole Babjac, Adrienne Hoarfrost",
+    "signal": false
+  },
+  {
+    "id": "arxiv-2612.07891v1",
+    "titre": "Distributionally Robust Quantum Kernel Learning under Finite-Shot Measurements",
+    "url": "https://arxiv.org/abs/2612.07891v1",
+    "source": "arXiv cs.LG / cs.CL / stat.ML (filtre economie)",
+    "type": "papier",
+    "date_publication": "2026-12-04",
+    "themes": [
+      "outils-recherche"
+    ],
+    "score": 0,
+    "nb_eco": 1,
+    "nb_ia": 0,
+    "auteurs": "Duong The Do, Duong Tung Nguyen",
+    "signal": false
+  },
+  {
+    "id": "arxiv-2612.07880v1",
+    "titre": "Transporting Causal Effects across Domains under Markov Equivalence",
+    "url": "https://arxiv.org/abs/2612.07880v1",
+    "source": "arXiv cs.LG / cs.CL / stat.ML (filtre economie)",
+    "type": "papier",
+    "date_publication": "2026-12-04",
+    "themes": [
+      "inference-causale",
+      "donnees"
+    ],
+    "score": 1,
+    "nb_eco": 1,
+    "nb_ia": 1,
+    "auteurs": "Kai Z. Teh",
+    "signal": false
+  },
+  {
+    "id": "arxiv-2612.07866v1",
+    "titre": "gender-predict: An open, offline tool for inferring gender from full names, with documented error across 40 countries",
+    "url": "https://arxiv.org/abs/2612.07866v1",
+    "source": "arXiv cs.LG / cs.CL / stat.ML (filtre economie)",
+    "type": "papier",
+    "date_publication": "2026-12-04",
+    "themes": [
+      "llm",
+      "politique-publique",
+      "outils-recherche"
+    ],
+    "score": 2,
+    "nb_eco": 1,
+    "nb_ia": 2,
+    "auteurs": "Guglielmo Pescatore, Greta Iapalucci",
+    "signal": false
+  },
+  {
+    "id": "arxiv-2612.07857v1",
+    "titre": "Learned Behavior as Ambient Authority: Confining Cross-Context Disclosure Drift in Self-Evolving LLM Agents",
+    "url": "https://arxiv.org/abs/2612.07857v1",
+    "source": "arXiv cs.LG / cs.CL / stat.ML (filtre economie)",
+    "type": "papier",
+    "date_publication": "2026-12-04",
+    "themes": [
+      "llm",
+      "politique-publique",
+      "donnees"
+    ],
+    "score": 1,
+    "nb_eco": 1,
+    "nb_ia": 1,
+    "auteurs": "Faouzi El Yagoubi, Alejandro Quintero, Ranwa Al Mallah",
+    "signal": false
+  },
+  {
+    "id": "arxiv-2612.07757v1",
+    "titre": "Pypomp: Inference for partially observed Markov process models in Python with JAX",
+    "url": "https://arxiv.org/abs/2612.07757v1",
+    "source": "arXiv cs.LG / cs.CL / stat.ML (filtre economie)",
+    "type": "papier",
+    "date_publication": "2026-12-04",
+    "themes": [
+      "outils-recherche",
+      "donnees"
+    ],
+    "score": 0,
+    "nb_eco": 1,
+    "nb_ia": 0,
+    "auteurs": "Aaron J. Abkemeier, Jun Chen, Kevin Tan, Jesse Wheeler, Bo Yang, Kunyang He, Jonathan Terhorst, Aaron A. King, Giles Hooker, Edward L. Ionides",
+    "signal": false
+  },
+  {
+    "id": "arxiv-2612.07748v1",
+    "titre": "Distillation Without Completion: Decoupling On-Policy Distillation from Full Vocabularies and Full Rollouts",
+    "url": "https://arxiv.org/abs/2612.07748v1",
+    "source": "arXiv cs.LG / cs.CL / stat.ML (filtre economie)",
+    "type": "papier",
+    "date_publication": "2026-12-04",
+    "themes": [
+      "inference-causale",
+      "politique-publique"
+    ],
+    "score": 0,
+    "nb_eco": 2,
+    "nb_ia": 0,
+    "auteurs": "Yuyang Zhang, Yuxin Li",
+    "signal": false
+  },
+  {
+    "id": "arxiv-2612.07744v1",
+    "titre": "Steering Flexible-Size Molecular Generation via RL on Trans-Dimensional Flows",
+    "url": "https://arxiv.org/abs/2612.07744v1",
+    "source": "arXiv cs.LG / cs.CL / stat.ML (filtre economie)",
+    "type": "papier",
+    "date_publication": "2026-12-04",
+    "themes": [
+      "politique-publique"
+    ],
+    "score": 0,
+    "nb_eco": 1,
+    "nb_ia": 0,
+    "auteurs": "Adrien Goldszal, Malte Franke, Andreas Krause",
+    "signal": false
+  },
+  {
+    "id": "arxiv-2612.07732v1",
+    "titre": "One Reeds--Shepp Primitive at a Time: Learning Long-Horizon Closed-Loop Planning",
+    "url": "https://arxiv.org/abs/2612.07732v1",
+    "source": "arXiv cs.LG / cs.CL / stat.ML (filtre economie)",
+    "type": "papier",
+    "date_publication": "2026-12-04",
+    "themes": [
+      "prevision",
+      "politique-publique",
+      "donnees"
+    ],
+    "score": 0,
+    "nb_eco": 1,
+    "nb_ia": 0,
+    "auteurs": "Ibrahim Ibrahim, Wilm Decré",
+    "signal": false
+  },
+  {
+    "id": "arxiv-2612.07726v1",
+    "titre": "The Data Processing Inequality for Divergences and its Gap",
+    "url": "https://arxiv.org/abs/2612.07726v1",
+    "source": "arXiv cs.LG / cs.CL / stat.ML (filtre economie)",
+    "type": "papier",
+    "date_publication": "2026-12-04",
+    "themes": [
+      "donnees"
+    ],
+    "score": 0,
+    "nb_eco": 1,
+    "nb_ia": 0,
+    "auteurs": "Raphael Sayer, Robert C. Williamson",
+    "signal": false
+  },
+  {
+    "id": "arxiv-2612.07725v1",
+    "titre": "ProtoFlowTS: Retrieval-Grounded Residual Flow for Text-Conditioned Time Series Generation",
+    "url": "https://arxiv.org/abs/2612.07725v1",
+    "source": "arXiv cs.LG / cs.CL / stat.ML (filtre economie)",
+    "type": "papier",
+    "date_publication": "2026-12-04",
+    "themes": [
+      "outils-recherche"
+    ],
+    "score": 0,
+    "nb_eco": 1,
+    "nb_ia": 0,
+    "auteurs": "Wei Li, Jingge Xiao, Xiaofan Li, Li Sheng, Meng Li, Haipeng Dai, Guihai Chen",
+    "signal": false
+  },
+  {
+    "id": "arxiv-2612.07719v1",
+    "titre": "Sensing Downstream Uncertainty via Spectral-Adaptive Conformal Prediction",
+    "url": "https://arxiv.org/abs/2612.07719v1",
+    "source": "arXiv cs.LG / cs.CL / stat.ML (filtre economie)",
+    "type": "papier",
+    "date_publication": "2026-12-04",
+    "themes": [
+      "prevision",
+      "outils-recherche",
+      "donnees"
+    ],
+    "score": 2,
+    "nb_eco": 1,
+    "nb_ia": 2,
+    "auteurs": "Luis Marchante Arjona, Protim Bhattacharjee, Peter Jung",
+    "signal": false
+  },
+  {
+    "id": "arxiv-2612.07687v1",
+    "titre": "Representing Uncertainty in Stochastic Programming Using SPNs",
+    "url": "https://arxiv.org/abs/2612.07687v1",
+    "source": "arXiv cs.LG / cs.CL / stat.ML (filtre economie)",
+    "type": "papier",
+    "date_publication": "2026-12-04",
+    "themes": [
+      "politique-publique",
+      "donnees"
+    ],
+    "score": 0,
+    "nb_eco": 1,
+    "nb_ia": 0,
+    "auteurs": "Nicolas Mauricio Cuadrado, Jiří Němeček, Martin Takáč, Tomáš Pevný, Jakub Mareček",
+    "signal": false
+  },
+  {
+    "id": "arxiv-2612.07658v1",
+    "titre": "Fast and accessible day-ahead electricity price forecasting with next-generation reservoir computing",
+    "url": "https://arxiv.org/abs/2612.07658v1",
+    "source": "arXiv cs.LG / cs.CL / stat.ML (filtre economie)",
+    "type": "papier",
+    "date_publication": "2026-12-04",
+    "themes": [
+      "prevision",
+      "politique-publique",
+      "outils-recherche"
+    ],
+    "score": 1,
+    "nb_eco": 1,
+    "nb_ia": 1,
+    "auteurs": "Roman Lind, Karoline Brucke, Davide Prosperino, Sagar Pandit, Christoph Räth",
+    "signal": false
+  },
+  {
+    "id": "arxiv-2612.07644v1",
+    "titre": "How Much Usable Scientific Knowledge Do Zero-Shot LLMs Bring? A Controlled Evaluation Protocol Applied to Tropical Cyclones",
+    "url": "https://arxiv.org/abs/2612.07644v1",
+    "source": "arXiv cs.LG / cs.CL / stat.ML (filtre economie)",
+    "type": "papier",
+    "date_publication": "2026-12-04",
+    "themes": [
+      "llm",
+      "prevision",
+      "politique-publique"
+    ],
+    "score": 2,
+    "nb_eco": 1,
+    "nb_ia": 2,
+    "auteurs": "Xiaoning Yu, Lei Liu, Wuyang Zhang, Jiahui Huang, Bin Li",
+    "signal": false
+  },
+  {
+    "id": "arxiv-2612.07642v1",
+    "titre": "Logarithmic Interventions Suffice for Nonlinear Causal Representation Learning",
+    "url": "https://arxiv.org/abs/2612.07642v1",
+    "source": "arXiv cs.LG / cs.CL / stat.ML (filtre economie)",
+    "type": "papier",
+    "date_publication": "2026-12-04",
+    "themes": [
+      "inference-causale"
+    ],
+    "score": 0,
+    "nb_eco": 1,
+    "nb_ia": 0,
+    "auteurs": "Haofan Cao, Zichen Hao, Zhichao You, Liang Guo, Tianrui Li",
     "signal": false
   },
   {
@@ -361,6 +751,20 @@
     "nb_eco": 3,
     "nb_ia": 0,
     "auteurs": "Cevat Giray Aksoy, Aleks Bendaj, Tim Deisemann, Pablo García Guzmán, Helena Schweiger",
+    "signal": false
+  },
+  {
+    "id": "arxiv-2612.06569v1",
+    "titre": "Inconsistency of Deep Random Forests",
+    "url": "https://arxiv.org/abs/2612.06569v1",
+    "source": "arXiv econ.EM / econ.GN",
+    "type": "papier",
+    "date_publication": "2026-12-03",
+    "themes": [],
+    "score": 0,
+    "nb_eco": 0,
+    "nb_ia": 1,
+    "auteurs": "Denis Chetverikov, Azeem Shaikh, Daniel Wilhelm",
     "signal": false
   },
   {
