@@ -6,6 +6,34 @@
     <description>Veille automatisee IA, economie et machine learning, selon des criteres thematiques definis par un economiste.</description>
     <language>fr-ca</language>
     <item>
+      <title>CAFE: Cost-efficient Agentic Explanation of SAE Features via Stagnation-aware Early Stopping</title>
+      <link>https://arxiv.org/abs/2612.17119v1</link>
+      <guid isPermaLink="false">arxiv-2612.17119v1</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Le cadre automatisé CAFE introduit une règle d'arrêt fondée sur la stagnation pour interrompre les raffinements improductifs lors de l'explication des caractéristiques des auto-encodeurs épars des grands modèles linguistiques. Les expériences démontrent que cette méthode réduit considérablement la consommation de jetons tout en maintenant une qualité d'explication compétitive par rapport aux systèmes itératifs existants.</description>
+    </item>
+    <item>
+      <title>Would Firms Adopt LLM Pricing Agents? Algorithm-Choice Equilibria, Punishment Tests and Finite-Horizon Play</title>
+      <link>https://arxiv.org/abs/2612.15329v1</link>
+      <guid isPermaLink="false">arxiv-2612.15329v1</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Dans un jeu de choix algorithmique en duopole de Bertrand, l'adoption mutuelle d'un agent Gemini lisant l'historique période par période constitue l'unique équilibre de Nash et fait passer la part réalisée de la marge monopolistique de 0,35-0,39 à 0,88. Cet agent dissuade les baisses de prix par une réponse d'alignement d'une période pour un facteur d'actualisation d'au moins 0,9, et ne commence à sous-coter le prix de monopole qu'une ou deux périodes avant le terme dans les jeux à horizon fini.</description>
+    </item>
+    <item>
+      <title>Structural Macroeconomics with AI Agents</title>
+      <link>https://arxiv.org/abs/2612.14106v1</link>
+      <guid isPermaLink="false">arxiv-2612.14106v1</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Cette étude propose une méthode d'estimation et de simulation de modèles macroéconomiques structurels dynamiques dans laquelle la règle de décision à anticipations rationnelles est remplacée par un grand modèle de langage pré-entraîné. Appliquée à un modèle de cycle de vie de la consommation avec risque de chômage, cette approche reproduit simultanément plusieurs régularités empiriques de consommation manquées par le modèle rationnel et permet d'évaluer des réformes contre-factuelles de l'assurance sociale.</description>
+    </item>
+    <item>
+      <title>Chat-First Data Analytics</title>
+      <link>https://arxiv.org/abs/2612.11415v1</link>
+      <guid isPermaLink="false">arxiv-2612.11415v1</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Pour résoudre les problèmes de confidentialité et de reproductibilité posés par l'analyse automatique de données sur ChatGPT, cet article présente une méthode séparant l'interprétation de l'intention de l'utilisateur de l'exécution de calculs pré-validés sur les seules métadonnées. Déployée dans la bibliothèque Rust prompt2analytics, cette architecture intègre 143 méthodes économétriques et statistiques validées par rapport au logiciel R, et complète avec succès 95,8 % des étapes d'évaluation de bout en bout.</description>
+    </item>
+    <item>
       <title>A Scenario-Based Comparative Analysis of Forecasting Methods for Multivariate Time Series</title>
       <link>https://arxiv.org/abs/2612.07826v1</link>
       <guid isPermaLink="false">arxiv-2612.07826v1</guid>
@@ -186,34 +214,6 @@
       <guid isPermaLink="false">voxeu-columns-trust-beyond-face-face-contact-ai-and-future-finance</guid>
       <pubDate>Wed, 11 Nov 2026 00:00:00 +0000</pubDate>
       <description>L'intelligence artificielle fait peser de nouvelles menaces sur la confiance qui fonde le système financier, notamment à travers les deepfakes, le clonage vocal et l'adoption par les agents autonomes de règles de décision ininterprétables par les humains. Les politiques publiques doivent ainsi s'adapter pour maintenir la responsabilité des acteurs, renforcer la résilience face à la fraude et protéger la confiance institutionnelle.</description>
-    </item>
-    <item>
-      <title>AI as Shared Business Infrastructure: Firm Growth and the Distribution of Gains</title>
-      <link>https://www.nber.org/papers/w36003#fromrss</link>
-      <guid isPermaLink="false">nber-https-www-nber-org-papers-w36003-fromrss</guid>
-      <pubDate>Mon, 09 Nov 2026 00:00:00 +0000</pubDate>
-      <description>L'intégration d'un système d'IA générative dans le logiciel de gestion d'une grande plateforme chinoise de commerce électronique en 2024 a augmenté les ventes mensuelles des entreprises de 51,6 %, une progression portée par une hausse de 47,0 % des commandes chez celles réalisant moins de 5 millions de RMB de ventes annuelles. Les gains proportionnels les plus élevés bénéficient aux plus petites structures, l'IA réduisant les coûts du travail de routine et les frictions d'information pour leur permettre d'attirer plus de clients et d'accélérer le renouvellement de leurs produits.</description>
-    </item>
-    <item>
-      <title>Unlocking supervisory effectiveness in credit risk: insights from the ECB’s supervisory findings and measures</title>
-      <link>https://www.ecb.europa.eu//pub/pdf/scpwps/ecb.wp3308~a6e82e37aa.en.pdf</link>
-      <guid isPermaLink="false">bce-ww-ecb-europa-eu-pub-pdf-scpwps-ecb-wp3308-a6e82e37aa-en-pdf</guid>
-      <pubDate>Mon, 09 Nov 2026 00:00:00 +0000</pubDate>
-      <description>À partir de données confidentielles de la supervision bancaire de la Banque centrale européenne portant sur 8 106 mesures émises et clôturées entre 2016 et 2025, cette étude évalue l'efficacité du contrôle du risque de crédit au moyen d'un indicateur construit par un modèle de langage. Les résultats montrent que les inspections sur place et une gouvernance solide accélèrent et améliorent la remédiation des déficiences, alors que les mesures relatives aux données, au reporting et aux technologies de l'information nécessitent des délais plus longs et aboutissent moins souvent à une correction complète.</description>
-    </item>
-    <item>
-      <title>Dull, Dirty, Dangerous? Working Conditions and the Limits of Occupational AI Exposure</title>
-      <link>https://arxiv.org/abs/2611.06888v1</link>
-      <guid isPermaLink="false">arxiv-2611.06888v1</guid>
-      <pubDate>Wed, 04 Nov 2026 00:00:00 +0000</pubDate>
-      <description>L'étude analyse la relation entre les conditions de travail fastidieuses, salissantes ou dangereuses et l'exposition professionnelle à l'intelligence artificielle à partir de 754 professions aux États-Unis. Les résultats montrent qu'une exposition accrue à l'IA est associée à des scores de pénibilité plus faibles, bien que cette relation s'atténue ou s'annule après ajustement pour les exigences physiques, le niveau de formation et les salaires.</description>
-    </item>
-    <item>
-      <title>Decision Models as Scalable Economic Surrogates that Capture Human Variation</title>
-      <link>https://arxiv.org/abs/2611.05553v1</link>
-      <guid isPermaLink="false">arxiv-2611.05553v1</guid>
-      <pubDate>Tue, 03 Nov 2026 00:00:00 +0000</pubDate>
-      <description>Les modèles de décision, une nouvelle classe de modèles d'intelligence artificielle qui fournissent des réponses rapides et retournent une distribution de probabilité sur un ensemble fixe d'options, constituent des candidats prometteurs pour remplacer les humains dans les simulations économiques et les enquêtes, face aux modèles de langage de grande taille qui sont coûteux à grande échelle et sous-représentent la variation du comportement humain. Une évaluation comparant dix modèles de décision avec huit modèles de langage de grande taille dans trois contextes économiques montre que les modèles de décision les plus performants reproduisent mieux la variation des réponses humaines que les modèles de langage de grande taille, tout en étant environ dix fois plus rapides et potentiellement plus de cent fois moins chers.</description>
     </item>
   </channel>
 </rss>

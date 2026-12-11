@@ -1,5 +1,96 @@
 [
   {
+    "id": "arxiv-2612.17119v1",
+    "titre": "CAFE: Cost-efficient Agentic Explanation of SAE Features via Stagnation-aware Early Stopping",
+    "url": "https://arxiv.org/abs/2612.17119v1",
+    "source": "arXiv cs.LG / cs.CL / stat.ML (filtre economie)",
+    "type": "papier",
+    "date_publication": "2026-12-10",
+    "resume_fr": "Le cadre automatisé CAFE introduit une règle d'arrêt fondée sur la stagnation pour interrompre les raffinements improductifs lors de l'explication des caractéristiques des auto-encodeurs épars des grands modèles linguistiques. Les expériences démontrent que cette méthode réduit considérablement la consommation de jetons tout en maintenant une qualité d'explication compétitive par rapport aux systèmes itératifs existants.",
+    "angle_eco": "La réduction des coûts de calcul liés à l'explicabilité des autoencodeurs parcimonieux repose sur l'interruption précoce des processus d'itération lorsque leurs gains marginaux stagnent, réalisant ainsi un compromis efficace entre la consommation de jetons et la qualité des explications.",
+    "themes": [
+      "llm",
+      "outils-recherche"
+    ],
+    "score": 4,
+    "nb_eco": 2,
+    "nb_ia": 2,
+    "auteurs": "Jiaojiao Han, Zhenjie Wan, Xiujin Liu, Jinman Zhao, Minghao Guo, Mengru Wang, Julian McAuley, Xin Xu",
+    "signal": false,
+    "llm": "gemini-3.6-flash",
+    "resume_en": "Iterative agentic explainers for Sparse Autoencoder (SAE) features often consume substantial tokens due to prolonged, unproductive hypothesis refinement. To address this inefficiency, the CAFE framework uses a stagnation-aware handoff rule and TokenChange verification evidence to substantially reduce token consumption while maintaining competitive explanation quality.",
+    "angle_eco_en": "Iterative hypothesis refinement in automated feature explanation workflows often yields diminishing marginal returns at high token costs, creating an inefficiency that can be resolved by terminating unproductive tests through stagnation-aware early stopping rules to optimize the trade-off between explanation quality and computational expenditure."
+  },
+  {
+    "id": "arxiv-2612.15329v1",
+    "titre": "Would Firms Adopt LLM Pricing Agents? Algorithm-Choice Equilibria, Punishment Tests and Finite-Horizon Play",
+    "url": "https://arxiv.org/abs/2612.15329v1",
+    "source": "arXiv econ.EM / econ.GN",
+    "type": "papier",
+    "date_publication": "2026-12-09",
+    "resume_fr": "Dans un jeu de choix algorithmique en duopole de Bertrand, l'adoption mutuelle d'un agent Gemini lisant l'historique période par période constitue l'unique équilibre de Nash et fait passer la part réalisée de la marge monopolistique de 0,35-0,39 à 0,88. Cet agent dissuade les baisses de prix par une réponse d'alignement d'une période pour un facteur d'actualisation d'au moins 0,9, et ne commence à sous-coter le prix de monopole qu'une ou deux périodes avant le terme dans les jeux à horizon fini.",
+    "angle_eco": "L'émergence d'un équilibre d'adoption mutuelle d'agents de tarification fondés sur de grands modèles de langage hausse fortement les prix vers la marge monopolistique, même si leur pouvoir dissuasif se réduit à une punition d'une seule période et que la collusion s'effondre peu avant l'échéance d'un jeu à horizon fini.",
+    "themes": [
+      "llm",
+      "donnees"
+    ],
+    "score": 3,
+    "nb_eco": 1,
+    "nb_ia": 3,
+    "auteurs": "Martin Bichler, Philip Hierhager, Kassian Köck, Fabian Pieroth",
+    "signal": false,
+    "llm": "gemini-3.6-flash",
+    "resume_en": "In an algorithm-choice game among twelve candidate methods, mutual adoption of a Gemini pricing agent reading period-by-period histories is the unique Nash equilibrium, raising the equilibrium price elevation from 0.35-0.39 to 0.88 of the monopoly markup. The pricing agents deter price cuts through a one-period matching response for discount factors of at least 0.9, and in finite-horizon settings, they undercut the monopoly price only one or two periods before the end in 78 of 80 runs rather than fully unraveling to marginal-cost pricing.",
+    "angle_eco_en": "The adoption of large language model pricing agents in repeated Bertrand competition constitutes a unique equilibrium that significantly inflates market prices toward monopoly markups through short-term matching responses to deviations, even though the agents fail pure backward induction in finite horizons."
+  },
+  {
+    "id": "arxiv-2612.14106v1",
+    "titre": "Structural Macroeconomics with AI Agents",
+    "url": "https://arxiv.org/abs/2612.14106v1",
+    "source": "arXiv econ.EM / econ.GN",
+    "type": "papier",
+    "date_publication": "2026-12-08",
+    "resume_fr": "Cette étude propose une méthode d'estimation et de simulation de modèles macroéconomiques structurels dynamiques dans laquelle la règle de décision à anticipations rationnelles est remplacée par un grand modèle de langage pré-entraîné. Appliquée à un modèle de cycle de vie de la consommation avec risque de chômage, cette approche reproduit simultanément plusieurs régularités empiriques de consommation manquées par le modèle rationnel et permet d'évaluer des réformes contre-factuelles de l'assurance sociale.",
+    "angle_eco": "Le remplacement des règles de décision à anticipations rationnelles par des grands modèles de langage pré-entraînés dans les modèles macroéconomiques structurels permet de reproduire simultanément plusieurs régularités empiriques de consommation et d'évaluer des réformes d'assurance sociale.",
+    "themes": [
+      "llm",
+      "travail-emploi",
+      "politique-publique"
+    ],
+    "score": 3,
+    "nb_eco": 3,
+    "nb_ia": 1,
+    "auteurs": "Antonio Coppola, Andreas Schaab",
+    "signal": false,
+    "llm": "gemini-3.6-flash",
+    "resume_en": "The paper proposes a framework for estimating dynamic structural macroeconomic models by replacing traditional rational-expectations decision rules with pre-trained large language models. Applied to a calibrated two-asset life-cycle model with unemployment risk, these AI agents match standard untargeted moments while jointly reproducing empirical consumption puzzles that rational benchmarks miss, such as spending cliffs at benefit exhaustion and large marginal propensities to consume out of windfalls.",
+    "angle_eco_en": "Substituting pre-trained large language models for rational-expectations decision rules in dynamic structural macroeconomic models enables the simultaneous resolution of multiple empirical consumption puzzles that traditional rational benchmarks miss, thereby improving counterfactual policy analysis."
+  },
+  {
+    "id": "arxiv-2612.11415v1",
+    "titre": "Chat-First Data Analytics",
+    "url": "https://arxiv.org/abs/2612.11415v1",
+    "source": "arXiv econ.EM / econ.GN",
+    "type": "papier",
+    "date_publication": "2026-12-07",
+    "resume_fr": "Pour résoudre les problèmes de confidentialité et de reproductibilité posés par l'analyse automatique de données sur ChatGPT, cet article présente une méthode séparant l'interprétation de l'intention de l'utilisateur de l'exécution de calculs pré-validés sur les seules métadonnées. Déployée dans la bibliothèque Rust prompt2analytics, cette architecture intègre 143 méthodes économétriques et statistiques validées par rapport au logiciel R, et complète avec succès 95,8 % des étapes d'évaluation de bout en bout.",
+    "angle_eco": "Garantir la confidentialité et la reproductibilité des analyses économétriques guidées par langage naturel repose sur la séparation entre l'interprétation de l'intention par le modèle de langage et l'exécution du calcul, l'utilisation de méthodes statistiques pré-validées et la transmission exclusive de métadonnées ou d'agrégats.",
+    "themes": [
+      "llm",
+      "outils-recherche",
+      "donnees"
+    ],
+    "score": 6,
+    "nb_eco": 2,
+    "nb_ia": 3,
+    "auteurs": "Ulrich Matter",
+    "signal": true,
+    "llm": "gemini-3.6-flash",
+    "resume_en": "To address data-privacy, reproducibility, and verifiability issues in conventional large language model data workflows, this paper presents a chat-first data analytics framework that separates interpretation from computation and transmits only metadata and aggregates rather than raw datasets. The framework is realized through prompt2analytics, a Rust library exposing 143 statistical and econometric methods validated against R reference cases, which completed 95.8 percent of scored steps during an end-to-end system evaluation.",
+    "angle_eco_en": "Relying on large language models to generate and execute code on remote servers threatens data privacy and research reproducibility, an issue addressed by separating intent interpretation from computation, using pre-validated econometric tools, and transmitting only metadata and aggregates to the model.",
+    "deja_signal": true
+  },
+  {
     "id": "arxiv-2612.07826v1",
     "titre": "A Scenario-Based Comparative Analysis of Forecasting Methods for Multivariate Time Series",
     "url": "https://arxiv.org/abs/2612.07826v1",
