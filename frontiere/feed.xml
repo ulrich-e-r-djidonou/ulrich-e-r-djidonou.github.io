@@ -20,11 +20,25 @@
       <description>Dans un jeu de choix algorithmique en duopole de Bertrand, l'adoption mutuelle d'un agent Gemini lisant l'historique période par période constitue l'unique équilibre de Nash et fait passer la part réalisée de la marge monopolistique de 0,35-0,39 à 0,88. Cet agent dissuade les baisses de prix par une réponse d'alignement d'une période pour un facteur d'actualisation d'au moins 0,9, et ne commence à sous-coter le prix de monopole qu'une ou deux périodes avant le terme dans les jeux à horizon fini.</description>
     </item>
     <item>
+      <title>AI advice and the transmission from expectations to economic decisions</title>
+      <link>https://cepr.org/voxeu/columns/ai-advice-and-transmission-expectations-economic-decisions</link>
+      <guid isPermaLink="false">voxeu-s-ai-advice-and-transmission-expectations-economic-decisions</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Une expérience d'enquête aléatoire auprès d'environ 4 000 ménages américains montre que les conseils d'un assistant d'intelligence artificielle, recommandant principalement de réduire les dépenses, modifient l'impact des anticipations d'inflation sur les choix budgétaires. Ces recommandations altèrent ainsi la transmission des croyances vers les dépenses prévues et réelles, démontrant la malléabilité du passage des anticipations aux actions économiques.</description>
+    </item>
+    <item>
       <title>Structural Macroeconomics with AI Agents</title>
       <link>https://arxiv.org/abs/2612.14106v1</link>
       <guid isPermaLink="false">arxiv-2612.14106v1</guid>
       <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
       <description>Cette étude propose une méthode d'estimation et de simulation de modèles macroéconomiques structurels dynamiques dans laquelle la règle de décision à anticipations rationnelles est remplacée par un grand modèle de langage pré-entraîné. Appliquée à un modèle de cycle de vie de la consommation avec risque de chômage, cette approche reproduit simultanément plusieurs régularités empiriques de consommation manquées par le modèle rationnel et permet d'évaluer des réformes contre-factuelles de l'assurance sociale.</description>
+    </item>
+    <item>
+      <title>The ECB in national parliaments: mapping discourse and its drivers</title>
+      <link>https://www.ecb.europa.eu//pub/pdf/scpwps/ecb.wp3316~964dc1dc2a.en.pdf</link>
+      <guid isPermaLink="false">bce-ww-ecb-europa-eu-pub-pdf-scpwps-ecb-wp3316-964dc1dc2a-en-pdf</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <description>À partir d'une nouvelle base de données de discours parlementaires dans la zone euro, cette étude montre que l'attention portée à la Banque centrale européenne varie selon les pays et s'accroît lors des crises et des interventions de politique monétaire. L'analyse indique que ce discours évolue selon les conditions macroéconomiques et financières tout en étant structuré par l'idéologie politique, les partis populistes mentionnant plus souvent la politique monétaire et la gauche l'emploi et les salaires.</description>
     </item>
     <item>
       <title>Chat-First Data Analytics</title>
@@ -200,20 +214,6 @@
       <guid isPermaLink="false">voxeu-g-voxeu-columns-reading-economy-earnings-calls-generative-ai</guid>
       <pubDate>Thu, 12 Nov 2026 00:00:00 +0000</pubDate>
       <description>Pour pallier la lenteur et la difficulté de collecte des statistiques officielles, une approche fondée sur l'intelligence artificielle générative analyse les perspectives économiques des dirigeants lors de plus de 120 000 conférences de résultats d'entreprises aux États-Unis. L'indicateur issu de cette analyse prédit le PIB, l'emploi et les salaires au-delà du trimestre suivant, tout en fournissant des informations que les prévisionnistes professionnels ne possèdent pas.</description>
-    </item>
-    <item>
-      <title>FEDS Paper: Artificial Intelligence and the U.S. Economy: Current Evidence</title>
-      <link>https://www.federalreserve.gov/econres/feds/artificial-intelligence-and-the-us-economy-current-evidence.htm</link>
-      <guid isPermaLink="false">fed-ificial-intelligence-and-the-us-economy-current-evidence-htm</guid>
-      <pubDate>Thu, 12 Nov 2026 00:00:00 +0000</pubDate>
-      <description>Aux États-Unis, la forte hausse des investissements dans les centres de données et l'adoption croissante de l'intelligence artificielle font monter les prix d'intrants informatiques comme les puces mémoire. En revanche, les effets de l'intelligence artificielle sur le marché du travail et sur la croissance de la productivité globale restent faibles pour l'instant.</description>
-    </item>
-    <item>
-      <title>Trust beyond face-to-face contact: AI and the future of finance</title>
-      <link>https://cepr.org/voxeu/columns/trust-beyond-face-face-contact-ai-and-future-finance</link>
-      <guid isPermaLink="false">voxeu-columns-trust-beyond-face-face-contact-ai-and-future-finance</guid>
-      <pubDate>Wed, 11 Nov 2026 00:00:00 +0000</pubDate>
-      <description>L'intelligence artificielle fait peser de nouvelles menaces sur la confiance qui fonde le système financier, notamment à travers les deepfakes, le clonage vocal et l'adoption par les agents autonomes de règles de décision ininterprétables par les humains. Les politiques publiques doivent ainsi s'adapter pour maintenir la responsabilité des acteurs, renforcer la résilience face à la fraude et protéger la confiance institutionnelle.</description>
     </item>
   </channel>
 </rss>

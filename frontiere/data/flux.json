@@ -44,6 +44,28 @@
     "angle_eco_en": "The adoption of large language model pricing agents in repeated Bertrand competition constitutes a unique equilibrium that significantly inflates market prices toward monopoly markups through short-term matching responses to deviations, even though the agents fail pure backward induction in finite horizons."
   },
   {
+    "id": "voxeu-s-ai-advice-and-transmission-expectations-economic-decisions",
+    "titre": "AI advice and the transmission from expectations to economic decisions",
+    "url": "https://cepr.org/voxeu/columns/ai-advice-and-transmission-expectations-economic-decisions",
+    "source": "VoxEU / CEPR",
+    "type": "article",
+    "date_publication": "2026-12-09",
+    "resume_fr": "Une expérience d'enquête aléatoire auprès d'environ 4 000 ménages américains montre que les conseils d'un assistant d'intelligence artificielle, recommandant principalement de réduire les dépenses, modifient l'impact des anticipations d'inflation sur les choix budgétaires. Ces recommandations altèrent ainsi la transmission des croyances vers les dépenses prévues et réelles, démontrant la malléabilité du passage des anticipations aux actions économiques.",
+    "angle_eco": "Les conseils dispensés par les assistants d'intelligence artificielle sur le budget des ménages modifient la façon dont leurs anticipations d'inflation se traduisent en dépenses planifiées et réelles, rendant ainsi malléable la transmission des croyances aux décisions économiques.",
+    "themes": [
+      "llm",
+      "donnees",
+      "macro-finance"
+    ],
+    "score": 3,
+    "nb_eco": 3,
+    "nb_ia": 1,
+    "auteurs": "Yuriy Gorodnichenko, Philipp Heil",
+    "signal": false,
+    "llm": "gemini-3.6-flash",
+    "angle_eco_en": "Personalized advice from AI assistants alters the way household inflation expectations translate into planned and actual spending, rendering the pass-through from economic beliefs to actions malleable."
+  },
+  {
     "id": "arxiv-2612.14106v1",
     "titre": "Structural Macroeconomics with AI Agents",
     "url": "https://arxiv.org/abs/2612.14106v1",
@@ -67,6 +89,29 @@
     "angle_eco_en": "Substituting pre-trained large language models for rational-expectations decision rules in dynamic structural macroeconomic models enables the simultaneous resolution of multiple empirical consumption puzzles that traditional rational benchmarks miss, thereby improving counterfactual policy analysis."
   },
   {
+    "id": "bce-ww-ecb-europa-eu-pub-pdf-scpwps-ecb-wp3316-964dc1dc2a-en-pdf",
+    "titre": "The ECB in national parliaments: mapping discourse and its drivers",
+    "url": "https://www.ecb.europa.eu//pub/pdf/scpwps/ecb.wp3316~964dc1dc2a.en.pdf",
+    "source": "Banque centrale europeenne (BCE), working papers",
+    "type": "papier",
+    "date_publication": "2026-12-08",
+    "resume_fr": "À partir d'une nouvelle base de données de discours parlementaires dans la zone euro, cette étude montre que l'attention portée à la Banque centrale européenne varie selon les pays et s'accroît lors des crises et des interventions de politique monétaire. L'analyse indique que ce discours évolue selon les conditions macroéconomiques et financières tout en étant structuré par l'idéologie politique, les partis populistes mentionnant plus souvent la politique monétaire et la gauche l'emploi et les salaires.",
+    "angle_eco": "L'attention accordée à la Banque centrale européenne dans les parlements nationaux de la zone euro s'intensifie lors des crises et dépend directement de la conjoncture macroéconomique ainsi que des orientations idéologiques des partis politiques.",
+    "themes": [
+      "llm",
+      "travail-emploi",
+      "politique-publique"
+    ],
+    "score": 5,
+    "nb_eco": 5,
+    "nb_ia": 1,
+    "auteurs": "",
+    "signal": false,
+    "llm": "gemini-3.6-flash",
+    "resume_en": "Using a novel dataset of parliamentary speeches, this paper analyzes discussions of the European Central Bank across euro area national parliaments, documenting cross-country variation and spikes in attention during crises and policy interventions. The study shows that parliamentary discourse is shaped by macroeconomic conditions and political ideology, with left-leaning parties focusing more on unemployment and wages and populist parties referring more frequently to monetary policy.",
+    "angle_eco_en": "Parliamentary discourse on the European Central Bank across euro area member states is systematically driven by political ideology, macroeconomic and financial conditions, and central bank policy interventions during economic crises."
+  },
+  {
     "id": "arxiv-2612.11415v1",
     "titre": "Chat-First Data Analytics",
     "url": "https://arxiv.org/abs/2612.11415v1",
@@ -84,7 +129,7 @@
     "nb_eco": 2,
     "nb_ia": 3,
     "auteurs": "Ulrich Matter",
-    "signal": true,
+    "signal": false,
     "llm": "gemini-3.6-flash",
     "resume_en": "To address data-privacy, reproducibility, and verifiability issues in conventional large language model data workflows, this paper presents a chat-first data analytics framework that separates interpretation from computation and transmits only metadata and aggregates rather than raw datasets. The framework is realized through prompt2analytics, a Rust library exposing 143 statistical and econometric methods validated against R reference cases, which completed 95.8 percent of scored steps during an end-to-end system evaluation.",
     "angle_eco_en": "Relying on large language models to generate and execute code on remote servers threatens data privacy and research reproducibility, an issue addressed by separating intent interpretation from computation, using pre-validated econometric tools, and transmitting only metadata and aggregates to the model.",
@@ -2005,29 +2050,5 @@
     "llm": "claude-haiku-4-5",
     "resume_en": "Artificial intelligence models transform economic measurement by converting unstructured data into structured variables at low cost, shifting the methodological bottleneck from finding scalable measures to choosing among multiple plausible options. This paper provides guidance across three stages of the measurement pipeline and demonstrates how appropriately designed validation samples enable valid inference even when artificial intelligence predictions are arbitrarily biased.",
     "angle_eco_en": "When artificial intelligence generates multiple plausible measures of the same economic phenomenon from unstructured data, researchers face the challenge of selecting among alternatives that may yield different empirical conclusions without explicit validation criteria to anchor measurement to observable outcomes."
-  },
-  {
-    "id": "arxiv-2609.14750v1",
-    "titre": "Redistributive Policies for the Times of Transformative AI",
-    "url": "https://arxiv.org/abs/2609.14750v1",
-    "source": "arXiv econ.EM / econ.GN",
-    "type": "papier",
-    "date_publication": "2026-09-13",
-    "resume_fr": "L'arrivée d'une intelligence artificielle transformatrice devrait réduire la part du travail et accroître les inégalités de revenus et de richesse, tandis que la croissance économique s'accélère mais profite principalement à un groupe restreint d'individus et d'entreprises. Les auteurs examinent les politiques redistributives proposées pour cette ère, notamment le revenu de base universel, le capital de base universel, et diverses taxes sur le capital, les robots et la richesse, en arguant que les politiques capables de distribuer largement les rentes du capital, comme le capital de base universel ou le revenu de base universel financé par des impôts sur le capital, sont les plus susceptibles de réduire durablement les inégalités.",
-    "angle_eco": "L'automatisation généralisée attendue après l'arrivée d'une intelligence artificielle transformatrice risque de réduire la part du travail dans le revenu et d'accroître les inégalités de revenus et de richesse, ce qui justifie d'examiner les politiques redistributives capables de distribuer largement les rentes du capital, notamment celles provenant du calcul informatique et des robots.",
-    "themes": [
-      "travail-emploi",
-      "politique-publique",
-      "outils-recherche"
-    ],
-    "score": 10,
-    "nb_eco": 6,
-    "nb_ia": 2,
-    "auteurs": "Jakub Growiec, Klaus Prettner, Maciej Szkróbka",
-    "signal": false,
-    "llm": "claude-haiku-4-5",
-    "resume_en": "The paper surveys redistributive policies designed to address the expected increase in income and wealth inequality following the arrival of transformative artificial intelligence, which is anticipated to accelerate economic growth while concentrating gains among a narrow group. The authors argue that policies enabling broad distribution of capital rents, such as universal basic capital or universal basic income financed through capital taxes, are most likely to achieve lasting inequality reductions in an economy dominated by transformative AI.",
-    "angle_eco_en": "Transformative artificial intelligence is expected to concentrate economic gains among a narrow group of individuals and firms while decreasing the labor share and increasing income and wealth inequality, creating a need to evaluate redistributive mechanisms such as universal basic income, universal basic capital, and various forms of taxation on capital and automation technologies.",
-    "deja_signal": true
   }
 ]

@@ -3954,6 +3954,30 @@
     "signal": false
   },
   {
+    "id": "arxiv-2609.14750v1",
+    "titre": "Redistributive Policies for the Times of Transformative AI",
+    "url": "https://arxiv.org/abs/2609.14750v1",
+    "source": "arXiv econ.EM / econ.GN",
+    "type": "papier",
+    "date_publication": "2026-09-13",
+    "resume_fr": "L'arrivée d'une intelligence artificielle transformatrice devrait réduire la part du travail et accroître les inégalités de revenus et de richesse, tandis que la croissance économique s'accélère mais profite principalement à un groupe restreint d'individus et d'entreprises. Les auteurs examinent les politiques redistributives proposées pour cette ère, notamment le revenu de base universel, le capital de base universel, et diverses taxes sur le capital, les robots et la richesse, en arguant que les politiques capables de distribuer largement les rentes du capital, comme le capital de base universel ou le revenu de base universel financé par des impôts sur le capital, sont les plus susceptibles de réduire durablement les inégalités.",
+    "angle_eco": "L'automatisation généralisée attendue après l'arrivée d'une intelligence artificielle transformatrice risque de réduire la part du travail dans le revenu et d'accroître les inégalités de revenus et de richesse, ce qui justifie d'examiner les politiques redistributives capables de distribuer largement les rentes du capital, notamment celles provenant du calcul informatique et des robots.",
+    "themes": [
+      "travail-emploi",
+      "politique-publique",
+      "outils-recherche"
+    ],
+    "score": 10,
+    "nb_eco": 6,
+    "nb_ia": 2,
+    "auteurs": "Jakub Growiec, Klaus Prettner, Maciej Szkróbka",
+    "signal": false,
+    "llm": "claude-haiku-4-5",
+    "resume_en": "The paper surveys redistributive policies designed to address the expected increase in income and wealth inequality following the arrival of transformative artificial intelligence, which is anticipated to accelerate economic growth while concentrating gains among a narrow group. The authors argue that policies enabling broad distribution of capital rents, such as universal basic capital or universal basic income financed through capital taxes, are most likely to achieve lasting inequality reductions in an economy dominated by transformative AI.",
+    "angle_eco_en": "Transformative artificial intelligence is expected to concentrate economic gains among a narrow group of individuals and firms while decreasing the labor share and increasing income and wealth inequality, creating a need to evaluate redistributive mechanisms such as universal basic income, universal basic capital, and various forms of taxation on capital and automation technologies.",
+    "deja_signal": true
+  },
+  {
     "id": "arxiv-2609.14069v1",
     "titre": "What Variation Identifies Payoffs in a Dynamic Game?",
     "url": "https://arxiv.org/abs/2609.14069v1",

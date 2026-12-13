@@ -215,6 +215,23 @@
     "signal": false
   },
   {
+    "id": "arxiv-2612.17319v1",
+    "titre": "On-Policy Self Distillation As Automatisation: When and Why Thinking Collapses in Reasoning Models",
+    "url": "https://arxiv.org/abs/2612.17319v1",
+    "source": "arXiv cs.LG / cs.CL / stat.ML (filtre economie)",
+    "type": "papier",
+    "date_publication": "2026-12-10",
+    "themes": [
+      "politique-publique",
+      "outils-recherche"
+    ],
+    "score": 0,
+    "nb_eco": 1,
+    "nb_ia": 0,
+    "auteurs": "Tommaso Green, Ava Batchkala, Henry Conklin, Seraphina Goldfarb-Tarrant",
+    "signal": false
+  },
+  {
     "id": "arxiv-2612.15847v1",
     "titre": "Don't Differentiate Your Future Self: Deep Learning with Best-Response Gradients for a Markov Perfect Equilibrium",
     "url": "https://arxiv.org/abs/2612.15847v1",
