@@ -34,6 +34,8 @@ PAGES = [
     RACINE / "en" / "index.html",
     RACINE / "en" / "faq.html",
     RACINE / "en" / "frontier" / "index.html",
+    RACINE / "parcours.html",
+    RACINE / "en" / "career.html",
 ]
 
 CHAMPS_REQUIS = {
@@ -44,6 +46,7 @@ CHAMPS_REQUIS = {
     "CollectionPage": ["url", "name"],
     "ItemList": ["itemListElement"],
     "CreativeWork": ["headline", "url", "author", "datePublished", "citation"],
+    "Thesis": ["name", "url", "author", "inSupportOf"],
 }
 
 MOTIF_BLOC = re.compile(
