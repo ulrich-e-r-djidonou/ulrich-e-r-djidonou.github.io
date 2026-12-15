@@ -1,5 +1,620 @@
 [
   {
+    "id": "arxiv-2612.22804v1",
+    "titre": "Wealth does not trickle down: a calibrated model of a century of wealth dynamics in the United States and France",
+    "url": "https://arxiv.org/abs/2612.22804v1",
+    "source": "arXiv econ.EM / econ.GN",
+    "type": "papier",
+    "date_publication": "2026-12-14",
+    "themes": [
+      "travail-emploi",
+      "politique-publique",
+      "donnees"
+    ],
+    "score": 0,
+    "nb_eco": 5,
+    "nb_ia": 0,
+    "auteurs": "Alejandro M. F. Rivas",
+    "signal": false
+  },
+  {
+    "id": "arxiv-2612.22736v1",
+    "titre": "Scientific Disruptiveness Does Not Decline with Career Age",
+    "url": "https://arxiv.org/abs/2612.22736v1",
+    "source": "arXiv econ.EM / econ.GN",
+    "type": "papier",
+    "date_publication": "2026-12-14",
+    "themes": [
+      "politique-publique"
+    ],
+    "score": 0,
+    "nb_eco": 0,
+    "nb_ia": 0,
+    "auteurs": "Christian Rutzer, Dragan Filimonovic",
+    "signal": false
+  },
+  {
+    "id": "arxiv-2612.22712v1",
+    "titre": "Shelter choice behavior during travel under sustained threat",
+    "url": "https://arxiv.org/abs/2612.22712v1",
+    "source": "arXiv econ.EM / econ.GN",
+    "type": "papier",
+    "date_publication": "2026-12-14",
+    "themes": [
+      "politique-publique",
+      "outils-recherche"
+    ],
+    "score": 0,
+    "nb_eco": 1,
+    "nb_ia": 0,
+    "auteurs": "Andrii Galkin, Kaili Wang, Moshe Ben-Akiva",
+    "signal": false
+  },
+  {
+    "id": "arxiv-2612.22394v1",
+    "titre": "A Social Choice Analysis of Alaska's 2026 Ranked-Choice Elections",
+    "url": "https://arxiv.org/abs/2612.22394v1",
+    "source": "arXiv econ.EM / econ.GN",
+    "type": "papier",
+    "date_publication": "2026-12-14",
+    "themes": [],
+    "score": 0,
+    "nb_eco": 0,
+    "nb_ia": 0,
+    "auteurs": "David McCune, Ismar Volić",
+    "signal": false
+  },
+  {
+    "id": "arxiv-2612.22341v1",
+    "titre": "Daily mobility reveals urban knowledge exposure beyond spatial opportunity",
+    "url": "https://arxiv.org/abs/2612.22341v1",
+    "source": "arXiv econ.EM / econ.GN",
+    "type": "papier",
+    "date_publication": "2026-12-14",
+    "themes": [
+      "travail-emploi",
+      "outils-recherche",
+      "donnees"
+    ],
+    "score": 0,
+    "nb_eco": 1,
+    "nb_ia": 0,
+    "auteurs": "Yuan Liao, Philipp Stark, Ola Hall, Markus Grillitsch",
+    "signal": false
+  },
+  {
+    "id": "arxiv-2612.22292v1",
+    "titre": "Unpacking Persistent Liquidity Traps",
+    "url": "https://arxiv.org/abs/2612.22292v1",
+    "source": "arXiv econ.EM / econ.GN",
+    "type": "papier",
+    "date_publication": "2026-12-14",
+    "themes": [
+      "outils-recherche",
+      "macro-finance"
+    ],
+    "score": 0,
+    "nb_eco": 0,
+    "nb_ia": 0,
+    "auteurs": "Haochun Ma, Jordan Roulleau-Pasdeloup, Zhongxi Zheng",
+    "signal": false
+  },
+  {
+    "id": "arxiv-2612.22049v1",
+    "titre": "What Is a New Model Worth? Testing the Valuation of New Goods in the Market for Language-Model Inference",
+    "url": "https://arxiv.org/abs/2612.22049v1",
+    "source": "arXiv econ.EM / econ.GN",
+    "type": "papier",
+    "date_publication": "2026-12-14",
+    "themes": [],
+    "score": 0,
+    "nb_eco": 1,
+    "nb_ia": 0,
+    "auteurs": "Yukun Zhang, Yifan Xia",
+    "signal": false
+  },
+  {
+    "id": "arxiv-2612.22043v1",
+    "titre": "Estimation and Inference in Panel Models with Grouped Heterogeneity",
+    "url": "https://arxiv.org/abs/2612.22043v1",
+    "source": "arXiv econ.EM / econ.GN",
+    "type": "papier",
+    "date_publication": "2026-12-14",
+    "themes": [
+      "outils-recherche",
+      "donnees"
+    ],
+    "score": 0,
+    "nb_eco": 0,
+    "nb_ia": 0,
+    "auteurs": "Jinyong Hahn, Zhipeng Liao, Konrad Menzel, Quang Vuong, Wenyu Zhou",
+    "signal": false
+  },
+  {
+    "id": "arxiv-2612.21985v1",
+    "titre": "Interactive Effects with a Fixed Number of Units: Identification and Estimation",
+    "url": "https://arxiv.org/abs/2612.21985v1",
+    "source": "arXiv econ.EM / econ.GN",
+    "type": "papier",
+    "date_publication": "2026-12-14",
+    "themes": [
+      "inference-causale",
+      "donnees",
+      "macro-finance"
+    ],
+    "score": 0,
+    "nb_eco": 3,
+    "nb_ia": 0,
+    "auteurs": "Yousef Kaddoura",
+    "signal": false
+  },
+  {
+    "id": "arxiv-2612.21755v1",
+    "titre": "Network Priors for Bayesian Vector Autoregressions with Stochastic Volatility",
+    "url": "https://arxiv.org/abs/2612.21755v1",
+    "source": "arXiv econ.EM / econ.GN",
+    "type": "papier",
+    "date_publication": "2026-12-14",
+    "themes": [
+      "prevision",
+      "macro-finance"
+    ],
+    "score": 0,
+    "nb_eco": 1,
+    "nb_ia": 0,
+    "auteurs": "Panagiotis Andreou, Eric Ghysels",
+    "signal": false
+  },
+  {
+    "id": "arxiv-2612.21356v1",
+    "titre": "Dividing the Rents",
+    "url": "https://arxiv.org/abs/2612.21356v1",
+    "source": "arXiv econ.EM / econ.GN",
+    "type": "papier",
+    "date_publication": "2026-12-14",
+    "themes": [
+      "travail-emploi"
+    ],
+    "score": 0,
+    "nb_eco": 4,
+    "nb_ia": 0,
+    "auteurs": "Manudeep Bhuller, Santiago Hermo",
+    "signal": false
+  },
+  {
+    "id": "arxiv-2612.21272v1",
+    "titre": "A Covariance Structure Approach to Identification and Estimation in Short Linear Panel Regressions with Dynamics, Endogeneity, and Interactive Fixed Effects",
+    "url": "https://arxiv.org/abs/2612.21272v1",
+    "source": "arXiv econ.EM / econ.GN",
+    "type": "papier",
+    "date_publication": "2026-12-14",
+    "themes": [
+      "inference-causale"
+    ],
+    "score": 0,
+    "nb_eco": 0,
+    "nb_ia": 0,
+    "auteurs": "Kazuhiko Hayakawa, Takashi Yamagata",
+    "signal": false
+  },
+  {
+    "id": "arxiv-2612.22962v1",
+    "titre": "SuperSafe: Safe Humanoid Whole-Body Control via Constrained Reinforcement Learning",
+    "url": "https://arxiv.org/abs/2612.22962v1",
+    "source": "arXiv cs.LG / cs.CL / stat.ML (filtre economie)",
+    "type": "papier",
+    "date_publication": "2026-12-14",
+    "themes": [
+      "politique-publique",
+      "outils-recherche"
+    ],
+    "score": 0,
+    "nb_eco": 1,
+    "nb_ia": 0,
+    "auteurs": "Sangli Teng, Huixuan Cheng, Andy Yat Ho Liu, Qiayuan Liao, Koushil Sreenath",
+    "signal": false
+  },
+  {
+    "id": "arxiv-2612.22960v1",
+    "titre": "Jacobian-Based versus Unscented Nonlinear Recursive Input-Rejection Estimation: Joint Identification of Stiffness, Damping, and Bouc-Wen Hysteresis",
+    "url": "https://arxiv.org/abs/2612.22960v1",
+    "source": "arXiv cs.LG / cs.CL / stat.ML (filtre economie)",
+    "type": "papier",
+    "date_publication": "2026-12-14",
+    "themes": [
+      "inference-causale"
+    ],
+    "score": 1,
+    "nb_eco": 1,
+    "nb_ia": 1,
+    "auteurs": "Ibrahim Engin Taze, Martin Masanes Didyk, Yashar Eftekhar Azam",
+    "signal": false
+  },
+  {
+    "id": "arxiv-2612.22921v1",
+    "titre": "Where Does Forgetting Live in Actor-Critic? Component-Wise Diagnosis and Targeted Protection in Continual Reinforcement Learning",
+    "url": "https://arxiv.org/abs/2612.22921v1",
+    "source": "arXiv cs.LG / cs.CL / stat.ML (filtre economie)",
+    "type": "papier",
+    "date_publication": "2026-12-14",
+    "themes": [
+      "politique-publique"
+    ],
+    "score": 0,
+    "nb_eco": 1,
+    "nb_ia": 0,
+    "auteurs": "Kisung Shin, Chang-Hoon Jeong, Hanwool Sul, Byoung-Tak Zhang",
+    "signal": false
+  },
+  {
+    "id": "arxiv-2612.22881v1",
+    "titre": "Neural Learnability and Verifier Information Efficiency of Substructural Logic Under Zero-Code Pretraining Priors",
+    "url": "https://arxiv.org/abs/2612.22881v1",
+    "source": "arXiv cs.LG / cs.CL / stat.ML (filtre economie)",
+    "type": "papier",
+    "date_publication": "2026-12-14",
+    "themes": [
+      "politique-publique",
+      "donnees"
+    ],
+    "score": 0,
+    "nb_eco": 1,
+    "nb_ia": 0,
+    "auteurs": "Kunjian Wang",
+    "signal": false
+  },
+  {
+    "id": "arxiv-2612.22802v1",
+    "titre": "KV-Cheese: Proactive Learned KV Eviction for Long-Horizon Agents",
+    "url": "https://arxiv.org/abs/2612.22802v1",
+    "source": "arXiv cs.LG / cs.CL / stat.ML (filtre economie)",
+    "type": "papier",
+    "date_publication": "2026-12-14",
+    "themes": [
+      "outils-recherche",
+      "macro-finance"
+    ],
+    "score": 0,
+    "nb_eco": 1,
+    "nb_ia": 0,
+    "auteurs": "Wenhui Sun, Ming Zhao, Jianhua Lu",
+    "signal": false
+  },
+  {
+    "id": "arxiv-2612.22794v1",
+    "titre": "PreferTripPlan: Benchmarking Preference-Aware Planning with LLMs",
+    "url": "https://arxiv.org/abs/2612.22794v1",
+    "source": "arXiv cs.LG / cs.CL / stat.ML (filtre economie)",
+    "type": "papier",
+    "date_publication": "2026-12-14",
+    "themes": [
+      "llm",
+      "outils-recherche"
+    ],
+    "score": 1,
+    "nb_eco": 1,
+    "nb_ia": 1,
+    "auteurs": "Md Imbesat Hassan Rizvi, Subhabrata Dutta, Xiaodan Zhu, Iryna Gurevych",
+    "signal": false
+  },
+  {
+    "id": "arxiv-2612.22789v1",
+    "titre": "When Linguistic Annotations Hurt Downstream MT: Causal Evidence from Interlinear Glossed Bribri",
+    "url": "https://arxiv.org/abs/2612.22789v1",
+    "source": "arXiv cs.LG / cs.CL / stat.ML (filtre economie)",
+    "type": "papier",
+    "date_publication": "2026-12-14",
+    "themes": [
+      "inference-causale"
+    ],
+    "score": 0,
+    "nb_eco": 1,
+    "nb_ia": 0,
+    "auteurs": "Ernesto Garcia-Estrada, Carlos Escolano, José A. R. Fonollosa",
+    "signal": false
+  },
+  {
+    "id": "arxiv-2612.22787v1",
+    "titre": "LLM Inference as a Learning Rule: Neural Weight Adaptation from Scalar Feedback",
+    "url": "https://arxiv.org/abs/2612.22787v1",
+    "source": "arXiv cs.LG / cs.CL / stat.ML (filtre economie)",
+    "type": "papier",
+    "date_publication": "2026-12-14",
+    "themes": [
+      "llm",
+      "macro-finance"
+    ],
+    "score": 2,
+    "nb_eco": 1,
+    "nb_ia": 2,
+    "auteurs": "Zihe Zhao, Yutao Yue",
+    "signal": false
+  },
+  {
+    "id": "arxiv-2612.22775v1",
+    "titre": "FLEX-Edit: Constraint-Adaptive Molecular Editing with Mode-Aware Reward Optimization",
+    "url": "https://arxiv.org/abs/2612.22775v1",
+    "source": "arXiv cs.LG / cs.CL / stat.ML (filtre economie)",
+    "type": "papier",
+    "date_publication": "2026-12-14",
+    "themes": [
+      "politique-publique"
+    ],
+    "score": 0,
+    "nb_eco": 1,
+    "nb_ia": 0,
+    "auteurs": "Jinwei Zhang, Mengdi Yu, Yu Zhang, Jidong Tian, Xiaokang Yang, Yaohui Jin, Yanyan Xu",
+    "signal": false
+  },
+  {
+    "id": "arxiv-2612.22756v1",
+    "titre": "ActiveTool Discovery and Retrieval for LLM Agents: From Relevance toExecution",
+    "url": "https://arxiv.org/abs/2612.22756v1",
+    "source": "arXiv cs.LG / cs.CL / stat.ML (filtre economie)",
+    "type": "papier",
+    "date_publication": "2026-12-14",
+    "themes": [
+      "llm",
+      "politique-publique",
+      "outils-recherche"
+    ],
+    "score": 1,
+    "nb_eco": 1,
+    "nb_ia": 1,
+    "auteurs": "Mohammad Asadolahi, Amirfarhad Farhadi, Azadeh Zamanifar, Touraj BaniRostam, Samira Talebi",
+    "signal": false
+  },
+  {
+    "id": "arxiv-2612.22753v1",
+    "titre": "Closing the Horizon Gaps in Sample-Efficient Offline Reinforcement Learning with Function Approximation",
+    "url": "https://arxiv.org/abs/2612.22753v1",
+    "source": "arXiv cs.LG / cs.CL / stat.ML (filtre economie)",
+    "type": "papier",
+    "date_publication": "2026-12-14",
+    "themes": [
+      "politique-publique",
+      "donnees"
+    ],
+    "score": 0,
+    "nb_eco": 1,
+    "nb_ia": 0,
+    "auteurs": "Sarina Xi, Tengyang Xie",
+    "signal": false
+  },
+  {
+    "id": "arxiv-2612.22748v1",
+    "titre": "Explainable Federated Model for Carbon Emission Monitoring and Policy Support",
+    "url": "https://arxiv.org/abs/2612.22748v1",
+    "source": "arXiv cs.LG / cs.CL / stat.ML (filtre economie)",
+    "type": "papier",
+    "date_publication": "2026-12-14",
+    "themes": [
+      "llm",
+      "politique-publique",
+      "outils-recherche"
+    ],
+    "score": 1,
+    "nb_eco": 1,
+    "nb_ia": 1,
+    "auteurs": "Aleakhya Pandetia, Pranav M. Pawar, Mithun Mukherjeea, Raja Muthalagu",
+    "signal": false
+  },
+  {
+    "id": "arxiv-2612.22657v1",
+    "titre": "Multi-Agent Differentiable Simulators",
+    "url": "https://arxiv.org/abs/2612.22657v1",
+    "source": "arXiv cs.LG / cs.CL / stat.ML (filtre economie)",
+    "type": "papier",
+    "date_publication": "2026-12-14",
+    "themes": [
+      "prevision",
+      "politique-publique",
+      "outils-recherche"
+    ],
+    "score": 0,
+    "nb_eco": 2,
+    "nb_ia": 0,
+    "auteurs": "Matias Urzua, Anisoara Calinescu, Michael Wooldridge",
+    "signal": false
+  },
+  {
+    "id": "arxiv-2612.22625v1",
+    "titre": "BCA: Bidirectional Causal Attention",
+    "url": "https://arxiv.org/abs/2612.22625v1",
+    "source": "arXiv cs.LG / cs.CL / stat.ML (filtre economie)",
+    "type": "papier",
+    "date_publication": "2026-12-14",
+    "themes": [
+      "inference-causale"
+    ],
+    "score": 0,
+    "nb_eco": 1,
+    "nb_ia": 0,
+    "auteurs": "Bailin Wang, Chong Wang",
+    "signal": false
+  },
+  {
+    "id": "arxiv-2612.22609v1",
+    "titre": "Learning Deep Sufficient Representation with Privacy Guarantee",
+    "url": "https://arxiv.org/abs/2612.22609v1",
+    "source": "arXiv cs.LG / cs.CL / stat.ML (filtre economie)",
+    "type": "papier",
+    "date_publication": "2026-12-14",
+    "themes": [
+      "outils-recherche",
+      "donnees"
+    ],
+    "score": 1,
+    "nb_eco": 1,
+    "nb_ia": 1,
+    "auteurs": "Yeheng Ge, Shuyuan Wu, Jian Huang",
+    "signal": false
+  },
+  {
+    "id": "arxiv-2612.22584v1",
+    "titre": "Neighborhood-Based Collaborative Filtering Bandits",
+    "url": "https://arxiv.org/abs/2612.22584v1",
+    "source": "arXiv cs.LG / cs.CL / stat.ML (filtre economie)",
+    "type": "papier",
+    "date_publication": "2026-12-14",
+    "themes": [
+      "prevision",
+      "travail-emploi",
+      "donnees"
+    ],
+    "score": 1,
+    "nb_eco": 1,
+    "nb_ia": 1,
+    "auteurs": "Noah Daniëls, Bart Goethals",
+    "signal": false
+  },
+  {
+    "id": "arxiv-2612.22564v1",
+    "titre": "4DCodeArena: Benchmarking Coding Agents for Executable 4D World Modeling",
+    "url": "https://arxiv.org/abs/2612.22564v1",
+    "source": "arXiv cs.LG / cs.CL / stat.ML (filtre economie)",
+    "type": "papier",
+    "date_publication": "2026-12-14",
+    "themes": [
+      "inference-causale"
+    ],
+    "score": 0,
+    "nb_eco": 1,
+    "nb_ia": 0,
+    "auteurs": "Zheng Jiang, Dongyu Chen, Rui Zhu, Yiming Chen, Houde Qian, Chaoyang Li, He Wang, Ling Li, Bo Peng, Yuxuan Liu, Lifeng Sun",
+    "signal": false
+  },
+  {
+    "id": "arxiv-2612.22527v1",
+    "titre": "Evaluating and Improving Search Relevance in Two-sided Marketplaces with Human-Aligned Multimodal LLMs",
+    "url": "https://arxiv.org/abs/2612.22527v1",
+    "source": "arXiv cs.LG / cs.CL / stat.ML (filtre economie)",
+    "type": "papier",
+    "date_publication": "2026-12-14",
+    "themes": [
+      "llm",
+      "donnees"
+    ],
+    "score": 2,
+    "nb_eco": 1,
+    "nb_ia": 2,
+    "auteurs": "David Blincoe, Oriane Cavrois, Yuqing Zhang, Orson Adams, Susan Liu, Congzhe Su",
+    "signal": false
+  },
+  {
+    "id": "arxiv-2612.20659v1",
+    "titre": "Revealed Preferences of Language-Model Bidders",
+    "url": "https://arxiv.org/abs/2612.20659v1",
+    "source": "arXiv econ.EM / econ.GN",
+    "type": "papier",
+    "date_publication": "2026-12-13",
+    "themes": [
+      "llm"
+    ],
+    "score": 0,
+    "nb_eco": 0,
+    "nb_ia": 1,
+    "auteurs": "Hao Ma, Konstantinos E. Zachariadis",
+    "signal": false
+  },
+  {
+    "id": "arxiv-2612.20451v1",
+    "titre": "How much can a short panel reveal about inefficiency? Inference in stochastic frontier models with fixed effects",
+    "url": "https://arxiv.org/abs/2612.20451v1",
+    "source": "arXiv econ.EM / econ.GN",
+    "type": "papier",
+    "date_publication": "2026-12-13",
+    "themes": [],
+    "score": 0,
+    "nb_eco": 1,
+    "nb_ia": 0,
+    "auteurs": "Xibin Zhang",
+    "signal": false
+  },
+  {
+    "id": "arxiv-2612.20343v1",
+    "titre": "Robust Inference for the Regression Coefficients in Dynamic Panel Data Models",
+    "url": "https://arxiv.org/abs/2612.20343v1",
+    "source": "arXiv econ.EM / econ.GN",
+    "type": "papier",
+    "date_publication": "2026-12-13",
+    "themes": [
+      "donnees"
+    ],
+    "score": 0,
+    "nb_eco": 0,
+    "nb_ia": 0,
+    "auteurs": "Donald W. K. Andrews, Ming Li, Yapeng Zheng",
+    "signal": false
+  },
+  {
+    "id": "arxiv-2612.20223v1",
+    "titre": "Estimating Local Average Treatment Effects Under Weak Monotonicity",
+    "url": "https://arxiv.org/abs/2612.20223v1",
+    "source": "arXiv econ.EM / econ.GN",
+    "type": "papier",
+    "date_publication": "2026-12-12",
+    "themes": [
+      "inference-causale",
+      "donnees"
+    ],
+    "score": 0,
+    "nb_eco": 0,
+    "nb_ia": 0,
+    "auteurs": "Thomas Carr",
+    "signal": false
+  },
+  {
+    "id": "arxiv-2612.20221v1",
+    "titre": "ssiv: Shift-Share Instrumental Variables in Python",
+    "url": "https://arxiv.org/abs/2612.20221v1",
+    "source": "arXiv econ.EM / econ.GN",
+    "type": "papier",
+    "date_publication": "2026-12-12",
+    "themes": [
+      "inference-causale",
+      "politique-publique",
+      "outils-recherche"
+    ],
+    "score": 0,
+    "nb_eco": 3,
+    "nb_ia": 0,
+    "auteurs": "Serik Iskakov",
+    "signal": false
+  },
+  {
+    "id": "arxiv-2612.19704v1",
+    "titre": "Design-Robust Estimators for Causal Panel Analysis",
+    "url": "https://arxiv.org/abs/2612.19704v1",
+    "source": "arXiv econ.EM / econ.GN",
+    "type": "papier",
+    "date_publication": "2026-12-12",
+    "themes": [
+      "inference-causale"
+    ],
+    "score": 0,
+    "nb_eco": 1,
+    "nb_ia": 0,
+    "auteurs": "Ye Wang, Yiqing Xu",
+    "signal": false
+  },
+  {
+    "id": "arxiv-2612.19627v1",
+    "titre": "Information Geometry of Neyman Orthogonality: Finite Displacements and Higher-Order Structure in Double/Debiased Machine Learning",
+    "url": "https://arxiv.org/abs/2612.19627v1",
+    "source": "arXiv econ.EM / econ.GN",
+    "type": "papier",
+    "date_publication": "2026-12-12",
+    "themes": [
+      "outils-recherche"
+    ],
+    "score": 0,
+    "nb_eco": 0,
+    "nb_ia": 1,
+    "auteurs": "Dimitri Loutchko, Ayaka Sakata",
+    "signal": false
+  },
+  {
     "id": "voxeu--columns-ai-capability-gap-why-national-readiness-not-enough",
     "titre": "The AI capability gap: Why national readiness is not enough",
     "url": "https://cepr.org/voxeu/columns/ai-capability-gap-why-national-readiness-not-enough",
@@ -14,6 +629,201 @@
     "nb_eco": 3,
     "nb_ia": 0,
     "auteurs": "Nordine Abidi, Mehdi El-Herradi, Sahra Sakha",
+    "signal": false
+  },
+  {
+    "id": "arxiv-2612.19432v1",
+    "titre": "Open for All, Fit for One: LLM-Embeddings of Procurement Eligibility Requirements as Ex-Ante Corruption Risk Signal",
+    "url": "https://arxiv.org/abs/2612.19432v1",
+    "source": "arXiv econ.EM / econ.GN",
+    "type": "papier",
+    "date_publication": "2026-12-11",
+    "themes": [
+      "llm",
+      "politique-publique",
+      "donnees"
+    ],
+    "score": 0,
+    "nb_eco": 0,
+    "nb_ia": 1,
+    "auteurs": "Andrea Longobucco, Federico Ravenda, Felix Alshut, Mihaly Fazekas, Javier Garcia-Bernardo, Daniele Montagnani, Andrea Raballo, Antonietta Mira, Joras Ferwerda",
+    "signal": false
+  },
+  {
+    "id": "arxiv-2612.19400v1",
+    "titre": "Pointwise Regime-Specific Copula Controls, Threshold Bias, and Fixed-Threshold-Effect Asymptotics",
+    "url": "https://arxiv.org/abs/2612.19400v1",
+    "source": "arXiv econ.EM / econ.GN",
+    "type": "papier",
+    "date_publication": "2026-12-11",
+    "themes": [],
+    "score": 0,
+    "nb_eco": 0,
+    "nb_ia": 0,
+    "auteurs": "Dimitris Christopoulos, Peter McAdam, Elias Tzavalis",
+    "signal": false
+  },
+  {
+    "id": "arxiv-2612.19340v1",
+    "titre": "The Missing Response Rule: How AI Informed Traders Misjudge Their Own Price Impact",
+    "url": "https://arxiv.org/abs/2612.19340v1",
+    "source": "arXiv econ.EM / econ.GN",
+    "type": "papier",
+    "date_publication": "2026-12-11",
+    "themes": [],
+    "score": 0,
+    "nb_eco": 2,
+    "nb_ia": 0,
+    "auteurs": "Victoria Ruojie Li",
+    "signal": false
+  },
+  {
+    "id": "arxiv-2612.18808v1",
+    "titre": "Workplace Injury Risk and the Gender Wage Gap",
+    "url": "https://arxiv.org/abs/2612.18808v1",
+    "source": "arXiv econ.EM / econ.GN",
+    "type": "papier",
+    "date_publication": "2026-12-11",
+    "themes": [
+      "travail-emploi",
+      "donnees"
+    ],
+    "score": 0,
+    "nb_eco": 1,
+    "nb_ia": 0,
+    "auteurs": "Francesco Del Prato, Salvatore Lattanzio",
+    "signal": false
+  },
+  {
+    "id": "arxiv-2612.18796v1",
+    "titre": "Minimum Wage in Production Networks",
+    "url": "https://arxiv.org/abs/2612.18796v1",
+    "source": "arXiv econ.EM / econ.GN",
+    "type": "papier",
+    "date_publication": "2026-12-11",
+    "themes": [
+      "travail-emploi",
+      "donnees",
+      "macro-finance"
+    ],
+    "score": 0,
+    "nb_eco": 2,
+    "nb_ia": 0,
+    "auteurs": "Karahan Keskiner",
+    "signal": false
+  },
+  {
+    "id": "arxiv-2612.18562v1",
+    "titre": "Distance Covariance for ICA-based Identification: Asymptotic Theory and Estimation",
+    "url": "https://arxiv.org/abs/2612.18562v1",
+    "source": "arXiv econ.EM / econ.GN",
+    "type": "papier",
+    "date_publication": "2026-12-11",
+    "themes": [
+      "inference-causale"
+    ],
+    "score": 0,
+    "nb_eco": 0,
+    "nb_ia": 0,
+    "auteurs": "Mario Martinoli, Damiano Di Francesco, Alessio Moneta, Raffaello Seri",
+    "signal": false
+  },
+  {
+    "id": "arxiv-2612.18443v1",
+    "titre": "Supply-side delivery risk changes the value of electric vehicle demand flexibility and vehicle-to-grid technology in Europe",
+    "url": "https://arxiv.org/abs/2612.18443v1",
+    "source": "arXiv econ.EM / econ.GN",
+    "type": "papier",
+    "date_publication": "2026-12-11",
+    "themes": [],
+    "score": 0,
+    "nb_eco": 0,
+    "nb_ia": 0,
+    "auteurs": "Katherine Shaw, Andy Hackett, Ian Goddard, Amber Woodward, Gus Chadney",
+    "signal": false
+  },
+  {
+    "id": "arxiv-2612.18353v1",
+    "titre": "Direct and Indirect Effects of Stochastic Interventions under Unmeasured Confounding",
+    "url": "https://arxiv.org/abs/2612.18353v1",
+    "source": "arXiv econ.EM / econ.GN",
+    "type": "papier",
+    "date_publication": "2026-12-11",
+    "themes": [
+      "inference-causale",
+      "travail-emploi",
+      "politique-publique"
+    ],
+    "score": 1,
+    "nb_eco": 1,
+    "nb_ia": 1,
+    "auteurs": "Yang Bai, Baoluo Sun, Yifan Cui",
+    "signal": false
+  },
+  {
+    "id": "arxiv-2612.18310v1",
+    "titre": "Scheduling of driver activities for long-distance electric truck operations under uncertainty",
+    "url": "https://arxiv.org/abs/2612.18310v1",
+    "source": "arXiv econ.EM / econ.GN",
+    "type": "papier",
+    "date_publication": "2026-12-11",
+    "themes": [
+      "politique-publique"
+    ],
+    "score": 0,
+    "nb_eco": 0,
+    "nb_ia": 0,
+    "auteurs": "Céline Pagnier, Margaux Nattaf, Marie-Laure Espinouse, Cyrille Briand, Steffen J. S. Bakker",
+    "signal": false
+  },
+  {
+    "id": "arxiv-2612.18159v1",
+    "titre": "An Automated Pipeline for Building Family Trees from Scanned Chinese Genealogies",
+    "url": "https://arxiv.org/abs/2612.18159v1",
+    "source": "arXiv econ.EM / econ.GN",
+    "type": "papier",
+    "date_publication": "2026-12-11",
+    "themes": [
+      "outils-recherche"
+    ],
+    "score": 0,
+    "nb_eco": 0,
+    "nb_ia": 0,
+    "auteurs": "Yue Yu, Carol H. Shiue, Wolfgang Keller",
+    "signal": false
+  },
+  {
+    "id": "arxiv-2612.18072v1",
+    "titre": "FinBERT-FOMC-Aspects: An Aspect-Conditioned Sentiment Model for the Central Bank's Growth-Employment-Inflation Dilemma",
+    "url": "https://arxiv.org/abs/2612.18072v1",
+    "source": "arXiv econ.EM / econ.GN",
+    "type": "papier",
+    "date_publication": "2026-12-11",
+    "themes": [
+      "llm",
+      "travail-emploi",
+      "politique-publique"
+    ],
+    "score": 2,
+    "nb_eco": 2,
+    "nb_ia": 1,
+    "auteurs": "Wonseong Kim",
+    "signal": false
+  },
+  {
+    "id": "arxiv-2612.17969v1",
+    "titre": "Two Routes to Validity: Nonstandard Standard Errors Are More Robust Than We Think",
+    "url": "https://arxiv.org/abs/2612.17969v1",
+    "source": "arXiv econ.EM / econ.GN",
+    "type": "papier",
+    "date_publication": "2026-12-11",
+    "themes": [
+      "outils-recherche"
+    ],
+    "score": 0,
+    "nb_eco": 0,
+    "nb_ia": 0,
+    "auteurs": "Peng Ding, Lihua Lei, Zifeng Zhang, Wen Zhou",
     "signal": false
   },
   {
@@ -229,6 +1039,38 @@
     "nb_eco": 1,
     "nb_ia": 0,
     "auteurs": "Tommaso Green, Ava Batchkala, Henry Conklin, Seraphina Goldfarb-Tarrant",
+    "signal": false
+  },
+  {
+    "id": "arxiv-2612.17677v1",
+    "titre": "Can Machines Learn Weak Signals?",
+    "url": "https://arxiv.org/abs/2612.17677v1",
+    "source": "arXiv econ.EM / econ.GN",
+    "type": "papier",
+    "date_publication": "2026-12-10",
+    "themes": [
+      "prevision"
+    ],
+    "score": 1,
+    "nb_eco": 1,
+    "nb_ia": 1,
+    "auteurs": "Zhouyu Shen, Dacheng Xiu",
+    "signal": false
+  },
+  {
+    "id": "arxiv-2612.17512v1",
+    "titre": "Disruptive by Whose Capability? What the Label Credits When a Firm Builds on Another Company's AI Model",
+    "url": "https://arxiv.org/abs/2612.17512v1",
+    "source": "arXiv econ.EM / econ.GN",
+    "type": "papier",
+    "date_publication": "2026-12-10",
+    "themes": [
+      "outils-recherche"
+    ],
+    "score": 0,
+    "nb_eco": 1,
+    "nb_ia": 0,
+    "auteurs": "Kwan Soo Shin",
     "signal": false
   },
   {
