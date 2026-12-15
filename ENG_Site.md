@@ -135,6 +135,8 @@ Positions
 
 ## Academic Background
 
+**University of Sherbrooke**: Master of Science (MSc), Economics, research track
+
 **University of Sherbrooke**: PhD-level coursework and comprehensive exams, Economics
 
 **University of Abomey-Calavi**: Master of Science (MS), Applied Economics
