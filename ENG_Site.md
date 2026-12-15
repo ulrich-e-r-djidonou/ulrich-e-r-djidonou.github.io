@@ -135,7 +135,7 @@ Positions
 
 ## Academic Background
 
-**University of Sherbrooke**: Master of Science (MSc), Economics, research track
+**University of Sherbrooke**: Master of Science (MSc), Economics, research track; master's thesis on income inequality and greenhouse gas emissions across Canadian provinces
 
 **University of Sherbrooke**: PhD-level coursework and comprehensive exams, Economics
 
