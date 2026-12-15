@@ -139,7 +139,7 @@ Positions
 
 **University of Sherbrooke**: PhD-level coursework and comprehensive exams, Economics
 
-**University of Abomey-Calavi**: Master of Science (MS), Applied Economics
+**University of Abomey-Calavi**: Master of Science (MSc), Applied Economics
 
 **University of Abomey-Calavi**: BSc, Economics
 
