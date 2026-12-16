@@ -8,9 +8,9 @@
       "source": "https://raw.githubusercontent.com/ulrich-e-r-djidonou/bdc-fedspeak/main/data/processed/tone_index.csv"
     },
     "geoecon": {
-      "etat": "Mise à jour le 15 décembre 2026",
-      "etat_en": "Updated on December 15, 2026",
-      "date_donnees": "2026-12-15",
+      "etat": "Mise à jour le 16 décembre 2026",
+      "etat_en": "Updated on December 16, 2026",
+      "date_donnees": "2026-12-16",
       "source": "https://ulrich-e-r-djidonou.github.io/geoecon-pulse/data/indicators.json"
     },
     "icie": {
