@@ -3,6 +3,11 @@
 Toutes les modifications notables apportées à ce projet sont consignées dans ce document.
 Le format est basé sur [Keep a Changelog](https://keepachangelog.com/fr/1.0.0/).
 
+## [2026-12-17] Retrait de la mention du conseil d'administration du CGAP
+
+### Retiré
+- La mention selon laquelle les rapports sur le RQAP ont été reconnus par le conseil d'administration « comme base de décision » : `parcours.html`, `en/career.html`, le paragraphe des décisions éclairées de `index.html` et `en/index.html`, et la source `ENG_Site.md`. Les trois rapports restent listés.
+
 ## [2026-08-24] Notification de publication sur mobile
 
 ### Ajouté

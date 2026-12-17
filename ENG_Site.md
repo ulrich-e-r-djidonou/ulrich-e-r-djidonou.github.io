@@ -35,7 +35,7 @@ Econometrics and causal inference, public policy evaluation, machine learning, a
 My approach involves analyzing a question or issue. To address it, the deliverable may take the form of a descriptive data analysis (e.g., administrative data, surveys), a public policy evaluation, an econometric analysis, a dashboard, a predictive model, a research pipeline, or automated monitoring.
 
 
-My work has also informed real-world decisions: a research study recognized for its rigor by a board of directors and used in discussions on the evolution of a public program; the co-authoring of a report submitted to the Quebec National Assembly; and six academic research partnerships (see my background).
+My work has also informed real-world decisions: the co-authoring of a report submitted to the Quebec National Assembly and six academic research partnerships (see my background).
 
 Areas of Expertise: Public Policy | Econometrics (e.g., causal inference) | Machine Learning | Applied AI | Dashboards | Strategic Monitoring
 
@@ -97,7 +97,7 @@ This career summary is not exhaustive: it highlights the most representative pro
 **Parental Insurance Management Board**
 Research Fellow | April 2024–April 2026
 
-- Three quantitative research reports (based on administrative and survey data) on the Quebec Parental Insurance Plan (QPIP), recognized by the board of directors as the basis for decisions regarding the plan’s evolution.
+- Three quantitative research reports (based on administrative and survey data) on the Quebec Parental Insurance Plan (QPIP).
 - Coordinated three surveys with LEGER and drafted strategic briefs for senior management.
 - Coordinated six research partnerships with university researchers (e.g., Laval University, UQAM, TELUQ), particularly on the situation of parents in the labor market.
 - Co-authored the report on the implementation of the Act to Improve the Flexibility of the
