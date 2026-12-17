@@ -3047,6 +3047,26 @@
     "signal": false
   },
   {
+    "id": "nber-https-www-nber-org-papers-w35747-fromrss",
+    "titre": "Automation and Optimal Taxation: A Task-Based Theory",
+    "url": "https://www.nber.org/papers/w35747#fromrss",
+    "source": "NBER, nouveaux working papers",
+    "type": "papier",
+    "date_publication": "2026-09-17",
+    "resume_fr": "Les auteurs caractérisent la fiscalité optimale du travail et du capital dans un modèle où l'automatisation rend les travailleurs et les machines parfaitement substituables dans les tâches automatisables, situées jusqu'à un seuil de la distribution des compétences, tandis que les formules fiscales optimales conservent des formes canoniques bien que l'automatisation modifie substantiellement les taux optimaux en rendant les salaires et les rendements du capital endogènes. Le calibrage sur la distribution des salaires américains révèle que la classe moyenne subit l'automatisation la plus intense, avec une intensité machine maximale autour du 40e percentile de salaire, ce qui implique un barème fiscal du travail plus progressif avec un crédit d'impôt plus important en bas, des impôts réduits au milieu et des impôts plus élevés en haut, tandis que l'impôt optimal sur le capital reste substantiel mais inaffecté par l'automatisation.",
+    "angle_eco": "L'automatisation des tâches modifie les taux d'imposition optimaux sur le travail et le capital en rendant endogènes les salaires et les rendements du capital, ce qui justifie une structure fiscale plus progressive avec un crédit d'impôt sur le revenu plus généreux en bas de l'échelle des salaires, des impôts réduits au milieu et des impôts plus élevés au sommet.",
+    "themes": [
+      "travail-emploi"
+    ],
+    "score": 3,
+    "nb_eco": 3,
+    "nb_ia": 1,
+    "auteurs": "Henrik Kleven, Owen M. Zidar",
+    "signal": false,
+    "llm": "claude-haiku-4-5",
+    "angle_eco_en": "Automation that substitutes machines for workers in lower-skill tasks alters the endogenous wage and capital return distributions in ways that change the optimal progressivity of labor taxation even though the canonical tax formulas remain structurally unchanged."
+  },
+  {
     "id": "arxiv-2609.19081v1",
     "titre": "Beyond Pretrends: A Discordance-Based Sensitivity Analysis for Difference-in-Differences",
     "url": "https://arxiv.org/abs/2609.19081v1",
@@ -3549,6 +3569,28 @@
     "nb_ia": 2,
     "auteurs": "Juejue Wang, Pedro H. C. Sant'Anna, Victor Chernozhukov, Carlos Cinelli",
     "signal": false
+  },
+  {
+    "id": "arxiv-2609.19418v1",
+    "titre": "Stable Policy Learning",
+    "url": "https://arxiv.org/abs/2609.19418v1",
+    "source": "arXiv econ.EM / econ.GN",
+    "type": "papier",
+    "date_publication": "2026-09-16",
+    "resume_fr": "Cet article montre que la stabilité algorithmique joue un rôle central pour arbitrer entre le bien-être espéré d'une décision publique et le risque d'échantillonnage lié aux données expérimentales. Pour réduire ce risque, l'étude propose le « policy-vote bagging », une méthode agrégeant les décisions de nombreux sous-échantillons afin de préserver le bien-être espéré tout en augmentant l'utilité d'un chercheur averse au risque.",
+    "angle_eco": "L'agrégation des votes issus de multiples sous-échantillons expérimentaux permet de stabiliser l'apprentissage des politiques publiques, réduisant ainsi le risque d'échantillonnage tout en préservant le bien-être attendu au profit d'un chercheur averse au risque.",
+    "themes": [
+      "politique-publique",
+      "donnees"
+    ],
+    "score": 3,
+    "nb_eco": 3,
+    "nb_ia": 1,
+    "auteurs": "Harvey Barnhard, Giacomo Opocher, Rahul Singh",
+    "signal": false,
+    "llm": "gemini-3.6-flash",
+    "resume_en": "The paper demonstrates that algorithmic stability plays a central role in managing the trade-off between expected welfare and sampling risk in policy learning. To address this trade-off, the authors introduce policy-vote bagging, a method that averages treatment decisions across subsamples to preserve expected welfare while improving expected utility for risk-averse researchers.",
+    "angle_eco_en": "Random sampling in policy-learning experiments introduces welfare-damaging sampling risk, an issue that can be managed by using policy-vote bagging across multiple subsamples to achieve algorithmic stability and preserve expected welfare while reducing welfare variation for risk-averse decision-makers."
   },
   {
     "id": "arxiv-2609.17939v1",

@@ -1,5 +1,52 @@
 [
   {
+    "id": "arxiv-2612.27110v1",
+    "titre": "NIFTSy: Combining Private Tabular Synthesis with Context-Aware Language Model-Generated Tex",
+    "url": "https://arxiv.org/abs/2612.27110v1",
+    "source": "arXiv cs.LG / cs.CL / stat.ML (filtre economie)",
+    "type": "papier",
+    "date_publication": "2026-12-16",
+    "resume_fr": "Le cadre NIFTSy sépare la synthèse de données tabulaires structurées de la génération de texte libre en combinant une copule gaussienne à confidentialité différentielle et un modèle de langage utilisant des exemples contextuels sans accès aux dossiers sensibles. Évaluée sur neuf jeux de données, cette méthode atteint généralement une fidélité structurée supérieure à celle d'un modèle de langage ajusté de référence, tout en améliorant la cohérence entre le texte généré et les attributs structurés.",
+    "angle_eco": "Le couplage d'une copule gaussienne à confidentialité différentielle pour les données structurées et d'un modèle de langage guidé par le contexte pour le texte libre permet de partager et d'analyser des jeux de données sensibles sans exposer d'enregistrements individuels.",
+    "themes": [
+      "llm",
+      "outils-recherche",
+      "donnees"
+    ],
+    "score": 4,
+    "nb_eco": 2,
+    "nb_ia": 2,
+    "auteurs": "Gabriel D{í}az Ramos, Debshila Basu Mallick, Lorenzo Luzi, Richard G. Baraniuk",
+    "signal": false,
+    "llm": "claude-haiku-4-5",
+    "resume_en": "The paper introduces Neighborhood-Informed Free-text Tabular Synthesis (NIFTSy), a privacy-aware framework that uses a differentially private Gaussian copula for structured columns alongside a language model with retrieved few-shot examples for free-text generation. Across nine datasets, NIFTSy generally achieves higher structured data fidelity than evaluated fine-tuned language model baselines, while the retrieved context improves consistency between text and structured attributes.",
+    "angle_eco_en": "Synthesizing tabular datasets that combine structured columns with free-text columns risks exposing sensitive information during training or inference while compromising the fidelity of generated data and incurring substantial computational costs."
+  },
+  {
+    "id": "arxiv-2612.27098v1",
+    "titre": "Skydive Duo: Bridge, Don't Swallow -- A Differentiable Latent Harness for Frozen-LM Multimodality and Full-Duplex Speech",
+    "url": "https://arxiv.org/abs/2612.27098v1",
+    "source": "arXiv cs.LG / cs.CL / stat.ML (filtre economie)",
+    "type": "papier",
+    "date_publication": "2026-12-16",
+    "resume_fr": "Les auteurs introduisent Skydive Duo, un harnais latent différentiable qui couple un modèle de langage entièrement gelé avec une tour vocale légère via des projections additives de faible rang, permettant une compréhension et une synthèse vocales unifiées à 4,30x le temps réel tout en mettant à jour moins de 1% des paramètres. Cette architecture réutilise un seul modèle de langage gelé et une tour vocale partagée sur quatre flux isolés entraînés sur des dialogues naturels bidirectionnels, ce qui réduit les paramètres entraînables de 44,7% et produit des réponses audibles en 160 millisecondes.",
+    "angle_eco": "La conception d'une interface entre modalités détermine comment un modèle de langage gelé perçoit et agit sur des flux sensoriels continus sans dégrader son raisonnement, ce qui exige de dépasser les approches par alignement brut des tokens ou par chaînes discrètes de texte qui perdent les indices paralinguistiques et interrompent la communication bidirectionnelle.",
+    "themes": [
+      "inference-causale",
+      "llm",
+      "politique-publique"
+    ],
+    "score": 6,
+    "nb_eco": 2,
+    "nb_ia": 3,
+    "auteurs": "Qize Yu, Ziteng Cui, Yue Chen, Alex You, Haojun Zhang, Duyu Chen, Jiarui Lu, Yan Qin, Wenxuan Song, Minghua He, Zetian Song, Yuran Wang, Jade Yang, Bowen Ping, Zeyu Zhu, Xianming Liu, Haoang Li, Xiaofan Li, Ping Luo, Zijian Wang, Yi Zou, Shuchang Zhou",
+    "signal": true,
+    "llm": "claude-haiku-4-5",
+    "resume_en": "Skydive Duo introduces a differentiable latent harness that couples a frozen large language model with a lightweight speech tower through layer-wise low-rank additive projections, enabling full-duplex speech understanding and synthesis while updating less than 1% of parameters. The approach achieves 4.30x real-time unified speech processing on frozen 27B and 313B Mixture-of-Experts backbones and delivers 160 millisecond first-audible responses through full-duplex weight symmetry that reduces trainable parameters by 44.7%.",
+    "angle_eco_en": "Integrating multimodal inputs into frozen large language models requires balancing the preservation of reasoning capabilities against the loss of paralinguistic information and gradient flow that occurs when discrete text intermediaries are used to connect separate modalities.",
+    "deja_signal": true
+  },
+  {
     "id": "arxiv-2612.17119v1",
     "titre": "CAFE: Cost-efficient Agentic Explanation of SAE Features via Stagnation-aware Early Stopping",
     "url": "https://arxiv.org/abs/2612.17119v1",
@@ -1986,47 +2033,5 @@
     "llm": "gemini-3.6-flash",
     "resume_en": "Analyzing 465,000 Florida home sales over twelve years using semiparametric machine learning, the paper finds that home prices are negatively related to property-level expected weather losses, insurance premiums, and recent hurricane exposure. Expected weather losses display the strongest negative association with property valuations, whereas insurance premiums have an economically modest impact and recent hurricane exposure has only a marginal effect.",
     "angle_eco_en": "The differential capitalization of weather-related risk factors into property valuations reveals that housing markets strongly discount long-run expected catastrophe losses while treating insurance premiums as relatively transitory and recent hurricane exposure as conveying little new information."
-  },
-  {
-    "id": "nber-https-www-nber-org-papers-w35747-fromrss",
-    "titre": "Automation and Optimal Taxation: A Task-Based Theory",
-    "url": "https://www.nber.org/papers/w35747#fromrss",
-    "source": "NBER, nouveaux working papers",
-    "type": "papier",
-    "date_publication": "2026-09-17",
-    "resume_fr": "Les auteurs caractérisent la fiscalité optimale du travail et du capital dans un modèle où l'automatisation rend les travailleurs et les machines parfaitement substituables dans les tâches automatisables, situées jusqu'à un seuil de la distribution des compétences, tandis que les formules fiscales optimales conservent des formes canoniques bien que l'automatisation modifie substantiellement les taux optimaux en rendant les salaires et les rendements du capital endogènes. Le calibrage sur la distribution des salaires américains révèle que la classe moyenne subit l'automatisation la plus intense, avec une intensité machine maximale autour du 40e percentile de salaire, ce qui implique un barème fiscal du travail plus progressif avec un crédit d'impôt plus important en bas, des impôts réduits au milieu et des impôts plus élevés en haut, tandis que l'impôt optimal sur le capital reste substantiel mais inaffecté par l'automatisation.",
-    "angle_eco": "L'automatisation des tâches modifie les taux d'imposition optimaux sur le travail et le capital en rendant endogènes les salaires et les rendements du capital, ce qui justifie une structure fiscale plus progressive avec un crédit d'impôt sur le revenu plus généreux en bas de l'échelle des salaires, des impôts réduits au milieu et des impôts plus élevés au sommet.",
-    "themes": [
-      "travail-emploi"
-    ],
-    "score": 3,
-    "nb_eco": 3,
-    "nb_ia": 1,
-    "auteurs": "Henrik Kleven, Owen M. Zidar",
-    "signal": false,
-    "llm": "claude-haiku-4-5",
-    "angle_eco_en": "Automation that substitutes machines for workers in lower-skill tasks alters the endogenous wage and capital return distributions in ways that change the optimal progressivity of labor taxation even though the canonical tax formulas remain structurally unchanged."
-  },
-  {
-    "id": "arxiv-2609.19418v1",
-    "titre": "Stable Policy Learning",
-    "url": "https://arxiv.org/abs/2609.19418v1",
-    "source": "arXiv econ.EM / econ.GN",
-    "type": "papier",
-    "date_publication": "2026-09-16",
-    "resume_fr": "Cet article montre que la stabilité algorithmique joue un rôle central pour arbitrer entre le bien-être espéré d'une décision publique et le risque d'échantillonnage lié aux données expérimentales. Pour réduire ce risque, l'étude propose le « policy-vote bagging », une méthode agrégeant les décisions de nombreux sous-échantillons afin de préserver le bien-être espéré tout en augmentant l'utilité d'un chercheur averse au risque.",
-    "angle_eco": "L'agrégation des votes issus de multiples sous-échantillons expérimentaux permet de stabiliser l'apprentissage des politiques publiques, réduisant ainsi le risque d'échantillonnage tout en préservant le bien-être attendu au profit d'un chercheur averse au risque.",
-    "themes": [
-      "politique-publique",
-      "donnees"
-    ],
-    "score": 3,
-    "nb_eco": 3,
-    "nb_ia": 1,
-    "auteurs": "Harvey Barnhard, Giacomo Opocher, Rahul Singh",
-    "signal": false,
-    "llm": "gemini-3.6-flash",
-    "resume_en": "The paper demonstrates that algorithmic stability plays a central role in managing the trade-off between expected welfare and sampling risk in policy learning. To address this trade-off, the authors introduce policy-vote bagging, a method that averages treatment decisions across subsamples to preserve expected welfare while improving expected utility for risk-averse researchers.",
-    "angle_eco_en": "Random sampling in policy-learning experiments introduces welfare-damaging sampling risk, an issue that can be managed by using policy-vote bagging across multiple subsamples to achieve algorithmic stability and preserve expected welfare while reducing welfare variation for risk-averse decision-makers."
   }
 ]
