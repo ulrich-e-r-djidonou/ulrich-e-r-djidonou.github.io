@@ -2468,6 +2468,46 @@
     "signal": false
   },
   {
+    "id": "banque-canada-https-www-bankofcanada-ca-2026-09-the-ai-transformation-",
+    "titre": "The AI transformation",
+    "url": "https://www.bankofcanada.ca/2026/09/the-ai-transformation/",
+    "source": "Banque du Canada, publications",
+    "type": "article",
+    "date_publication": "2026-09-18",
+    "resume_fr": "L'intelligence artificielle modifie la quantité de ce qui est produit et la nature du travail humain. Cependant, l'ensemble des façons dont cette technologie affectera l'économie reste encore méconnu.",
+    "angle_eco": "L'intelligence artificielle modifie les volumes de production et la nature du travail humain, tout en laissant subsister une incertitude quant à l'ensemble de ses répercussions sur l'économie.",
+    "themes": [],
+    "score": 3,
+    "nb_eco": 3,
+    "nb_ia": 1,
+    "auteurs": "",
+    "signal": false,
+    "llm": "gemini-3.6-flash",
+    "resume_en": "Artificial intelligence is changing total production output and the nature of human labor. However, the full extent of how artificial intelligence will affect the economy remains unknown.",
+    "angle_eco_en": "Artificial intelligence is reshaping production levels and human labor, leaving the full scope of its economic impacts unknown."
+  },
+  {
+    "id": "fed-ps-www-federalreserve-gov-econres-feds-premiums-or-peril-htm",
+    "titre": "FEDS Paper: Premiums or Peril",
+    "url": "https://www.federalreserve.gov/econres/feds/premiums-or-peril.htm",
+    "source": "Reserve federale americaine (Fed), working papers",
+    "type": "papier",
+    "date_publication": "2026-09-18",
+    "resume_fr": "En analysant 465 000 ventes de logements en Floride sur douze ans à l'aide de méthodes d'apprentissage automatique, cette étude montre que les prix immobiliers sont négativement liés aux pertes météorologiques attendues, aux primes d'assurance et à l'exposition aux ouragans récents. Les pertes attendues exercent l'impact le plus fort en étant intégrées de manière rationnelle dans les évaluations immobilières, tandis que les primes d'assurance ont un effet économique plus modeste et l'exposition récente aux ouragans une influence seulement marginale.",
+    "angle_eco": "La capitalisation du risque climatique dans les prix immobiliers s'opère principalement par l'intégration rationnelle des pertes météorologiques futures attendues, tandis que les primes d'assurance et la survenance récente d'ouragans n'exercent qu'une influence négative respectivement modérée et marginale sur la valeur des logements.",
+    "themes": [
+      "donnees"
+    ],
+    "score": 3,
+    "nb_eco": 3,
+    "nb_ia": 1,
+    "auteurs": "Erik Heitfield, Mallick Hossain, and Katie Merritt",
+    "signal": false,
+    "llm": "gemini-3.6-flash",
+    "resume_en": "Analyzing 465,000 Florida home sales over twelve years using semiparametric machine learning, the paper finds that home prices are negatively related to property-level expected weather losses, insurance premiums, and recent hurricane exposure. Expected weather losses display the strongest negative association with property valuations, whereas insurance premiums have an economically modest impact and recent hurricane exposure has only a marginal effect.",
+    "angle_eco_en": "The differential capitalization of weather-related risk factors into property valuations reveals that housing markets strongly discount long-run expected catastrophe losses while treating insurance premiums as relatively transitory and recent hurricane exposure as conveying little new information."
+  },
+  {
     "id": "arxiv-2609.20655v1",
     "titre": "Using machine learning metrics to provide deeper insights into the performance of choice models",
     "url": "https://arxiv.org/abs/2609.20655v1",

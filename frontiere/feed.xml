@@ -6,6 +6,20 @@
     <description>Veille automatisee IA, economie et machine learning, selon des criteres thematiques definis par un economiste.</description>
     <language>fr-ca</language>
     <item>
+      <title>Deep Debiased Machine Learning: Practical Guide and Empirical Applications</title>
+      <link>https://arxiv.org/abs/2612.28545v1</link>
+      <guid isPermaLink="false">arxiv-2612.28545v1</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Les auteurs développent des algorithmes de débiaisage d'apprentissage automatique d'ordre supérieur pour estimer des fonctionnelles non linéaires lisses de l'espérance conditionnelle, telles que la dispersion des effets de traitement ou le ciblage de la pauvreté, en corrigeant les biais de courbure d'ordre deux et supérieur laissés non traités par les méthodes de premier ordre. L'application de ces méthodes à plusieurs ensembles de données microéconométriques révèle des améliorations substantielles : par exemple, sur les données SIPP de 1991, l'écart-type estimé de l'effet de l'admissibilité au 401(k) sur la probabilité de détenir plus de 25 000 dollars d'actifs financiers nets augmente de 2,11 points de pourcentage avec la méthode de premier ordre à 5,85 avec le débiaisage d'ordre trois.</description>
+    </item>
+    <item>
+      <title>Higher-Order Deep Debiasing for Nonlinear Functionals of Regression</title>
+      <link>https://arxiv.org/abs/2612.28523v1</link>
+      <guid isPermaLink="false">arxiv-2612.28523v1</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Les auteurs développent des estimateurs U-statistiques de débiaisage profond d'ordre m (DDML-U) pour les fonctionnelles non linéaires lisses de l'espérance conditionnelle, avec une construction d'ordre trois (DDML-U3) qui annule les termes de régression quadratiques et cubiques dominants en projetant les résidus de première étape sur un espace de travail de faible dimension appris de manière non paramétrique. Ils proposent également un estimateur débiaisé par Jensen en leave-one-out (DDML-JLOO), des erreurs-types jackknife rapides et des intervalles de sensibilité unilatéraux sous débiaisage imparfait, tout en étendant la méthodologie à la méthode généralisée des moments non linéaire.</description>
+    </item>
+    <item>
       <title>NIFTSy: Combining Private Tabular Synthesis with Context-Aware Language Model-Generated Tex</title>
       <link>https://arxiv.org/abs/2612.27110v1</link>
       <guid isPermaLink="false">arxiv-2612.27110v1</guid>
@@ -200,20 +214,6 @@
       <guid isPermaLink="false">arxiv-2611.23354v2</guid>
       <pubDate>Tue, 17 Nov 2026 00:00:00 +0000</pubDate>
       <description>Dans les services juridiques américains, l'amélioration de l'intelligence artificielle n'entraîne pas d'internalisation du travail par les clients, mais favorise une réallocation des tâches entre prestataires externes et une hausse de 6,6 points de pourcentage de l'auto-représentation des non-détenus d'ici l'exercice 2025. Tandis que l'intégration de cette technologie est plus forte chez les prestataires ayant un plus faible revenu par avocat, les plus grands cabinets ont enregistré une croissance de leurs revenus de 13 % en 2025 en dépit d'un volume d'heures facturables presque stable.</description>
-    </item>
-    <item>
-      <title>f-Divergence Self-Play for Tabular Anomaly Detection via Large Language Models</title>
-      <link>https://arxiv.org/abs/2611.18370v1</link>
-      <guid isPermaLink="false">arxiv-2611.18370v1</guid>
-      <pubDate>Fri, 13 Nov 2026 00:00:00 +0000</pubDate>
-      <description>Le cadre d'apprentissage DiSPaT améliore la détection d'anomalies dans les données tabulaires hétérogènes en s'appuyant sur l'auto-apprentissage et la minimisation de la f-divergence pour aligner la distribution du modèle sur celle des données normales réelles. Grâce à une optimisation alternée entre un générateur de pseudo-anomalies synthétiques et un discriminateur critique, cette méthode surpasse systématiquement les modèles de langage existants, les méthodes d'apprentissage profond et les détecteurs non supervisés classiques.</description>
-    </item>
-    <item>
-      <title>The opposing informational effects of AI trading</title>
-      <link>https://arxiv.org/abs/2611.18872v1</link>
-      <guid isPermaLink="false">arxiv-2611.18872v1</guid>
-      <pubDate>Fri, 13 Nov 2026 00:00:00 +0000</pubDate>
-      <description>L'utilisation d'algorithmes d'intelligence artificielle plus performants améliore les prévisions individuelles tout en réduisant l'information privée agrégée dans les prix, car ces outils substituent l'analyse de données publiques à l'observation privée. Bien que ces transactions transmettent des analyses complexes aux investisseurs disposant de capacités limitées, une adoption plus large de cette technologie diminue la valeur prédictive des prix pour les observateurs avancés et réduit de 44 % le bénéfice d'une mise à niveau de leurs modèles.</description>
     </item>
   </channel>
 </rss>

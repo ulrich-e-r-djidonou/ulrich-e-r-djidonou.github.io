@@ -1,5 +1,47 @@
 [
   {
+    "id": "arxiv-2612.28545v1",
+    "titre": "Deep Debiased Machine Learning: Practical Guide and Empirical Applications",
+    "url": "https://arxiv.org/abs/2612.28545v1",
+    "source": "arXiv econ.EM / econ.GN",
+    "type": "papier",
+    "date_publication": "2026-12-17",
+    "resume_fr": "Les auteurs développent des algorithmes de débiaisage d'apprentissage automatique d'ordre supérieur pour estimer des fonctionnelles non linéaires lisses de l'espérance conditionnelle, telles que la dispersion des effets de traitement ou le ciblage de la pauvreté, en corrigeant les biais de courbure d'ordre deux et supérieur laissés non traités par les méthodes de premier ordre. L'application de ces méthodes à plusieurs ensembles de données microéconométriques révèle des améliorations substantielles : par exemple, sur les données SIPP de 1991, l'écart-type estimé de l'effet de l'admissibilité au 401(k) sur la probabilité de détenir plus de 25 000 dollars d'actifs financiers nets augmente de 2,11 points de pourcentage avec la méthode de premier ordre à 5,85 avec le débiaisage d'ordre trois.",
+    "angle_eco": "L'estimation de fonctionnelles non linéaires lisses des espérances conditionnelles, telles que la dispersion des effets de traitement ou le bien-être du consommateur, requiert de corriger les biais de courbure d'ordre supérieur que les méthodes de machine learning débiaisé du premier ordre laissent subsister lorsque les régressions de première étape convergent lentement.",
+    "themes": [
+      "donnees"
+    ],
+    "score": 6,
+    "nb_eco": 3,
+    "nb_ia": 2,
+    "auteurs": "Victor Chernozhukov, Chengchun Shi",
+    "signal": true,
+    "llm": "claude-haiku-4-5",
+    "resume_en": "The paper develops fast algorithms for deep debiased machine learning that address quadratic and higher-order curvature bias in estimating smooth nonlinear functionals of conditional expectations, such as treatment-effect dispersion and consumer welfare. Empirical applications to four microeconometric datasets demonstrate substantial improvements, including a rise in estimated standard deviation from 2.11 to 5.85 percentage points for the 401(k) eligibility effect in the 1991 SIPP data and a 44% reduction in RMSE for effect dispersion estimation in wealth simulations.",
+    "angle_eco_en": "Smooth nonlinear functionals of conditional expectations estimated through machine learning methods can suffer from quadratic and higher-order curvature bias when first-stage regressions converge slowly, a problem that first-order debiasing leaves unaddressed.",
+    "deja_signal": true
+  },
+  {
+    "id": "arxiv-2612.28523v1",
+    "titre": "Higher-Order Deep Debiasing for Nonlinear Functionals of Regression",
+    "url": "https://arxiv.org/abs/2612.28523v1",
+    "source": "arXiv econ.EM / econ.GN",
+    "type": "papier",
+    "date_publication": "2026-12-17",
+    "resume_fr": "Les auteurs développent des estimateurs U-statistiques de débiaisage profond d'ordre m (DDML-U) pour les fonctionnelles non linéaires lisses de l'espérance conditionnelle, avec une construction d'ordre trois (DDML-U3) qui annule les termes de régression quadratiques et cubiques dominants en projetant les résidus de première étape sur un espace de travail de faible dimension appris de manière non paramétrique. Ils proposent également un estimateur débiaisé par Jensen en leave-one-out (DDML-JLOO), des erreurs-types jackknife rapides et des intervalles de sensibilité unilatéraux sous débiaisage imparfait, tout en étendant la méthodologie à la méthode généralisée des moments non linéaire.",
+    "angle_eco": "La convergence lente de la régression en première étape dans l'estimation semiparamétrique avec apprentissage automatique laisse subsister des termes de biais quadratiques et cubiques qui peuvent dominer la variation d'échantillonnage, ce que les estimateurs de débiaisage profond d'ordre supérieur permettent d'éliminer en projetant les résidus de première étape sur un espace de travail de faible dimension appris de manière non paramétrique.",
+    "themes": [
+      "politique-publique"
+    ],
+    "score": 4,
+    "nb_eco": 4,
+    "nb_ia": 1,
+    "auteurs": "Victor Chernozhukov, Chengchun Shi",
+    "signal": false,
+    "llm": "claude-haiku-4-5",
+    "resume_en": "The paper develops higher-order deep debiasing U-statistic estimators (DDML-U) for smooth nonlinear functionals of conditional expectations, with a third-order construction (DDML-U3) that cancels leading quadratic and cubic regression terms by projecting first-stage residuals onto a low-dimensional learned working space rather than high-dimensional series bases. The methodology includes a Jensen-debiased leave-one-out estimator (DDML-JLOO) with fast delete-one jackknife standard errors and extends to nonlinear generalized method of moments, with computation linear in sample size at fixed rank and explicit variance bounds under leverage and moment conditions."
+  },
+  {
     "id": "arxiv-2612.27110v1",
     "titre": "NIFTSy: Combining Private Tabular Synthesis with Context-Aware Language Model-Generated Tex",
     "url": "https://arxiv.org/abs/2612.27110v1",
@@ -40,7 +82,7 @@
     "nb_eco": 2,
     "nb_ia": 3,
     "auteurs": "Qize Yu, Ziteng Cui, Yue Chen, Alex You, Haojun Zhang, Duyu Chen, Jiarui Lu, Yan Qin, Wenxuan Song, Minghua He, Zetian Song, Yuran Wang, Jade Yang, Bowen Ping, Zeyu Zhu, Xianming Liu, Haoang Li, Xiaofan Li, Ping Luo, Zijian Wang, Yi Zou, Shuchang Zhou",
-    "signal": true,
+    "signal": false,
     "llm": "claude-haiku-4-5",
     "resume_en": "Skydive Duo introduces a differentiable latent harness that couples a frozen large language model with a lightweight speech tower through layer-wise low-rank additive projections, enabling full-duplex speech understanding and synthesis while updating less than 1% of parameters. The approach achieves 4.30x real-time unified speech processing on frozen 27B and 313B Mixture-of-Experts backbones and delivers 160 millisecond first-audible responses through full-duplex weight symmetry that reduces trainable parameters by 44.7%.",
     "angle_eco_en": "Integrating multimodal inputs into frozen large language models requires balancing the preservation of reasoning capabilities against the loss of paralinguistic information and gradient flow that occurs when discrete text intermediaries are used to connect separate modalities.",
@@ -1993,45 +2035,5 @@
     "llm": "claude-haiku-4-5",
     "resume_en": "The study examines how design features of rule-based pricing algorithms affect market outcomes through a controlled experiment where participants build competing pricing algorithms in a sequential Bertrand game. Most design variations tested, including price war warnings, pre-configured strategies, and large language model advice, increased market prices primarily by raising starting prices and encouraging more cooperative algorithm designs.",
     "angle_eco_en": "Rule-based pricing tools used in digital commerce may facilitate higher market prices and reduce competitive intensity through their design features such as warnings about price wars, pre-configured strategies, and algorithmic advice."
-  },
-  {
-    "id": "banque-canada-https-www-bankofcanada-ca-2026-09-the-ai-transformation-",
-    "titre": "The AI transformation",
-    "url": "https://www.bankofcanada.ca/2026/09/the-ai-transformation/",
-    "source": "Banque du Canada, publications",
-    "type": "article",
-    "date_publication": "2026-09-18",
-    "resume_fr": "L'intelligence artificielle modifie la quantité de ce qui est produit et la nature du travail humain. Cependant, l'ensemble des façons dont cette technologie affectera l'économie reste encore méconnu.",
-    "angle_eco": "L'intelligence artificielle modifie les volumes de production et la nature du travail humain, tout en laissant subsister une incertitude quant à l'ensemble de ses répercussions sur l'économie.",
-    "themes": [],
-    "score": 3,
-    "nb_eco": 3,
-    "nb_ia": 1,
-    "auteurs": "",
-    "signal": false,
-    "llm": "gemini-3.6-flash",
-    "resume_en": "Artificial intelligence is changing total production output and the nature of human labor. However, the full extent of how artificial intelligence will affect the economy remains unknown.",
-    "angle_eco_en": "Artificial intelligence is reshaping production levels and human labor, leaving the full scope of its economic impacts unknown."
-  },
-  {
-    "id": "fed-ps-www-federalreserve-gov-econres-feds-premiums-or-peril-htm",
-    "titre": "FEDS Paper: Premiums or Peril",
-    "url": "https://www.federalreserve.gov/econres/feds/premiums-or-peril.htm",
-    "source": "Reserve federale americaine (Fed), working papers",
-    "type": "papier",
-    "date_publication": "2026-09-18",
-    "resume_fr": "En analysant 465 000 ventes de logements en Floride sur douze ans à l'aide de méthodes d'apprentissage automatique, cette étude montre que les prix immobiliers sont négativement liés aux pertes météorologiques attendues, aux primes d'assurance et à l'exposition aux ouragans récents. Les pertes attendues exercent l'impact le plus fort en étant intégrées de manière rationnelle dans les évaluations immobilières, tandis que les primes d'assurance ont un effet économique plus modeste et l'exposition récente aux ouragans une influence seulement marginale.",
-    "angle_eco": "La capitalisation du risque climatique dans les prix immobiliers s'opère principalement par l'intégration rationnelle des pertes météorologiques futures attendues, tandis que les primes d'assurance et la survenance récente d'ouragans n'exercent qu'une influence négative respectivement modérée et marginale sur la valeur des logements.",
-    "themes": [
-      "donnees"
-    ],
-    "score": 3,
-    "nb_eco": 3,
-    "nb_ia": 1,
-    "auteurs": "Erik Heitfield, Mallick Hossain, and Katie Merritt",
-    "signal": false,
-    "llm": "gemini-3.6-flash",
-    "resume_en": "Analyzing 465,000 Florida home sales over twelve years using semiparametric machine learning, the paper finds that home prices are negatively related to property-level expected weather losses, insurance premiums, and recent hurricane exposure. Expected weather losses display the strongest negative association with property valuations, whereas insurance premiums have an economically modest impact and recent hurricane exposure has only a marginal effect.",
-    "angle_eco_en": "The differential capitalization of weather-related risk factors into property valuations reveals that housing markets strongly discount long-run expected catastrophe losses while treating insurance premiums as relatively transitory and recent hurricane exposure as conveying little new information."
   }
 ]
