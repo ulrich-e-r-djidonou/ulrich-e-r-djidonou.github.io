@@ -1,10 +1,10 @@
 {
-  "derniere_verification": "2026-12-19",
+  "derniere_verification": "2026-12-20",
   "projets": {
     "fedspeak": {
-      "etat": "Communiqués analysés jusqu'au 28 octobre 2026",
-      "etat_en": "Press releases analyzed through October 28, 2026",
-      "date_donnees": "2026-10-28",
+      "etat": "Communiqués analysés jusqu'au 9 décembre 2026",
+      "etat_en": "Press releases analyzed through December 9, 2026",
+      "date_donnees": "2026-12-09",
       "source": "https://raw.githubusercontent.com/ulrich-e-r-djidonou/bdc-fedspeak/main/data/processed/tone_index.csv"
     },
     "geoecon": {
