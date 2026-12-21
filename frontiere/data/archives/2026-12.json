@@ -33,6 +33,353 @@
     "signal": false
   },
   {
+    "id": "arxiv-2612.31299v1",
+    "titre": "Sensitivity Analysis for Treatment Effect Varieties with Application to Difference-in-Differences",
+    "url": "https://arxiv.org/abs/2612.31299v1",
+    "source": "arXiv econ.EM / econ.GN",
+    "type": "papier",
+    "date_publication": "2026-12-18",
+    "themes": [
+      "inference-causale"
+    ],
+    "score": 1,
+    "nb_eco": 1,
+    "nb_ia": 1,
+    "auteurs": "Philipp Bach, Victor Chernozhukov, Sven Klaassen, Jannis Kueck, Mara Mattes, Martin Spindler",
+    "signal": false
+  },
+  {
+    "id": "arxiv-2612.31006v1",
+    "titre": "When Should We Cluster Standard Errors in Repeated-Measures Survey Experiments? Finite-Population Inference and Moderator-Free Treatment-Effect Heterogeneity",
+    "url": "https://arxiv.org/abs/2612.31006v1",
+    "source": "arXiv econ.EM / econ.GN",
+    "type": "papier",
+    "date_publication": "2026-12-18",
+    "themes": [
+      "donnees"
+    ],
+    "score": 0,
+    "nb_eco": 0,
+    "nb_ia": 0,
+    "auteurs": "Thomas S. Robinson",
+    "signal": false
+  },
+  {
+    "id": "arxiv-2612.30838v1",
+    "titre": "How deadbands reprice imbalance prices in Nordic balancing markets",
+    "url": "https://arxiv.org/abs/2612.30838v1",
+    "source": "arXiv econ.EM / econ.GN",
+    "type": "papier",
+    "date_publication": "2026-12-18",
+    "themes": [
+      "inference-causale",
+      "politique-publique",
+      "donnees"
+    ],
+    "score": 0,
+    "nb_eco": 1,
+    "nb_ia": 0,
+    "auteurs": "My Thi Diem Phan",
+    "signal": false
+  },
+  {
+    "id": "arxiv-2612.30728v1",
+    "titre": "Building AI Agents for Nonstationary Environments in Finance and Beyond",
+    "url": "https://arxiv.org/abs/2612.30728v1",
+    "source": "arXiv econ.EM / econ.GN",
+    "type": "papier",
+    "date_publication": "2026-12-18",
+    "themes": [
+      "donnees",
+      "macro-finance"
+    ],
+    "score": 0,
+    "nb_eco": 3,
+    "nb_ia": 0,
+    "auteurs": "Irene Aldridge",
+    "signal": false
+  },
+  {
+    "id": "arxiv-2612.30582v1",
+    "titre": "Persuading a Guilty Conscience: Expectation Steering in Information Design",
+    "url": "https://arxiv.org/abs/2612.30582v1",
+    "source": "arXiv econ.EM / econ.GN",
+    "type": "papier",
+    "date_publication": "2026-12-18",
+    "themes": [],
+    "score": 0,
+    "nb_eco": 0,
+    "nb_ia": 0,
+    "auteurs": "Pierfrancesco Guarino, Federico Innocenti, Elena Manzoni, Federico Vaccari",
+    "signal": false
+  },
+  {
+    "id": "arxiv-2612.30555v1",
+    "titre": "Bias-Corrected Estimation and Inference in Dynamic Panel Threshold Models",
+    "url": "https://arxiv.org/abs/2612.30555v1",
+    "source": "arXiv econ.EM / econ.GN",
+    "type": "papier",
+    "date_publication": "2026-12-18",
+    "themes": [],
+    "score": 0,
+    "nb_eco": 0,
+    "nb_ia": 0,
+    "auteurs": "Yiannis Karavias, Vasilis Sarafidis",
+    "signal": false
+  },
+  {
+    "id": "arxiv-2612.30327v1",
+    "titre": "Market rules and new-battery prices decide the value of used electric vehicle batteries",
+    "url": "https://arxiv.org/abs/2612.30327v1",
+    "source": "arXiv econ.EM / econ.GN",
+    "type": "papier",
+    "date_publication": "2026-12-18",
+    "themes": [
+      "donnees"
+    ],
+    "score": 0,
+    "nb_eco": 1,
+    "nb_ia": 0,
+    "auteurs": "My Thi Diem Phan, Dat Thanh Nguyen, Tuyen Trung Truong, Christian Oliver Ewald, Phuong Hoai Ha",
+    "signal": false
+  },
+  {
+    "id": "arxiv-2612.30286v1",
+    "titre": "How Informative Are Distribution-Based Decentralization Metrics? Certificates under Capping and Attribution Uncertainty",
+    "url": "https://arxiv.org/abs/2612.30286v1",
+    "source": "arXiv econ.EM / econ.GN",
+    "type": "papier",
+    "date_publication": "2026-12-18",
+    "themes": [
+      "outils-recherche",
+      "donnees"
+    ],
+    "score": 0,
+    "nb_eco": 0,
+    "nb_ia": 0,
+    "auteurs": "Sebastian Müller",
+    "signal": false
+  },
+  {
+    "id": "arxiv-2612.30007v1",
+    "titre": "Semiparametric Efficiency Bounds for Moment Restriction Models with Time Series Observations",
+    "url": "https://arxiv.org/abs/2612.30007v1",
+    "source": "arXiv econ.EM / econ.GN",
+    "type": "papier",
+    "date_publication": "2026-12-18",
+    "themes": [],
+    "score": 0,
+    "nb_eco": 2,
+    "nb_ia": 0,
+    "auteurs": "Naoya Sueishi",
+    "signal": false
+  },
+  {
+    "id": "arxiv-2612.29981v1",
+    "titre": "Designing Experimental Selection Correction with Multiple Secondary Outcomes",
+    "url": "https://arxiv.org/abs/2612.29981v1",
+    "source": "arXiv econ.EM / econ.GN",
+    "type": "papier",
+    "date_publication": "2026-12-18",
+    "themes": [
+      "outils-recherche",
+      "donnees"
+    ],
+    "score": 0,
+    "nb_eco": 1,
+    "nb_ia": 0,
+    "auteurs": "Chen Chen, Zihan Wang, Xinghao Qiao, Dong Li",
+    "signal": false
+  },
+  {
+    "id": "arxiv-2612.29879v1",
+    "titre": "Expanding public health insurance in childhood reduces epigenetic age acceleration",
+    "url": "https://arxiv.org/abs/2612.29879v1",
+    "source": "arXiv econ.EM / econ.GN",
+    "type": "papier",
+    "date_publication": "2026-12-18",
+    "themes": [
+      "inference-causale",
+      "politique-publique"
+    ],
+    "score": 0,
+    "nb_eco": 1,
+    "nb_ia": 0,
+    "auteurs": "Nicolau Martin-Bassols, Lauren Schmitz, Elisabetta De Cao, Pietro Biroli",
+    "signal": false
+  },
+  {
+    "id": "arxiv-2612.31328v1",
+    "titre": "SOLO: Self-Supervised On-Policy RL from Offline Agent Interactions",
+    "url": "https://arxiv.org/abs/2612.31328v1",
+    "source": "arXiv cs.LG / cs.CL / stat.ML (filtre economie)",
+    "type": "papier",
+    "date_publication": "2026-12-18",
+    "themes": [
+      "llm",
+      "politique-publique",
+      "outils-recherche"
+    ],
+    "score": 2,
+    "nb_eco": 1,
+    "nb_ia": 2,
+    "auteurs": "Ethan Mendes, Syrine Belakaria, Alan Ritter, Jennifer Neville, Jihoon Tack",
+    "signal": false
+  },
+  {
+    "id": "arxiv-2612.31308v1",
+    "titre": "IoTAuth: A Secure and Scalable Framework for Decentralized IoT Authentication",
+    "url": "https://arxiv.org/abs/2612.31308v1",
+    "source": "arXiv cs.LG / cs.CL / stat.ML (filtre economie)",
+    "type": "papier",
+    "date_publication": "2026-12-18",
+    "themes": [
+      "outils-recherche",
+      "donnees",
+      "macro-finance"
+    ],
+    "score": 0,
+    "nb_eco": 1,
+    "nb_ia": 0,
+    "auteurs": "Swagatika Sahoo, Hamidreza Fereidouni, Abdelhakim Senhaji Hafid",
+    "signal": false
+  },
+  {
+    "id": "arxiv-2612.31265v1",
+    "titre": "Decentralized Agent Swarms: How Do Agents Communicate and Coordinate?",
+    "url": "https://arxiv.org/abs/2612.31265v1",
+    "source": "arXiv cs.LG / cs.CL / stat.ML (filtre economie)",
+    "type": "papier",
+    "date_publication": "2026-12-18",
+    "themes": [
+      "travail-emploi"
+    ],
+    "score": 0,
+    "nb_eco": 1,
+    "nb_ia": 0,
+    "auteurs": "Haizhou Shi, Srijan Bansal, Zeyu Liu, Shrey Pandit, Yiran Zhao, Yang Li, Jiayu Wang, Shafiq Joty, Semih Yavuz",
+    "signal": false
+  },
+  {
+    "id": "arxiv-2612.31243v1",
+    "titre": "From Vague to Precise: Natural Language Policy Disambiguation via Schema-Grounded Exploration",
+    "url": "https://arxiv.org/abs/2612.31243v1",
+    "source": "arXiv cs.LG / cs.CL / stat.ML (filtre economie)",
+    "type": "papier",
+    "date_publication": "2026-12-18",
+    "themes": [
+      "politique-publique",
+      "outils-recherche",
+      "donnees"
+    ],
+    "score": 0,
+    "nb_eco": 1,
+    "nb_ia": 0,
+    "auteurs": "Wanyu Du, Sandesh Swamy, Min Bai",
+    "signal": false
+  },
+  {
+    "id": "arxiv-2612.31169v1",
+    "titre": "Thaw: A Continuous-Time World for Cooperative AI Research",
+    "url": "https://arxiv.org/abs/2612.31169v1",
+    "source": "arXiv cs.LG / cs.CL / stat.ML (filtre economie)",
+    "type": "papier",
+    "date_publication": "2026-12-18",
+    "themes": [
+      "politique-publique"
+    ],
+    "score": 0,
+    "nb_eco": 2,
+    "nb_ia": 0,
+    "auteurs": "Jeffrey Kent, Robert Ronan, Gerasimos Lampouras",
+    "signal": false
+  },
+  {
+    "id": "arxiv-2612.31148v1",
+    "titre": "Beyond DeepLOB: Novel Deep Learning Architectures for Mid-Price Prediction of Limit Order Book",
+    "url": "https://arxiv.org/abs/2612.31148v1",
+    "source": "arXiv cs.LG / cs.CL / stat.ML (filtre economie)",
+    "type": "papier",
+    "date_publication": "2026-12-18",
+    "themes": [
+      "prevision",
+      "donnees"
+    ],
+    "score": 1,
+    "nb_eco": 1,
+    "nb_ia": 1,
+    "auteurs": "Sreraman Muralidharan",
+    "signal": false
+  },
+  {
+    "id": "arxiv-2612.31103v1",
+    "titre": "Joint Runtime Optimization of Expert Count and Precision for Efficient On-Device MoE Inference",
+    "url": "https://arxiv.org/abs/2612.31103v1",
+    "source": "arXiv cs.LG / cs.CL / stat.ML (filtre economie)",
+    "type": "papier",
+    "date_publication": "2026-12-18",
+    "themes": [
+      "llm",
+      "prevision"
+    ],
+    "score": 1,
+    "nb_eco": 1,
+    "nb_ia": 1,
+    "auteurs": "Changjo Lee, Suhwan Kim, Myeonggyun Han",
+    "signal": false
+  },
+  {
+    "id": "arxiv-2612.31051v1",
+    "titre": "State-Space, Attention or Hybrid? PRIMA: A Family of Foundation Models for Protein-Protein Interactions",
+    "url": "https://arxiv.org/abs/2612.31051v1",
+    "source": "arXiv cs.LG / cs.CL / stat.ML (filtre economie)",
+    "type": "papier",
+    "date_publication": "2026-12-18",
+    "themes": [
+      "inference-causale"
+    ],
+    "score": 1,
+    "nb_eco": 1,
+    "nb_ia": 1,
+    "auteurs": "Arturo Fiorellini-Bernardis, Sebastien Boyer, Oliver Bent",
+    "signal": false
+  },
+  {
+    "id": "arxiv-2612.31031v1",
+    "titre": "Language Model Adaptation for the French Defense Domain",
+    "url": "https://arxiv.org/abs/2612.31031v1",
+    "source": "arXiv cs.LG / cs.CL / stat.ML (filtre economie)",
+    "type": "papier",
+    "date_publication": "2026-12-18",
+    "themes": [
+      "llm",
+      "donnees"
+    ],
+    "score": 1,
+    "nb_eco": 1,
+    "nb_ia": 1,
+    "auteurs": "Ismaël Rousseau, Claire Perroux, Pierre Adam, Thomas Girault, Lionel Delphin-Poulat, Morgan Veyret, Gwénolé Lecorvé, Géraldine Damnati",
+    "signal": false
+  },
+  {
+    "id": "arxiv-2612.30997v1",
+    "titre": "iPFN: Prior-Fitted Networks for Individualized and Average Causal Effect Estimation under Network Interference",
+    "url": "https://arxiv.org/abs/2612.30997v1",
+    "source": "arXiv cs.LG / cs.CL / stat.ML (filtre economie)",
+    "type": "papier",
+    "date_publication": "2026-12-18",
+    "themes": [
+      "inference-causale",
+      "prevision",
+      "donnees"
+    ],
+    "score": 0,
+    "nb_eco": 1,
+    "nb_ia": 0,
+    "auteurs": "Chengdong Xu, Zhiyi Huang, Suo Li, Jiayi Xiang, Fang Kong, Yiyan Huang, Chengchun Shi, Zhiheng Zhang, Ting Li",
+    "signal": false
+  },
+  {
     "id": "arxiv-2612.29377v1",
     "titre": "The Discrete-Continuous Choice Neural Network (DCC-NN): A Neural Network-Assisted Kuhn-Tucker Demand Model",
     "url": "https://arxiv.org/abs/2612.29377v1",
@@ -456,6 +803,50 @@
     "nb_eco": 1,
     "nb_ia": 0,
     "auteurs": "Yutong Xia, See-Kiong Ng, Roger Zimmermann",
+    "signal": false
+  },
+  {
+    "id": "arxiv-2612.29709v1",
+    "titre": "Optimal subsidy schemes for renewable energy: Stackelberg mean-field game of timing with heterogeneous producers",
+    "url": "https://arxiv.org/abs/2612.29709v1",
+    "source": "arXiv econ.EM / econ.GN",
+    "type": "papier",
+    "date_publication": "2026-12-17",
+    "themes": [],
+    "score": 0,
+    "nb_eco": 2,
+    "nb_ia": 0,
+    "auteurs": "Roxana Dumitrescu, Xiangying Pang, Xiaolu Tan, Peter Tankov",
+    "signal": false
+  },
+  {
+    "id": "arxiv-2612.29377v2",
+    "titre": "The Discrete-Continuous Choice Neural Network (DCC-NN): A Neural Network-Assisted Kuhn-Tucker Demand Model",
+    "url": "https://arxiv.org/abs/2612.29377v2",
+    "source": "arXiv econ.EM / econ.GN",
+    "type": "papier",
+    "date_publication": "2026-12-17",
+    "themes": [
+      "donnees"
+    ],
+    "score": 1,
+    "nb_eco": 1,
+    "nb_ia": 1,
+    "auteurs": "José Ignacio Hernández",
+    "signal": false
+  },
+  {
+    "id": "arxiv-2612.30923v1",
+    "titre": "Auction Design for Mass Privatization: Pricing Firms and Allocating Ownership",
+    "url": "https://arxiv.org/abs/2612.30923v1",
+    "source": "arXiv econ.EM / econ.GN",
+    "type": "papier",
+    "date_publication": "2026-12-17",
+    "themes": [],
+    "score": 0,
+    "nb_eco": 2,
+    "nb_ia": 0,
+    "auteurs": "Alexander Rom",
     "signal": false
   },
   {

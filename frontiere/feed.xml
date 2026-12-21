@@ -6,6 +6,20 @@
     <description>Veille automatisee IA, economie et machine learning, selon des criteres thematiques definis par un economiste.</description>
     <language>fr-ca</language>
     <item>
+      <title>AI Negotiators on eBay: Market Data versus General Intelligence</title>
+      <link>https://arxiv.org/abs/2612.31168v1</link>
+      <guid isPermaLink="false">arxiv-2612.31168v1</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Les auteurs construisent des négociateurs fondés sur l'intelligence artificielle pour la plateforme Best Offer d'eBay en affinant un modèle de langage sur des millions de négociations réelles, ce qui leur permet de borner les prix de réserve non observés des traders et de tester des modèles de langage de pointe ainsi qu'un modèle de quatre milliards de paramètres entraîné par apprentissage par renforcement. Bien que les modèles de langage de pointe surpassent les traders humains, le modèle plus petit entraîné sur les données du marché obtient de meilleurs résultats en tant que vendeur grâce à sa connaissance du marché, qu'il convertit en prix plus élevés plutôt qu'en plus de transactions, suggérant que les données privées d'un marché génèrent des rentes que l'intelligence générale ne peut pas éliminer.</description>
+    </item>
+    <item>
+      <title>A scalable architecture for learning economic world models</title>
+      <link>https://arxiv.org/abs/2612.31123v1</link>
+      <guid isPermaLink="false">arxiv-2612.31123v1</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Les auteurs proposent une architecture scalable pour construire des modèles économiques mondiaux composée d'une ontologie exprimant les connaissances préalables, d'une couche de perception reliant cette ontologie aux mesures réelles, d'une bibliothèque de mécanismes économiques, de simulateurs et de moteurs d'inférence entraînés sur des simulations. Cette approche intègre trois boucles de rétroaction - une boucle de contrôle, une boucle d'apprentissage pour améliorer les modèles et une boucle de méta-apprentissage - afin de coupler l'apprentissage à partir d'économies simulées avec une recherche fondée sur des preuves de meilleurs modèles.</description>
+    </item>
+    <item>
       <title>Deep Debiased Machine Learning: Practical Guide and Empirical Applications</title>
       <link>https://arxiv.org/abs/2612.28545v1</link>
       <guid isPermaLink="false">arxiv-2612.28545v1</guid>
@@ -18,6 +32,13 @@
       <guid isPermaLink="false">arxiv-2612.28523v1</guid>
       <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
       <description>Les auteurs développent des estimateurs U-statistiques de débiaisage profond d'ordre m (DDML-U) pour les fonctionnelles non linéaires lisses de l'espérance conditionnelle, avec une construction d'ordre trois (DDML-U3) qui annule les termes de régression quadratiques et cubiques dominants en projetant les résidus de première étape sur un espace de travail de faible dimension appris de manière non paramétrique. Ils proposent également un estimateur débiaisé par Jensen en leave-one-out (DDML-JLOO), des erreurs-types jackknife rapides et des intervalles de sensibilité unilatéraux sous débiaisage imparfait, tout en étendant la méthodologie à la méthode généralisée des moments non linéaire.</description>
+    </item>
+    <item>
+      <title>Between AI colonialism and intelligence import substitution: the rent, hold, bargain, or make choices of countries in the AI periphery</title>
+      <link>https://arxiv.org/abs/2612.29680v1</link>
+      <guid isPermaLink="false">arxiv-2612.29680v1</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Les auteurs soutiennent que les pays en périphérie de l'IA font face à un choix fondamental entre importer le service tel quel, ce qui les laisse dépendants des centres dominants, ou emprunter des routes alternatives inspirées par la théorie du développement : négocier les conditions d'utilisation, importer le produit pour en gérer la dépendance, ou développer une substitution aux importations. La souveraineté sur une machine intelligente réside dans la capacité à choisir les termes de son utilisation, et les auteurs identifient des mesures que chaque pays peut prendre seul et rapidement pour s'éloigner d'une dépendance passive où les utilisateurs paient en données et attention plutôt qu'en monnaie.</description>
     </item>
     <item>
       <title>NIFTSy: Combining Private Tabular Synthesis with Context-Aware Language Model-Generated Tex</title>
@@ -193,27 +214,6 @@
       <guid isPermaLink="false">arxiv-2611.31613v1</guid>
       <pubDate>Mon, 23 Nov 2026 00:00:00 +0000</pubDate>
       <description>Des chercheurs entraînent des modèles de décision (architectures Système Un) sur des données microéconomiques de choix individuels historiques par maximum de vraisemblance conditionnelle, afin de réduire les biais des données de choix synthétiques générées par les grands modèles de langage utilisés comme répondants dans les études de marché et les expériences aléatoires. L'entraînement sur deux expériences de choix discret abaisse l'erreur d'effet de traitement de 22 à 89 pour cent sur quatre études retenues dans de nouveaux domaines, et un petit modèle entraîné surpasse un modèle généraliste beaucoup plus volumineux sur trois des quatre études.</description>
-    </item>
-    <item>
-      <title>Inside fiscal policy: A new dataset on government actions</title>
-      <link>https://cepr.org/voxeu/columns/inside-fiscal-policy-new-dataset-government-actions</link>
-      <guid isPermaLink="false">voxeu--columns-inside-fiscal-policy-new-dataset-government-actions</guid>
-      <pubDate>Mon, 23 Nov 2026 00:00:00 +0000</pubDate>
-      <description>La base de données *Global Fiscal Actions* recense les mesures fiscales et de dépenses de 142 pays depuis 1990 grâce à des modèles linguistiques, révélant que les actions budgétaires sont fréquentes, généralement de faible ampleur, principalement expansionnistes et axées sur les dépenses, bien que la viabilité budgétaire soit la motivation la plus invoquée. Au cours de la dernière décennie, les interventions sur les dépenses sont devenues moins procycliques alors que les mesures fiscales restent acycliques, la synchronisation entre pays n'apparaissant que lors des récessions mondiales et les multiplicateurs variant davantage au sein des groupes de revenus qu'entre eux.</description>
-    </item>
-    <item>
-      <title>AI, Specialization, and the Organization of Knowledge Work: Evidence from Legal Services</title>
-      <link>https://arxiv.org/abs/2611.23354v1</link>
-      <guid isPermaLink="false">arxiv-2611.23354v1</guid>
-      <pubDate>Tue, 17 Nov 2026 00:00:00 +0000</pubDate>
-      <description>Une analyse en doubles différences menée sur 89 districts fédéraux américains montre une hausse de 6,6 points de pourcentage de l'autoreprésentation non carcérale d'ici l'exercice 2025, sans réallocation nette de l'emploi d'avocats vers les entreprises clientes. En parallèle, les plus grands cabinets ont affiché une croissance de leurs revenus de 13 % en 2025 malgré des heures facturables quasi stables, tandis que la croissance de la demande et l'intégration de l'intelligence artificielle sont plus marquées chez les prestataires aux tarifs plus bas.</description>
-    </item>
-    <item>
-      <title>AI, Specialization, and the Organization of Knowledge Work: Evidence from Legal Services</title>
-      <link>https://arxiv.org/abs/2611.23354v2</link>
-      <guid isPermaLink="false">arxiv-2611.23354v2</guid>
-      <pubDate>Tue, 17 Nov 2026 00:00:00 +0000</pubDate>
-      <description>Dans les services juridiques américains, l'amélioration de l'intelligence artificielle n'entraîne pas d'internalisation du travail par les clients, mais favorise une réallocation des tâches entre prestataires externes et une hausse de 6,6 points de pourcentage de l'auto-représentation des non-détenus d'ici l'exercice 2025. Tandis que l'intégration de cette technologie est plus forte chez les prestataires ayant un plus faible revenu par avocat, les plus grands cabinets ont enregistré une croissance de leurs revenus de 13 % en 2025 en dépit d'un volume d'heures facturables presque stable.</description>
     </item>
   </channel>
 </rss>

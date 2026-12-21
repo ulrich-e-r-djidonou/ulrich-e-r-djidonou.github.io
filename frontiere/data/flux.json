@@ -1,5 +1,52 @@
 [
   {
+    "id": "arxiv-2612.31168v1",
+    "titre": "AI Negotiators on eBay: Market Data versus General Intelligence",
+    "url": "https://arxiv.org/abs/2612.31168v1",
+    "source": "arXiv econ.EM / econ.GN",
+    "type": "papier",
+    "date_publication": "2026-12-18",
+    "resume_fr": "Les auteurs construisent des négociateurs fondés sur l'intelligence artificielle pour la plateforme Best Offer d'eBay en affinant un modèle de langage sur des millions de négociations réelles, ce qui leur permet de borner les prix de réserve non observés des traders et de tester des modèles de langage de pointe ainsi qu'un modèle de quatre milliards de paramètres entraîné par apprentissage par renforcement. Bien que les modèles de langage de pointe surpassent les traders humains, le modèle plus petit entraîné sur les données du marché obtient de meilleurs résultats en tant que vendeur grâce à sa connaissance du marché, qu'il convertit en prix plus élevés plutôt qu'en plus de transactions, suggérant que les données privées d'un marché génèrent des rentes que l'intelligence générale ne peut pas éliminer.",
+    "angle_eco": "L'avantage compétitif d'un modèle de langage entraîné sur les données privées d'un marché réel réside dans sa connaissance spécifique du contexte de négociation plutôt que dans la puissance générale de l'intelligence artificielle, ce qui suggère que les données propriétaires conserveront une valeur économique significative à mesure que les agents autonomes se généralisent.",
+    "themes": [
+      "llm",
+      "travail-emploi",
+      "donnees"
+    ],
+    "score": 8,
+    "nb_eco": 4,
+    "nb_ia": 2,
+    "auteurs": "Matt Backus, Dirk Bergemann, Soheil Ghili, Jianliang He, Xinyang Hu, Ralvi Isufaj, Nitzan Mekel-Bobrov, Alex Nus, Bruce Wen, Zhuoran Yang",
+    "signal": true,
+    "llm": "claude-haiku-4-5",
+    "resume_en": "The authors develop AI negotiators for eBay's Best Offer platform by fine-tuning a language model on millions of real negotiations, then test frontier large language models and a smaller model trained via reinforcement learning against human traders. A four-billion-parameter model trained on market data outperforms both frontier LLMs and human sellers by achieving better prices through a strategy of opening firm and conceding later, suggesting that market-specific knowledge rather than general intelligence drives superior negotiation performance.",
+    "angle_eco_en": "General-purpose language models can be outperformed in bilateral bargaining by smaller models trained on market-specific data, suggesting that private information about negotiation patterns generates competitive advantages that frontier artificial intelligence cannot replicate through general capabilities alone.",
+    "deja_signal": true
+  },
+  {
+    "id": "arxiv-2612.31123v1",
+    "titre": "A scalable architecture for learning economic world models",
+    "url": "https://arxiv.org/abs/2612.31123v1",
+    "source": "arXiv econ.EM / econ.GN",
+    "type": "papier",
+    "date_publication": "2026-12-18",
+    "resume_fr": "Les auteurs proposent une architecture scalable pour construire des modèles économiques mondiaux composée d'une ontologie exprimant les connaissances préalables, d'une couche de perception reliant cette ontologie aux mesures réelles, d'une bibliothèque de mécanismes économiques, de simulateurs et de moteurs d'inférence entraînés sur des simulations. Cette approche intègre trois boucles de rétroaction - une boucle de contrôle, une boucle d'apprentissage pour améliorer les modèles et une boucle de méta-apprentissage - afin de coupler l'apprentissage à partir d'économies simulées avec une recherche fondée sur des preuves de meilleurs modèles.",
+    "angle_eco": "L'absence d'amélioration significative de la précision des prévisions macroéconomiques depuis cinquante ans malgré les avancées de l'intelligence artificielle dans d'autres domaines justifie une architecture modulaire fondée sur une ontologie partagée, une couche de perception reliant les concepts économiques aux données réelles, une bibliothèque de mécanismes élémentaires, des simulateurs composables et des moteurs d'inférence entraînés sur des économies simulées pour coupler l'apprentissage avec une recherche structurée de meilleurs modèles.",
+    "themes": [
+      "prevision",
+      "politique-publique",
+      "outils-recherche"
+    ],
+    "score": 6,
+    "nb_eco": 3,
+    "nb_ia": 2,
+    "auteurs": "Arnau Quera-Bofarull, Sebastian Towers, Sophia Davies, Maarten Scholl, José Moran, François Lafond, Luca Mungo, Anton Pichler, Dan Eichelsdoerfer, Eric Beinhocker, J. Doyne Farmer",
+    "signal": false,
+    "llm": "claude-haiku-4-5",
+    "resume_en": "The paper proposes a scalable architecture for constructing economic world models that addresses the persistent lack of improvement in macroeconomic forecasting accuracy over the past fifty years. The architecture comprises five core elements including an ontology for economic entities, a perception layer linking to real-world data, a mechanism library with economic building blocks, simulators, and inference engines, along with three feedback loops for control, learning, and meta-learning to guide model development.",
+    "angle_eco_en": "Macroeconomic forecasting accuracy has stagnated despite advances in artificial intelligence, suggesting that standard machine learning approaches fail to capture the complex adaptive dynamics of economic systems without architectural innovations that integrate domain knowledge, mechanistic components, and iterative model refinement."
+  },
+  {
     "id": "arxiv-2612.28545v1",
     "titre": "Deep Debiased Machine Learning: Practical Guide and Empirical Applications",
     "url": "https://arxiv.org/abs/2612.28545v1",
@@ -15,7 +62,7 @@
     "nb_eco": 3,
     "nb_ia": 2,
     "auteurs": "Victor Chernozhukov, Chengchun Shi",
-    "signal": true,
+    "signal": false,
     "llm": "claude-haiku-4-5",
     "resume_en": "The paper develops fast algorithms for deep debiased machine learning that address quadratic and higher-order curvature bias in estimating smooth nonlinear functionals of conditional expectations, such as treatment-effect dispersion and consumer welfare. Empirical applications to four microeconometric datasets demonstrate substantial improvements, including a rise in estimated standard deviation from 2.11 to 5.85 percentage points for the 401(k) eligibility effect in the 1991 SIPP data and a 44% reduction in RMSE for effect dispersion estimation in wealth simulations.",
     "angle_eco_en": "Smooth nonlinear functionals of conditional expectations estimated through machine learning methods can suffer from quadratic and higher-order curvature bias when first-stage regressions converge slowly, a problem that first-order debiasing leaves unaddressed.",
@@ -40,6 +87,29 @@
     "signal": false,
     "llm": "claude-haiku-4-5",
     "resume_en": "The paper develops higher-order deep debiasing U-statistic estimators (DDML-U) for smooth nonlinear functionals of conditional expectations, with a third-order construction (DDML-U3) that cancels leading quadratic and cubic regression terms by projecting first-stage residuals onto a low-dimensional learned working space rather than high-dimensional series bases. The methodology includes a Jensen-debiased leave-one-out estimator (DDML-JLOO) with fast delete-one jackknife standard errors and extends to nonlinear generalized method of moments, with computation linear in sample size at fixed rank and explicit variance bounds under leverage and moment conditions."
+  },
+  {
+    "id": "arxiv-2612.29680v1",
+    "titre": "Between AI colonialism and intelligence import substitution: the rent, hold, bargain, or make choices of countries in the AI periphery",
+    "url": "https://arxiv.org/abs/2612.29680v1",
+    "source": "arXiv econ.EM / econ.GN",
+    "type": "papier",
+    "date_publication": "2026-12-17",
+    "resume_fr": "Les auteurs soutiennent que les pays en périphérie de l'IA font face à un choix fondamental entre importer le service tel quel, ce qui les laisse dépendants des centres dominants, ou emprunter des routes alternatives inspirées par la théorie du développement : négocier les conditions d'utilisation, importer le produit pour en gérer la dépendance, ou développer une substitution aux importations. La souveraineté sur une machine intelligente réside dans la capacité à choisir les termes de son utilisation, et les auteurs identifient des mesures que chaque pays peut prendre seul et rapidement pour s'éloigner d'une dépendance passive où les utilisateurs paient en données et attention plutôt qu'en monnaie.",
+    "angle_eco": "La commodification de la création de connaissance par l'IA générative, où quelques entreprises de deux centres vendent du savoir au token tandis que les utilisateurs paient en données et attention plutôt qu'en monnaie, pose aux pays en périphérie de l'IA la question de qui peut apprendre de l'usage, qui peut retirer le service et qui est rémunéré, question que les routes de substitution aux importations, de négociation des termes d'usage ou de production locale permettent d'adresser pour conquérir une souveraineté sur les machines intelligentes.",
+    "themes": [
+      "llm",
+      "politique-publique",
+      "donnees"
+    ],
+    "score": 3,
+    "nb_eco": 3,
+    "nb_ia": 1,
+    "auteurs": "Martin Hilbert",
+    "signal": false,
+    "llm": "claude-haiku-4-5",
+    "resume_en": "The paper argues that developing countries in the AI periphery face a choice between passive dependence on AI services from dominant firms (termed \"AI colonialism\") and four strategic alternatives: renting the service as offered, holding imported products, bargaining over terms of use through market leverage, or pursuing import substitution to develop domestic AI capabilities. Drawing on development theory, the author contends that the central issue for peripheral countries has shifted from traditional terms of trade to terms of use, specifically regarding who may learn from AI use, who controls service access, and who receives payment.",
+    "angle_eco_en": "Countries in the AI periphery face a choice between passively importing generative AI services on terms set by firms in the center, which extracts data and attention as payment while leaving control over learning, service withdrawal, and compensation with the center, or pursuing alternatives ranging from managing dependence through product imports to negotiating use terms through market leverage to achieving import substitution and export capacity."
   },
   {
     "id": "arxiv-2612.27110v1",
