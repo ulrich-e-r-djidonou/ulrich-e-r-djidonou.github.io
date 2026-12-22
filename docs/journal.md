@@ -16,6 +16,35 @@ absolu, avec le motif et le numéro de PR quand il en existe une.
 
 ---
 
+## 2026-12-21, la page de La Frontière trace sa propre règle
+
+Le score de sélection est un produit, mots-clés d'économie par mots-clés d'IA,
+et le seuil de 3 dessine donc une frontière dans le plan des deux comptes. La
+page l'expliquait en quatre paragraphes repliés ; elle la montre maintenant,
+avec les 1 823 textes dont le décompte est connu.
+
+Le curseur qui déplace la ligne ne change que la carte. La sélection publiée
+reste celle du pipeline : laisser le visiteur refaire le flux aurait donné deux
+versions de la même veille sous la même adresse. Il répond à une question que
+la méthode laissait ouverte, ce que coûterait un seuil à 2 ou à 4.
+
+Écarté : placer à l'origine les 250 textes d'avant le 17 août 2026. Leur
+abstract n'a pas été conservé, leur décompte est donc inconnu. La page
+annonce leur absence.
+
+Écarté aussi : une couleur par thème sur la carte. Huit teintes auraient noyé
+la seule lecture utile, de quel côté de la ligne tombe un texte.
+
+Les barres de répartition thématique et les puces de filtre portaient les
+mêmes huit noms à deux endroits ; les barres sont devenues le filtre. Le signal
+de la semaine n'affiche que l'angle économique, son résumé étant dans la fiche
+juste au-dessous.
+
+« À lire avec » rapproche deux fiches quand leur similarité (TF-IDF sur les
+textes anglais, calculée dans le navigateur) dépasse 0,2. Sous ce plancher, les
+paires n'avaient en commun que du vocabulaire de méthode : mieux vaut ne rien
+proposer.
+
 ## 2026-08-19, version anglaise sous /en/, et ce qu'elle oblige à dire
 
 Le site est bilingue depuis aujourd'hui: le français reste à la racine,

@@ -725,7 +725,11 @@ class MainTests(unittest.TestCase):
             feed = (racine / "frontiere" / "feed.xml").read_text(encoding="utf-8")
             index = (racine / "frontiere" / "index.html").read_text(encoding="utf-8")
             sitemap = (racine / "sitemap.xml").read_text(encoding="utf-8")
+            carte = json.loads((donnees / "carte.json").read_text(encoding="utf-8"))
 
+        # La carte de la page suit chaque publication, signal compris.
+        self.assertEqual([ligne[3:5] for ligne in carte["textes"]], [[3, 2]])
+        self.assertEqual(carte["textes"][0][-1], "frais")
         self.assertEqual(meta["nb_entrees_flux"], 1)
         self.assertEqual(meta["derniere_mise_a_jour"], date.today().isoformat())
         self.assertIn("frais", feed)

@@ -140,7 +140,7 @@ Palette de carnet : neutres papier et encre, un teal institutionnel dominant, ve
 - **Headline** (2.35rem / 1.12, `--fs-h2`): titres de section.
 - **Title** (1.45rem, `--fs-title`): titres de carte projet; 1.35rem pour les entrées de parcours.
 - **Body** (1.16rem / 1.55, `--fs-base`): texte courant, gris terrain, mesure commune `--mesure` (58ch, environ 75 caractères par ligne en Georgia, où 1ch vaut à peu près 1,3 caractère moyen). Chapeau (lead) : 1.28rem.
-- **Label** (0.8rem, 700, 0.08em, uppercase, `--fs-2xs`): étiquettes (type de projet, répartition thématique de La Frontière); navigation à 0.88rem sans uppercase.
+- **Label** (0.8rem, 700, 0.08em, uppercase, `--fs-2xs`): étiquettes (type de projet); navigation à 0.88rem sans uppercase.
 
 ### Named Rules
 **La règle des steps.** Quinze tailles littérales ont été regroupées en steps nommés; ne jamais réintroduire une taille littérale dans une règle.
@@ -193,6 +193,18 @@ Coins discrets : 4px (boutons, encadrés), 6px (cartes), 14px (portrait), 999px 
 - **Lien d'action** : même voix que les liens de carte (Trebuchet 700, teal, `--fs-sm`).
 - **Depuis l'accueil** : chaque carte ajoute sous son lien principal un lien secondaire vers sa note (`.project-note-link`, `--fs-xs`, graisse 400, gris terrain ; `--soft-muted` dans les cartes vedettes, qui ne s'inversent pas).
 
+### La carte de La Frontière
+- **Principe** : chaque texte repéré par la collecte est un point, placé selon ses deux comptes de mots-clés (économie, IA). La courbe est la règle de sélection, tracée avec le liseré signature : c'est le seul endroit du site où « ligne de frontière » s'emploie au sens propre.
+- **Points** : tous de la même taille, la surface d'un disque est donc proportionnelle à son nombre de textes. Du centre (ancien) vers le bord (récent). `--teal` au-delà de la ligne, `--point-sous` (#a9a698 en clair, #56645f en sombre, défini dans `frontiere.css`) en deçà, ambre pour le seul signal de la semaine.
+- **Pas inégaux** : colonnes et rangées reçoivent la place que leurs disques demandent, avec un minimum. Des pas égaux rendaient les points illisibles sur téléphone.
+- **Commandes** : curseur sur un filet liseré de 3px, puces de mois, panneau de lecture. Aucune animation : chaque geste redessine d'un coup.
+- **Équivalents** : flèches et Entrée au clavier (un seul arrêt de tabulation), tableau dépliable avec les mêmes nombres.
+
+### Fiches du flux de La Frontière
+- **Disposition** : marge de 9.5rem (date, type, source) et colonne de texte, séparées par des filets 1px, sans carte ni ombre. Une colonne sous 620px.
+- **Filtres** : rail collant de 15.5rem ; les barres de thèmes sont à la fois la répartition et le filtre, filet de 3px, `--teal` pour le thème actif.
+- **Actions** : `.lien-bouton`, Trebuchet 700 en teal, souligné du filet.
+
 ### Navigation
 - **Style:** Trebuchet 0.88rem, gris terrain; page active en heading 700 avec soulignement liseré 2px. Header sticky, fond translucide flouté, filet bas 1px.
 
@@ -208,7 +220,7 @@ Filet dégradé teal-vert-ambre décliné en : signature-line du hero (4.5rem x 
 - **Do** garder le focus ambre 3px sur tout élément interactif ajouté.
 
 ### Don't:
-- **Don't** poser de petite étiquette majuscule (kicker) au-dessus d'un titre : le titre porte son propre poids, et si l'étiquette dit quelque chose, cela passe dans le titre ou le texte. Plus d'exception depuis le 31 octobre 2026 : sur La Frontière, l'encadré du signal porte un vrai titre statique (« Signal de la semaine ») et l'article que le pipeline y injecte passe dessous. Le seul libellé en capitales restant, « Répartition thématique », nomme une section sans titre et ne surmonte aucun titre.
+- **Don't** poser de petite étiquette majuscule (kicker) au-dessus d'un titre : le titre porte son propre poids, et si l'étiquette dit quelque chose, cela passe dans le titre ou le texte. Plus d'exception depuis le 31 octobre 2026 : sur La Frontière, l'encadré du signal porte un vrai titre statique (« Signal de la semaine ») et l'article que le pipeline y injecte passe dessous. Depuis le 21 décembre 2026, La Frontière ne porte plus aucun libellé en capitales.
 - **Don't** introduire de bordure latérale épaisse comme accent (l'ancienne timeline 3px a été retirée exprès).
 - **Don't** utiliser le dégradé en fond de bloc ou en texte (`background-clip: text` interdit).
 - **Don't** ajouter d'autre famille de police ni de taille littérale hors échelle.
