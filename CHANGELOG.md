@@ -3,6 +3,12 @@
 Toutes les modifications notables apportées à ce projet sont consignées dans ce document.
 Le format est basé sur [Keep a Changelog](https://keepachangelog.com/fr/1.0.0/).
 
+## [2026-12-22] Image de partage de La Frontière
+
+### Ajouté
+- `assets/og-frontiere.png` et `assets/og-frontier-en.png` : la carte, à la place du portrait commun au site, quand l'adresse de La Frontière est partagée. Aucun nombre dessus, pour que l'image ne périme pas.
+- `pipeline/rendre_image_partage.py`, qui les photographie sur la page ; à lancer à la main.
+
 ## [2026-12-21] La carte de La Frontière
 
 ### Ajouté
