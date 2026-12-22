@@ -3,6 +3,19 @@
 Toutes les modifications notables apportées à ce projet sont consignées dans ce document.
 Le format est basé sur [Keep a Changelog](https://keepachangelog.com/fr/1.0.0/).
 
+## [2026-12-21] La carte de La Frontière
+
+### Ajouté
+- Carte interactive en tête de `/frontiere/` et `/en/frontier/` : chaque texte repéré placé selon ses mots-clés d'économie et d'IA, la courbe étant la règle de sélection. Curseur pour déplacer le seuil et voir ce qui entrerait ou sortirait, mise en évidence d'un mois, lecture des textes d'un disque, clavier et tableau équivalent.
+- `pipeline/carte.py` et `frontiere/data/carte.json`, régénéré à chaque publication ; tests dans `pipeline/test_carte.py`.
+- Fiches : lien direct, référence BibTeX, liste de lecture conservée dans le navigateur et exportable, textes voisins (« À lire avec »).
+- Flux : filtres conservés dans l'adresse, affichage en titres seuls, recherche insensible aux accents et étendue aux titres de l'archive.
+
+### Modifié
+- `frontiere/frontiere.js` devient un module et se répartit en `commun.js`, `carte.js`, `outils.js` et `frontiere.js`.
+- Les barres de répartition thématique servent de filtre et remplacent la rangée de puces ; la section du signal affiche l'angle économique.
+- Les noms de sources retrouvent leurs accents sur la page française.
+
 ## [2026-12-17] Retrait de la mention du conseil d'administration du CGAP
 
 ### Retiré

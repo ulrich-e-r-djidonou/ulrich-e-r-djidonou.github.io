@@ -2426,109 +2426,182 @@
     <main id="top">
       <section class="frontiere-hero">
         <h1>La Frontière</h1>
-        <p class="frontiere-definition-question"><em>La Frontière, c'est quoi ?</em></p>
-        <p class="lead">
-          La Frontière est une veille automatisée qui permet de suivre les
-          articles à l'intersection de l'intelligence artificielle, de
-          l'économie et du machine learning.
-        </p>
-        <div class="hero-actions">
+        <div class="frontiere-definition">
+          <p class="frontiere-definition-question"><em>La Frontière, c'est quoi&nbsp;?</em></p>
+          <p class="lead">
+            La Frontière est une veille automatisée qui permet de suivre les
+            articles à l'intersection de l'intelligence artificielle, de
+            l'économie et du machine learning.
+          </p>
+        </div>
+        <div class="frontiere-acces">
           <a class="button primary" href="feed.xml">Suivre La Frontière (RSS)</a>
+          <p class="frontiere-meta" id="derniere-maj">Chargement…</p>
         </div>
-        <p class="frontiere-meta" id="derniere-maj">Chargement…</p>
-        <div class="frontiere-liens">
-          <a href="feed.xml">Flux RSS</a>
-          <a href="data/flux.json">Données du flux (JSON)</a>
-          <a href="/ressources.html">Ressources</a>
-        </div>
-        <details class="frontiere-methode accordeon">
-          <summary class="frontiere-methode-titre">Comment cette veille est produite (cliquer pour lire)</summary>
-          <div class="accordeon-contenu">
-          <p>
-            D'abord, un pipeline Python collecte trois fois par semaine (lundi,
-            jeudi et samedi) les nouvelles parutions d'arXiv (econ.EM, econ.GN,
-            cs.LG, cs.CL, stat.ML filtrées économie), du NBER, des revues de
-            l'American Economic Association (AER, JEP, JEL, AEJ), de
-            VoxEU/CEPR, de la Banque du Canada, de la Réserve fédérale
-            américaine, de la Banque centrale européenne et du Fonds
-            monétaire international, puis attribue à chaque entrée un score
-            thématique : la sélection principale retient celles qui
-            atteignent au moins 3.
-          </p>
-          <p>
-            Ensuite, pour les revues et institutions économiques reconnues
-            (AER, JEP, JEL, AEJ, NBER, VoxEU/CEPR, Banque du Canada, Réserve
-            fédérale américaine, Banque centrale européenne, Fonds monétaire
-            international), la nature économique du texte est considérée
-            acquise : seul le lien avec l'intelligence artificielle reste à
-            évaluer, pour ne pas écarter un article faute de vocabulaire
-            économique standard dans son résumé.
-          </p>
-          <p>
-            Enfin, les résumés en français sont générés par un modèle de
-            langue (Gemini, avec Claude en complément), puis contrôlés par
-            des validateurs automatiques : tout chiffre absent du titre ou du
-            résumé source entraîne le rejet du texte.
-          </p>
-          <p>
-            Le signal de la semaine est l'article dont le score thématique est
-            le plus élevé parmi ceux rapportés par la dernière collecte, et
-            non parmi les quatre-vingt-dix jours de la sélection : sans cette
-            contrainte de fraîcheur, un article bien noté garderait la place
-            pendant des semaines. Un plancher s'y ajoute. Quand aucun article
-            récent n'atteint un score suffisant, la section l'indique plutôt
-            que de mettre en avant un texte qui ne le mérite pas.
-          </p>
-          <p>
-            Deux mots reviennent dans les étiquettes des entrées. Un
-            <strong>papier de recherche</strong> est un travail diffusé avant
-            publication, préprint ou document de travail. Un
-            <strong>article publié</strong> est paru dans une revue à comité
-            de lecture ou dans une publication éditoriale.
-          </p>
-          <p>
-            Par ailleurs, je vérifie ce que produit le pipeline dans la
-            mesure du possible. Si vous relevez une anomalie ou une piste
-            d'amélioration sur quelconque aspect, <a href="/contact.html">écrivez-moi</a> :
-            votre retour est bienvenu.
-          </p>
+      </section>
+
+      <section class="carte" aria-labelledby="carte-titre">
+        <div class="carte-corps" id="carte-corps" aria-busy="true">
+          <div class="carte-entete">
+            <h2 id="carte-titre">Où passe la frontière&nbsp;?</h2>
+            <p>
+              Chaque point est un texte repéré par la collecte. Plus il est à
+              droite, plus son titre et son résumé emploient de mots-clés
+              d'économie&nbsp;; plus il est haut, plus ils emploient de mots-clés
+              d'intelligence artificielle. Le score multiplie les deux, et la
+              ligne marque celui qu'il faut atteindre pour entrer dans la
+              sélection.
+            </p>
           </div>
-        </details>
+          <div class="carte-figure" id="carte-figure">
+            <div class="carte-infobulle" id="carte-infobulle" hidden></div>
+          </div>
+          <div class="carte-lecture">
+            <div class="carte-commande">
+              <label for="carte-seuil">Déplacer la ligne</label>
+              <output id="carte-seuil-valeur" for="carte-seuil"></output>
+              <input type="range" id="carte-seuil" min="1" max="10" step="1" value="3">
+              <p id="carte-bilan" role="status"></p>
+              <button type="button" class="lien-bouton" id="carte-retour" hidden></button>
+            </div>
+            <div class="carte-commande">
+              <p class="carte-commande-titre" id="carte-mois-titre">Faire ressortir un mois de parution</p>
+              <div class="frontiere-chips" id="carte-mois" role="group" aria-labelledby="carte-mois-titre"></div>
+            </div>
+            <div class="carte-panneau">
+              <h3 id="carte-panneau-titre"></h3>
+              <p id="carte-panneau-detail"></p>
+              <ul id="carte-panneau-liste"></ul>
+              <div id="carte-panneau-suite"></div>
+            </div>
+          </div>
+          <div class="carte-pied">
+            <p class="carte-notes">
+              Dans chaque disque, les textes les plus anciens sont au centre et les
+              plus récents au bord. Un mot-clé compte une fois, même répété. Les
+              textes des revues et institutions économiques reconnues partent
+              d'office à 3 mots-clés d'économie.
+              <span id="carte-absents"></span>
+            </p>
+            <details class="carte-donnees">
+              <summary>Lire la carte en tableau</summary>
+              <div class="carte-tableau-cadre" tabindex="0" role="region" aria-label="Tableau de la carte">
+                <table id="carte-tableau"></table>
+              </div>
+            </details>
+            <details class="frontiere-methode accordeon">
+              <summary class="frontiere-methode-titre">Comment cette veille est produite (cliquer pour lire)</summary>
+              <div class="accordeon-contenu">
+              <p>
+                D'abord, un pipeline Python collecte trois fois par semaine (lundi,
+                jeudi et samedi) les nouvelles parutions d'arXiv (econ.EM, econ.GN,
+                cs.LG, cs.CL, stat.ML filtrées économie), du NBER, des revues de
+                l'American Economic Association (AER, JEP, JEL, AEJ), de
+                VoxEU/CEPR, de la Banque du Canada, de la Réserve fédérale
+                américaine, de la Banque centrale européenne et du Fonds
+                monétaire international, puis attribue à chaque entrée un score
+                thématique : la sélection principale retient celles qui
+                atteignent au moins 3.
+              </p>
+              <p>
+                Ensuite, pour les revues et institutions économiques reconnues
+                (AER, JEP, JEL, AEJ, NBER, VoxEU/CEPR, Banque du Canada, Réserve
+                fédérale américaine, Banque centrale européenne, Fonds monétaire
+                international), la nature économique du texte est considérée
+                acquise : seul le lien avec l'intelligence artificielle reste à
+                évaluer, pour ne pas écarter un article faute de vocabulaire
+                économique standard dans son résumé.
+              </p>
+              <p>
+                Enfin, les résumés en français sont générés par un modèle de
+                langue (Gemini, avec Claude en complément), puis contrôlés par
+                des validateurs automatiques : tout chiffre absent du titre ou du
+                résumé source entraîne le rejet du texte.
+              </p>
+              <p>
+                Le signal de la semaine est l'article dont le score thématique est
+                le plus élevé parmi ceux rapportés par la dernière collecte, et
+                non parmi les quatre-vingt-dix jours de la sélection : sans cette
+                contrainte de fraîcheur, un article bien noté garderait la place
+                pendant des semaines. Un plancher s'y ajoute. Quand aucun article
+                récent n'atteint un score suffisant, la section l'indique plutôt
+                que de mettre en avant un texte qui ne le mérite pas.
+              </p>
+              <p>
+                Deux mots reviennent dans les étiquettes des entrées. Un
+                <strong>papier de recherche</strong> est un travail diffusé avant
+                publication, préprint ou document de travail. Un
+                <strong>article publié</strong> est paru dans une revue à comité
+                de lecture ou dans une publication éditoriale.
+              </p>
+              <p>
+                Par ailleurs, je vérifie ce que produit le pipeline dans la
+                mesure du possible. Si vous relevez une anomalie ou une piste
+                d'amélioration sur quelconque aspect, <a href="/contact.html">écrivez-moi</a> :
+                votre retour est bienvenu.
+              </p>
+              </div>
+            </details>
+            <div class="frontiere-liens">
+              <a href="data/flux.json">Données du flux (JSON)</a>
+              <a href="data/carte.json">Données de la carte (JSON)</a>
+              <a href="/ressources.html">Ressources</a>
+            </div>
+          </div>
+        </div>
       </section>
 
-      <section data-impeccable-ignore="side-tab" class="frontiere-signal" id="signal-semaine" aria-labelledby="signal-entete" hidden>
-        <h2 id="signal-entete">Signal de la semaine</h2>
-        <p class="frontiere-signal-titre" id="signal-titre"></p>
-        <p class="frontiere-signal-legende" id="signal-legende" hidden></p>
-      </section>
-
-      <section class="frontiere-stats" aria-label="Répartition thématique du flux">
-        <div class="section-kicker">Répartition thématique, 90 derniers jours</div>
-        <div id="barres-themes" class="barres-themes"></div>
-      </section>
-
-      <section class="frontiere-controles" aria-label="Filtres du flux">
-        <input
-          type="search"
-          id="recherche"
-          class="frontiere-recherche"
-          placeholder="Rechercher dans le flux..."
-          aria-label="Rechercher dans le flux"
-        >
-        <button type="button" id="retour-selection" class="chip" hidden>
-          Revenir à la sélection principale
-        </button>
-        <div class="frontiere-chips" id="chips-themes" role="group" aria-label="Filtrer par thème"></div>
-        <div class="frontiere-chips" id="chips-types" role="group" aria-label="Filtrer par type"></div>
+      <section class="frontiere-signal" id="signal-semaine" aria-labelledby="signal-entete" hidden>
+        <div class="frontiere-signal-cadre" data-impeccable-ignore="side-tab">
+          <div>
+            <h2 id="signal-entete">Signal de la semaine</h2>
+            <p class="frontiere-signal-titre" id="signal-titre"></p>
+            <p class="frontiere-signal-meta" id="signal-meta"></p>
+          </div>
+          <div class="frontiere-signal-texte" id="signal-texte"></div>
+        </div>
       </section>
 
       <section class="frontiere-flux" aria-labelledby="flux-titre">
-        <h2 id="flux-titre">Sélection principale</h2>
-        <p>
-          Cette sélection automatique retient les entrées dont le score
-          thématique atteint au moins 3.
-        </p>
-        <div id="liste-flux"></div>
+        <div class="flux-rail" role="search" aria-label="Filtres du flux">
+          <div>
+            <label class="flux-rail-titre" for="recherche">Rechercher</label>
+            <input type="search" id="recherche" class="frontiere-recherche" placeholder="Titre, auteur, sujet" autocomplete="off">
+          </div>
+          <div>
+            <p class="flux-rail-titre" id="filtre-themes-titre">Thèmes</p>
+            <div class="filtre-themes" id="filtre-themes" role="group" aria-labelledby="filtre-themes-titre"></div>
+          </div>
+          <div>
+            <p class="flux-rail-titre" id="filtre-types-titre">Type de texte</p>
+            <div class="frontiere-chips" id="filtre-types" role="group" aria-labelledby="filtre-types-titre"></div>
+          </div>
+          <fieldset id="affichage" class="flux-affichage">
+            <legend class="flux-rail-titre">Affichage</legend>
+            <label><input type="radio" name="affichage" value="resumes" checked> Avec résumés</label>
+            <label><input type="radio" name="affichage" value="titres"> Titres seuls</label>
+          </fieldset>
+          <div class="flux-liste">
+            <p class="flux-rail-titre">Ma liste de lecture</p>
+            <p id="liste-compte" role="status"></p>
+            <div id="liste-actions" class="flux-liste-actions"></div>
+          </div>
+        </div>
+        <div class="flux-colonne">
+          <div class="flux-tete">
+            <h2 id="flux-titre" tabindex="-1">Sélection principale</h2>
+            <p id="flux-compte" class="flux-compte" role="status"></p>
+          </div>
+          <p id="flux-regle">
+            Les 90 derniers jours. Cette sélection automatique retient les
+            entrées dont le score thématique atteint au moins 3.
+          </p>
+          <button type="button" id="retour-selection" class="lien-bouton" hidden>
+            Revenir à la sélection principale
+          </button>
+          <div id="liste-flux"></div>
+          <div id="recherche-archive"></div>
+        </div>
       </section>
 
       <section class="frontiere-archives" aria-labelledby="archives-titre">
@@ -2539,6 +2612,7 @@
           sélection principale.
         </p>
         <div id="liste-archives" class="frontiere-archives-liste"></div>
+        <p id="archives-message" role="status"></p>
       </section>
     </main>
 
@@ -2548,7 +2622,7 @@
     </footer>
 
     <script src="/assets/social-links.js" defer></script>
-    <script src="frontiere.js"></script>
+    <script type="module" src="frontiere.js"></script>
     <script data-goatcounter="https://djidonougoatcounter.goatcounter.com/count" async src="https://gc.zgo.at/count.v5.js" integrity="sha384-atnOLvQb9t+jTSipvd75X2yginT4PjVbqDdlJAmxMm+wYElFmeR6EmLP5bYeoRVQ" crossorigin="anonymous"></script>
   </body>
 </html>

@@ -47,6 +47,7 @@ jobs:
           python -m unittest \
             pipeline.test_curate \
             pipeline.test_publish \
+            pipeline.test_carte \
             pipeline.test_collect \
             pipeline.test_verifier_sante \
             pipeline.test_verifier_jsonld \

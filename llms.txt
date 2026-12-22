@@ -51,6 +51,9 @@ Traduction complète, pas un résumé. Le contenu est le même des deux côtés.
   `angle_eco_en`). La page anglaise sert le français à défaut.
 - [Flux JSON](https://djidonou.com/frontiere/data/flux.json) : sélection
   courante, machine-readable.
+- [Carte JSON](https://djidonou.com/frontiere/data/carte.json) : tous les
+  textes repérés par la collecte depuis un an, avec leurs nombres de mots-clés
+  d'économie et d'IA, dont le produit donne le score de sélection.
 - [Flux RSS](https://djidonou.com/frontiere/feed.xml)
 - [Ressources, données](https://djidonou.com/data/bibliotheque.json) :
   ressources choisies à la main (outils, papiers fondateurs, cours), publiées

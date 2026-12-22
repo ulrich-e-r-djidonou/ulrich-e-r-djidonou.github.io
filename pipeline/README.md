@@ -194,6 +194,9 @@ jours sont écrits dans `frontiere/data/archives/AAAA-MM.json`.
 Le script met aussi à jour:
 
 - `frontiere/data/meta.json`;
+- `frontiere/data/carte.json`, les deux comptes de mots-clés de chaque texte
+  repéré depuis un an, que la page trace sous « Où passe la frontière ? »
+  (`pipeline/carte.py`, relançable seul par `python -m pipeline.carte`);
 - `frontiere/feed.xml`;
 - le champ `lastmod` de `/frontiere/` dans `sitemap.xml`.
 

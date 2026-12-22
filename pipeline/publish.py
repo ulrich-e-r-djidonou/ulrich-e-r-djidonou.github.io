@@ -7,6 +7,7 @@ signal de la semaine, et ecrit :
   - frontiere/data/flux.json
   - frontiere/data/meta.json
   - frontiere/data/archives/AAAA-MM.json
+  - frontiere/data/carte.json (voir pipeline/carte.py)
   - frontiere/feed.xml
   - sitemap.xml (date de mise a jour de /frontiere/ uniquement)
 
@@ -29,8 +30,9 @@ from xml.sax.saxutils import escape
 # premiere seule casserait la suite de tests, la seconde seule casserait la
 # publication en production, ce qui ne se verrait que le lundi suivant.
 try:
-    from pipeline import curate
+    from pipeline import carte, curate
 except ImportError:  # pragma: no cover - depend du mode de lancement
+    import carte
     import curate
 
 if hasattr(sys.stdout, "reconfigure"):
@@ -581,6 +583,9 @@ def main():
         injecter_jsonld_flux(
             generer_jsonld_flux(dans_fenetre, langue), index_de_page(langue)
         )
+
+    # Apres les archives et le signal : la carte les lit tous les deux.
+    carte.ecrire_carte(dans_fenetre, DONNEES, aujourd_hui)
 
     compte_par_theme = {theme: 0 for theme in THEMES_CONNUS}
     for entree in dans_fenetre:
