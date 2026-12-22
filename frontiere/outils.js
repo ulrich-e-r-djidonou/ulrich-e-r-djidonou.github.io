@@ -90,8 +90,17 @@ const INSTITUTIONS = [
   [/bankofcanada\.ca/, "Bank of Canada"],
 ];
 
+const SPECIAUX_LATEX = {
+  "\\": "\\textbackslash{}", "~": "\\textasciitilde{}", "^": "\\textasciicircum{}",
+  // Une accolade isolee dans un titre desequilibrerait toute la reference.
+  "{": "", "}": "",
+};
+
+// Les titres d'arXiv contiennent des formules (« Fixed-$T$ ») : elles passent
+// telles quelles, tout le reste est echappe, barre oblique inverse comprise.
 function echapperBibtex(texte) {
-  return texte.replace(/([&%#_])/g, "\\$1");
+  return texte.split(/(\$[^${}]+\$)/).map((morceau, i) => (i % 2 ? morceau
+    : morceau.replace(/[\\{}&%#_$~^]/g, (c) => SPECIAUX_LATEX[c] ?? `\\${c}`))).join("");
 }
 
 function cleBibtex(entree) {
