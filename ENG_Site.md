@@ -208,8 +208,8 @@ Status: Press releases analyzed through July 15, 2026
 Link: View on GitHub
 
 **Chokepoints** (Geoeconomics, Popular Science)
-Bilingual interactive card game on global geoeconomic, maritime, energy, technological, and financial chokepoints.
-Status: Fixed content, bilingual
+Interactive game about the chokepoints of the world economy. The daily puzzle is played on a chart of shipping routes; it comes with a crisis to manage against a rival whose temperament is hidden, and a duel with 40 sourced cards.
+Status: One puzzle a day, the same for everyone
 Link: Play online
 
 Message if no results: No projects for this thread combination
