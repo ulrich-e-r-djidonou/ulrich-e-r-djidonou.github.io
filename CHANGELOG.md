@@ -3,6 +3,12 @@
 Toutes les modifications notables apportées à ce projet sont consignées dans ce document.
 Le format est basé sur [Keep a Changelog](https://keepachangelog.com/fr/1.0.0/).
 
+## [2026-12-22] Fiche du jeu Chokepoints
+
+### Modifié
+- `projets.html` et `en/projects.html` : la fiche décrit les trois jeux en ligne depuis le 22 décembre (énigme du jour, crise, duel de cartes). « Une énigme par jour, la même pour tous » remplace « Contenu fixe, bilingue », devenu faux. Le lien ouvre le jeu dans la langue de la page.
+- `assets/screenshots/chokepoints.jpg` : capture de la nouvelle carte ; `chokepoints-en.jpg` pour la page anglaise.
+
 ## [2026-12-22] Image de partage de La Frontière
 
 ### Ajouté
