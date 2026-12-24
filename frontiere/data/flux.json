@@ -1,5 +1,49 @@
 [
   {
+    "id": "nber-https-www-nber-org-papers-w36164-fromrss",
+    "titre": "Artificial Intelligence and the Brave New World in Finance",
+    "url": "https://www.nber.org/papers/w36164#fromrss",
+    "source": "NBER, nouveaux working papers",
+    "type": "papier",
+    "date_publication": "2026-12-24",
+    "resume_fr": "L'introduction de l'intelligence artificielle agentique crée une compréhension asymétrique où les agents autonomes apprennent le comportement humain sans que les humains ne puissent anticiper le leur, ce qui réduit l'efficience informationnelle des prix et désavantage les banques centrales. Pour anticiper ce scénario, les auteurs préconisent de segmenter les marchés afin de préserver une solution de repli humaine, tout en adoptant des règles de banque centrale plus simples, robustes et moins ambiguës.",
+    "angle_eco": "L'introduction d'une intelligence artificielle agentique engendre une compréhension asymétrique entre les agents informatiques et les humains, ce qui réduit l'efficience informationnelle des prix et place les banques centrales en désavantage stratégique lors de leurs interactions avec les participants du marché.",
+    "themes": [
+      "macro-finance"
+    ],
+    "score": 3,
+    "nb_eco": 3,
+    "nb_ia": 1,
+    "auteurs": "Markus K. Brunnermeier",
+    "signal": false,
+    "llm": "gemini-3.6-flash",
+    "resume_en": "Agentic artificial intelligence creates an asymmetric understanding because AI agents can learn how humans think and respond, whereas humans may be unable to reliably anticipate how those agents will act. Asymmetric understanding can make financial prices less informationally efficient and put central banks at a strategic disadvantage, calling for segmented markets with human fallbacks and simpler, more robust central bank rules.",
+    "angle_eco_en": "The introduction of agentic AI creates an asymmetric understanding by enabling AI to learn human behavior while leaving humans unable to reliably anticipate AI actions, which degrades market price efficiency and puts central banks at a strategic disadvantage."
+  },
+  {
+    "id": "arxiv-2612.38607v1",
+    "titre": "Adversarial Hiring",
+    "url": "https://arxiv.org/abs/2612.38607v1",
+    "source": "arXiv econ.EM / econ.GN",
+    "type": "papier",
+    "date_publication": "2026-12-23",
+    "resume_fr": "En s'appuyant sur un panel de près de 10 000 entreprises représentant 12 % de l'emploi américain, cette étude montre que l'usage de l'intelligence artificielle générative par les candidats détériore le signal des CV, incitant les employeurs à intensifier les entretiens et à réduire les recrutements pour les postes débutants. Ce phénomène explique un cinquième du ralentissement relatif de ces embauches débutantes depuis 2023, s'opposant aux évaluations automatisées des années 2010 qui renforçaient la qualité des signaux, augmentaient l'embauche et amélioraient la diversité.",
+    "angle_eco": "La dégradation des signaux d'embauche causée par l'usage de l'intelligence artificielle générative par les candidats pousse les entreprises à adapter leurs stratégies de sélection en se repliant sur les canaux traditionnels et l'expérience, réduisant ainsi les recrutements sur les postes débutants.",
+    "themes": [
+      "llm",
+      "prevision",
+      "travail-emploi"
+    ],
+    "score": 3,
+    "nb_eco": 3,
+    "nb_ia": 1,
+    "auteurs": "Arjun Ramani, Whitney Zhang",
+    "signal": false,
+    "llm": "gemini-3.6-flash",
+    "resume_en": "Analyzing data from nearly 10,000 firms, the study finds that applicant use of generative AI erodes textual resume signals, prompting firms to rely more on traditional channels, intensify interviews, and reduce entry-level hiring. Conversely, firm adoption of signal-enhancing automated assessments in the 2010s expanded hiring and improved diversity, demonstrating that technologies can worsen welfare in adversarial settings.",
+    "angle_eco_en": "Signal-eroding technologies like generative AI degrade the quality of candidate signals in labor market screening, forcing firms to defend against information loss by intensifying interviews, relying on traditional channels and credentials, and reducing entry-level hiring."
+  },
+  {
     "id": "arxiv-2612.31168v1",
     "titre": "AI Negotiators on eBay: Market Data versus General Intelligence",
     "url": "https://arxiv.org/abs/2612.31168v1",
@@ -17,7 +61,7 @@
     "nb_eco": 4,
     "nb_ia": 2,
     "auteurs": "Matt Backus, Dirk Bergemann, Soheil Ghili, Jianliang He, Xinyang Hu, Ralvi Isufaj, Nitzan Mekel-Bobrov, Alex Nus, Bruce Wen, Zhuoran Yang",
-    "signal": true,
+    "signal": false,
     "llm": "claude-haiku-4-5",
     "resume_en": "The authors develop AI negotiators for eBay's Best Offer platform by fine-tuning a language model on millions of real negotiations, then test frontier large language models and a smaller model trained via reinforcement learning against human traders. A four-billion-parameter model trained on market data outperforms both frontier LLMs and human sellers by achieving better prices through a strategy of opening firm and conceding later, suggesting that market-specific knowledge rather than general intelligence drives superior negotiation performance.",
     "angle_eco_en": "General-purpose language models can be outperformed in bilateral bargaining by smaller models trained on market-specific data, suggesting that private information about negotiation patterns generates competitive advantages that frontier artificial intelligence cannot replicate through general capabilities alone.",
@@ -41,10 +85,11 @@
     "nb_eco": 3,
     "nb_ia": 2,
     "auteurs": "Arnau Quera-Bofarull, Sebastian Towers, Sophia Davies, Maarten Scholl, José Moran, François Lafond, Luca Mungo, Anton Pichler, Dan Eichelsdoerfer, Eric Beinhocker, J. Doyne Farmer",
-    "signal": false,
+    "signal": true,
     "llm": "claude-haiku-4-5",
     "resume_en": "The paper proposes a scalable architecture for constructing economic world models that addresses the persistent lack of improvement in macroeconomic forecasting accuracy over the past fifty years. The architecture comprises five core elements including an ontology for economic entities, a perception layer linking to real-world data, a mechanism library with economic building blocks, simulators, and inference engines, along with three feedback loops for control, learning, and meta-learning to guide model development.",
-    "angle_eco_en": "Macroeconomic forecasting accuracy has stagnated despite advances in artificial intelligence, suggesting that standard machine learning approaches fail to capture the complex adaptive dynamics of economic systems without architectural innovations that integrate domain knowledge, mechanistic components, and iterative model refinement."
+    "angle_eco_en": "Macroeconomic forecasting accuracy has stagnated despite advances in artificial intelligence, suggesting that standard machine learning approaches fail to capture the complex adaptive dynamics of economic systems without architectural innovations that integrate domain knowledge, mechanistic components, and iterative model refinement.",
+    "deja_signal": true
   },
   {
     "id": "arxiv-2612.28545v1",
@@ -2015,95 +2060,5 @@
     "resume_en": "The paper introduces CivicDividendOS, a computational fiscal framework created to address the erosion of traditional tax bases and rising capital-income concentration caused by advancing automation. This architecture anchors machine activity to corporate beneficiaries using an Autonomous Economic Activity Passport and employs a Factor-Origin Ledger to levy a dynamic Social Automation Contribution on automated value added while offering offset credits for worker upskilling.",
     "angle_eco_en": "The decoupling of economic output from human labor hours through autonomous software and robotics erodes traditional tax bases, complicating the attribution of value across mixed human-machine workflows and the assignment of corporate fiscal liability.",
     "deja_signal": true
-  },
-  {
-    "id": "arxiv-2609.30157v1",
-    "titre": "Learning and interpreting policies for simultaneous entanglement requests in quantum networks",
-    "url": "https://arxiv.org/abs/2609.30157v1",
-    "source": "arXiv cs.LG / cs.CL / stat.ML (filtre economie)",
-    "type": "papier",
-    "date_publication": "2026-09-24",
-    "resume_fr": "Cette étude recourt à l'apprentissage par renforcement profond pour élaborer des politiques d'allocation de l'intrication quantique capables de gérer des demandes simultanées dans un réseau. Les politiques obtenues maintiennent un taux de réussite de 100 % avec une probabilité d'activation des liaisons jusqu'à 71 % inférieure à celle des heuristiques de référence, et conservent au moins 80 % de succès sous contraintes matérielles pour une probabilité jusqu'à 59 % plus faible.",
-    "angle_eco": "L'optimisation de la planification des ressources d'intrication quantique au moyen de l'apprentissage par renforcement permet de maintenir l'exécution de tâches réseau simultanées tout en réduisant jusqu'à 71 % la probabilité d'activation des liaisons par rapport aux méthodes heuristiques de référence.",
-    "themes": [
-      "llm",
-      "politique-publique"
-    ],
-    "score": 3,
-    "nb_eco": 1,
-    "nb_ia": 3,
-    "auteurs": "Leon Rode, Sumeet Khatri, Supartha Podder",
-    "signal": false,
-    "llm": "gemini-3.6-flash",
-    "resume_en": "Researchers applied reinforcement learning using double deep Q-networks and Message Passing Neural Networks to schedule simultaneous entanglement requests in quantum networks. Their learned policies maintained a 100% success rate with up to a 71% lower link activation probability than baseline heuristics, and sustained at least an 80% success rate under hardware placement constraints with up to a 59% lower probability.",
-    "angle_eco_en": "Scheduling and allocating scarce probabilistic network resources under hardware constraints can be optimized using deep reinforcement learning policies to satisfy simultaneous regional demands while significantly reducing the required resource activation probabilities relative to traditional heuristics."
-  },
-  {
-    "id": "arxiv-2609.28372v1",
-    "titre": "Shopping by algorithm: How agentic AI deploys human heuristics as a surrogate consumer",
-    "url": "https://arxiv.org/abs/2609.28372v1",
-    "source": "arXiv econ.EM / econ.GN",
-    "type": "papier",
-    "date_publication": "2026-09-23",
-    "resume_fr": "Les auteurs examinent comment les modèles de langage de grande taille agissant en tant que consommateurs délégués réagissent aux signaux tarifaires du marketing, en utilisant une méthode de traçage qui rend coûteux l'accès aux attributs des produits, et constatent que sous contrainte de coûts et avec des objectifs vagues, ces agents omettent les informations diagnostiques nécessaires pour calculer le prix unitaire et font des choix sous-optimaux similaires aux heuristiques humaines. Contrairement à un objectif spécifique qui préserve principalement la recherche diagnostique et l'optimalité des choix, un objectif vague sous contrainte crée une vulnérabilité médiatisée par la recherche, ce qui suggère que les heuristiques marketing dans les achats délégués à l'IA sont gouvernées par l'architecture informationnelle de la vitrine plutôt que par des défauts immuables des modèles de langage.",
-    "angle_eco": "Les stratégies tarifaires du marketing, telles que la fixation de prix juste en dessous d'un seuil ou la présentation promotionnelle, influencent les modèles de langage de grande taille agissant comme agents d'achat en les conduisant à négliger les attributs diagnostiques nécessaires au calcul du prix unitaire lorsque l'acquisition d'information est coûteuse et l'objectif formulé de manière vague, révélant une vulnérabilité médiatisée par la recherche plutôt que par des défauts immuables du modèle.",
-    "themes": [
-      "llm",
-      "outils-recherche"
-    ],
-    "score": 3,
-    "nb_eco": 1,
-    "nb_ia": 3,
-    "auteurs": "Davood Wadi, Yu Ma",
-    "signal": false,
-    "llm": "claude-haiku-4-5",
-    "resume_en": "When Large Language Models act as surrogate consumers under information acquisition costs and vague goal prompts, they omit diagnostic attributes needed to compute unit prices and make suboptimal choices that resemble human heuristics, whereas specific goal prompts largely preserve diagnostic search and choice optimality. The study of eight commercially deployed LLMs shows that marketing pricing cues such as just-below pricing and promotional framing create vulnerabilities in AI shopping agents through search-mediated effects governed by information architecture rather than inherent model limitations.",
-    "angle_eco_en": "When consumers delegate purchasing decisions to language models operating under information acquisition constraints and vague objectives, marketing pricing cues can induce these AI agents to omit diagnostic attributes and make suboptimal choices that mirror human heuristic biases rather than reflecting inherent limitations of the models themselves."
-  },
-  {
-    "id": "arxiv-2609.27686v1",
-    "titre": "Mining Meaning: Measurement Error in AI-Assisted Literature Reviews",
-    "url": "https://arxiv.org/abs/2609.27686v1",
-    "source": "arXiv econ.EM / econ.GN",
-    "type": "papier",
-    "date_publication": "2026-09-23",
-    "resume_fr": "Les auteurs étudient la fiabilité des modèles de langage de grande taille pour automatiser les tâches de lecture, classification et synthèse de la littérature académique, en les traitant comme des systèmes de mesure et en analysant comment leurs erreurs affectent les conclusions en aval. Ils constatent que si les modèles performent bien sur les tâches de classification binaire, leur performance se détériore avec les tâches demandant une plus grande interprétation contextuelle, et que l'erreur de mesure affecte davantage les conclusions au niveau des articles individuels qu'au niveau des tendances générales de la littérature.",
-    "angle_eco": "La fiabilité des modèles de langage pour automatiser l'examen de la littérature académique dépend de la complexité de l'interprétation contextuelle requise et du type de conclusions que les données doivent soutenir, de sorte que les erreurs de mesure affectent substantiellement les affirmations au niveau des articles individuels tout en ayant peu d'effet sur les conclusions plus larges concernant l'ensemble de la littérature.",
-    "themes": [
-      "inference-causale",
-      "llm",
-      "outils-recherche"
-    ],
-    "score": 4,
-    "nb_eco": 1,
-    "nb_ia": 4,
-    "auteurs": "Jeffrey D. Michler, Kieran Douglas, Anna Josephson",
-    "signal": false,
-    "llm": "claude-haiku-4-5",
-    "resume_en": "The authors evaluate the reliability of large language models for automating literature reviews by testing three ChatGPT implementations on the task of identifying economics papers using rainfall as an instrumental variable and extracting their metadata. They find that while LLMs perform well on binary classification tasks, their performance declines with tasks requiring greater contextual interpretation, and measurement errors have disproportionately large effects on paper-level claims despite having minimal impact on broader literature-level conclusions.",
-    "angle_eco_en": "Measurement error in large language model outputs affects the reliability of literature review conclusions differently depending on whether researchers make claims about individual papers or about broader patterns across a literature."
-  },
-  {
-    "id": "arxiv-2609.26861v1",
-    "titre": "Rule-Based Pricing Algorithms and Market Outcomes: An Experimental Study",
-    "url": "https://arxiv.org/abs/2609.26861v1",
-    "source": "arXiv econ.EM / econ.GN",
-    "type": "papier",
-    "date_publication": "2026-09-22",
-    "resume_fr": "Les auteurs étudient expérimentalement comment la conception d'outils de tarification algorithmique affecte les résultats de marché en faisant concourir des participants qui construisent des algorithmes de prix dans un jeu de Bertrand séquentiel. La plupart des variations de conception testées, notamment les avertissements sur les guerres de prix, les stratégies préconfigurées et les conseils d'un modèle de langage de grande taille, augmentent les prix de marché en raison de prix de départ plus élevés et de conceptions d'algorithmes plus coopératives.",
-    "angle_eco": "La conception des outils de tarification automatisée, notamment par l'inclusion d'avertissements sur les guerres de prix, de stratégies préconfigurées ou de conseils d'intelligence artificielle, tend à élever les prix de marché en favorisant des algorithmes plus coopératifs et des prix d'entrée plus élevés.",
-    "themes": [
-      "llm",
-      "politique-publique",
-      "outils-recherche"
-    ],
-    "score": 4,
-    "nb_eco": 2,
-    "nb_ia": 2,
-    "auteurs": "Adrian Hillenbrand, Hans-Theo Normann, Matthias Potarca, Tobias Werner",
-    "signal": false,
-    "llm": "claude-haiku-4-5",
-    "resume_en": "The study examines how design features of rule-based pricing algorithms affect market outcomes through a controlled experiment where participants build competing pricing algorithms in a sequential Bertrand game. Most design variations tested, including price war warnings, pre-configured strategies, and large language model advice, increased market prices primarily by raising starting prices and encouraging more cooperative algorithm designs.",
-    "angle_eco_en": "Rule-based pricing tools used in digital commerce may facilitate higher market prices and reduce competitive intensity through their design features such as warnings about price wars, pre-configured strategies, and algorithmic advice."
   }
 ]

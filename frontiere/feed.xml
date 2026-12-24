@@ -6,6 +6,20 @@
     <description>Veille automatisee IA, economie et machine learning, selon des criteres thematiques definis par un economiste.</description>
     <language>fr-ca</language>
     <item>
+      <title>Artificial Intelligence and the Brave New World in Finance</title>
+      <link>https://www.nber.org/papers/w36164#fromrss</link>
+      <guid isPermaLink="false">nber-https-www-nber-org-papers-w36164-fromrss</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
+      <description>L'introduction de l'intelligence artificielle agentique crée une compréhension asymétrique où les agents autonomes apprennent le comportement humain sans que les humains ne puissent anticiper le leur, ce qui réduit l'efficience informationnelle des prix et désavantage les banques centrales. Pour anticiper ce scénario, les auteurs préconisent de segmenter les marchés afin de préserver une solution de repli humaine, tout en adoptant des règles de banque centrale plus simples, robustes et moins ambiguës.</description>
+    </item>
+    <item>
+      <title>Adversarial Hiring</title>
+      <link>https://arxiv.org/abs/2612.38607v1</link>
+      <guid isPermaLink="false">arxiv-2612.38607v1</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+      <description>En s'appuyant sur un panel de près de 10 000 entreprises représentant 12 % de l'emploi américain, cette étude montre que l'usage de l'intelligence artificielle générative par les candidats détériore le signal des CV, incitant les employeurs à intensifier les entretiens et à réduire les recrutements pour les postes débutants. Ce phénomène explique un cinquième du ralentissement relatif de ces embauches débutantes depuis 2023, s'opposant aux évaluations automatisées des années 2010 qui renforçaient la qualité des signaux, augmentaient l'embauche et amélioraient la diversité.</description>
+    </item>
+    <item>
       <title>AI Negotiators on eBay: Market Data versus General Intelligence</title>
       <link>https://arxiv.org/abs/2612.31168v1</link>
       <guid isPermaLink="false">arxiv-2612.31168v1</guid>
@@ -200,20 +214,6 @@
       <guid isPermaLink="false">nber-https-www-nber-org-papers-w36045-fromrss</guid>
       <pubDate>Mon, 23 Nov 2026 00:00:00 +0000</pubDate>
       <description>En analysant les expériences menées sur 530 471 protéines entre 2017 et 2025, cette étude montre que le modèle d'intelligence artificielle AlphaFold2 incite la recherche en biologie structurale à approfondir les connaissances existantes plutôt qu'à explorer de nouvelles structures. Lorsque les prédictions sont très fiables, l'outil remplace les expériences établissant la première structure de protéines éloignées des familles connues et réduit le coût des travaux ultérieurs sur les protéines déjà identifiées.</description>
-    </item>
-    <item>
-      <title>Past Automation and Future AI: How Weak Links Tame the Growth Explosion</title>
-      <link>https://www.nber.org/papers/w36050#fromrss</link>
-      <guid isPermaLink="false">nber-https-www-nber-org-papers-w36050-fromrss</guid>
-      <pubDate>Mon, 23 Nov 2026 00:00:00 +0000</pubDate>
-      <description>Une comptabilité de la croissance basée sur les tâches montre que la productivité des tâches réalisées par le capital a crû environ 5 points de pourcentage par an plus rapidement que celle du travail aux États-Unis, le gain principal résidant dans l'utilisation de machines s'améliorant rapidement à la place d'humains aux progrès plus lents. À partir de ces mesures, l'étalonnage d'un modèle dans lequel la production de biens et d'idées s'automatise de manière endogène montre que la croissance s'accélère et peut exploser, tout en étant freinée par des maillons faibles représentant les tâches toujours exécutées par la main-d'œuvre.</description>
-    </item>
-    <item>
-      <title>Training decision models for simulating human respondents</title>
-      <link>https://arxiv.org/abs/2611.31613v1</link>
-      <guid isPermaLink="false">arxiv-2611.31613v1</guid>
-      <pubDate>Mon, 23 Nov 2026 00:00:00 +0000</pubDate>
-      <description>Des chercheurs entraînent des modèles de décision (architectures Système Un) sur des données microéconomiques de choix individuels historiques par maximum de vraisemblance conditionnelle, afin de réduire les biais des données de choix synthétiques générées par les grands modèles de langage utilisés comme répondants dans les études de marché et les expériences aléatoires. L'entraînement sur deux expériences de choix discret abaisse l'erreur d'effet de traitement de 22 à 89 pour cent sur quatre études retenues dans de nouveaux domaines, et un petit modèle entraîné surpasse un modèle généraliste beaucoup plus volumineux sur trois des quatre études.</description>
     </item>
   </channel>
 </rss>
