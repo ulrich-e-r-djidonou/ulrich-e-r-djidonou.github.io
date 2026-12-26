@@ -588,6 +588,30 @@
     "signal": false
   },
   {
+    "id": "arxiv-2609.32476v1",
+    "titre": "Economic Governance of Autonomous Agents and Robots: Factor-Origin Accounting and Social Automation Funds",
+    "url": "https://arxiv.org/abs/2609.32476v1",
+    "source": "arXiv econ.EM / econ.GN",
+    "type": "papier",
+    "date_publication": "2026-09-26",
+    "resume_fr": "La diffusion rapide de l'intelligence artificielle et de la robotique érode les bases fiscales fondées sur le travail humain et accentue la concentration des revenus du capital. Ce papier présente CivicDividendOS, un cadre budgétaire computationnel qui rattache l'activité automatisée aux entreprises bénéficiaires, calcule la contribution marginale de chaque facteur et prélève une contribution dynamique sur la valeur ajoutée automatisée.",
+    "angle_eco": "L'érosion des assiettes fiscales basées sur le travail humain face à l'essor des systèmes autonomes nécessite de tracer la contribution marginale de chaque facteur de production pour prélever une contribution dynamique sur la valeur ajoutée automatisée.",
+    "themes": [
+      "inference-causale",
+      "travail-emploi",
+      "politique-publique"
+    ],
+    "score": 10,
+    "nb_eco": 7,
+    "nb_ia": 2,
+    "auteurs": "Toqeer Ali Syed, Ali Akarma, Adeel Ahmad, Muhammad Umair Younus",
+    "signal": false,
+    "llm": "gemini-3.6-flash",
+    "resume_en": "The paper introduces CivicDividendOS, a computational fiscal framework created to address the erosion of traditional tax bases and rising capital-income concentration caused by advancing automation. This architecture anchors machine activity to corporate beneficiaries using an Autonomous Economic Activity Passport and employs a Factor-Origin Ledger to levy a dynamic Social Automation Contribution on automated value added while offering offset credits for worker upskilling.",
+    "angle_eco_en": "The decoupling of economic output from human labor hours through autonomous software and robotics erodes traditional tax bases, complicating the attribution of value across mixed human-machine workflows and the assignment of corporate fiscal liability.",
+    "deja_signal": true
+  },
+  {
     "id": "arxiv-2609.31561v1",
     "titre": "Orthogonal Moments in Likelihood Models",
     "url": "https://arxiv.org/abs/2609.31561v1",

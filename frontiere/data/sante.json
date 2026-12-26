@@ -1,16 +1,5 @@
 [
   {
-    "date": "2026-11-28",
-    "fournisseur": "api",
-    "bascule_repli": true,
-    "nb_eligibles": 6,
-    "nb_publies": 3,
-    "nb_reportes": 3,
-    "nb_rejetes_validation": 0,
-    "signal_designe": true,
-    "score_max": 6
-  },
-  {
     "date": "2026-12-01",
     "fournisseur": "api",
     "bascule_repli": false,
@@ -130,5 +119,16 @@
     "nb_rejetes_validation": 0,
     "signal_designe": true,
     "score_max": 3
+  },
+  {
+    "date": "2026-12-26",
+    "fournisseur": "api",
+    "bascule_repli": false,
+    "nb_eligibles": 11,
+    "nb_publies": 3,
+    "nb_reportes": 8,
+    "nb_rejetes_validation": 0,
+    "signal_designe": true,
+    "score_max": 6
   }
 ]

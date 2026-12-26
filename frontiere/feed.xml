@@ -6,11 +6,25 @@
     <description>Veille automatisee IA, economie et machine learning, selon des criteres thematiques definis par un economiste.</description>
     <language>fr-ca</language>
     <item>
+      <title>Where the Young Learn: AI and the Pipeline of Experts</title>
+      <link>https://www.nber.org/papers/w36166#fromrss</link>
+      <guid isPermaLink="false">nber-https-www-nber-org-papers-w36166-fromrss</guid>
+      <pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Un modèle de capital humain par génération technologique montre qu'une IA moins chère n'érode pas la valeur de l'expérience mais l'augmente, car les technologies anciennes l'adoptent le plus intensivement. En prolongeant l'usage des anciennes technologies, la baisse du coût de l'IA accentue la progression des carrières et augmente les gains sur la vie entière de chaque travailleur, tant que l'expérience reste peu substituable au travail junior.</description>
+    </item>
+    <item>
       <title>Artificial Intelligence and the Brave New World in Finance</title>
       <link>https://www.nber.org/papers/w36164#fromrss</link>
       <guid isPermaLink="false">nber-https-www-nber-org-papers-w36164-fromrss</guid>
       <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
       <description>L'introduction de l'intelligence artificielle agentique crée une compréhension asymétrique où les agents autonomes apprennent le comportement humain sans que les humains ne puissent anticiper le leur, ce qui réduit l'efficience informationnelle des prix et désavantage les banques centrales. Pour anticiper ce scénario, les auteurs préconisent de segmenter les marchés afin de préserver une solution de repli humaine, tout en adoptant des règles de banque centrale plus simples, robustes et moins ambiguës.</description>
+    </item>
+    <item>
+      <title>Nesterov Policy Optimization</title>
+      <link>https://arxiv.org/abs/2612.41057v1</link>
+      <guid isPermaLink="false">arxiv-2612.41057v1</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Dans le cadre de l'apprentissage par renforcement hors politique pour les grands modèles de langage, l'algorithme Nesterov Policy Optimization (NPO) résout l'instabilité causée par les décalages d'entraînement asynchrones en régularisant les mises à jour autour d'une politique d'ancrage évolutive. Lors d'évaluations de raisonnement sous entraînement asynchrone FP4, NPO prévient l'effondrement des performances, améliore la précision spécifique par rapport aux algorithmes existants et maintient la perplexité du texte général proche de celle du modèle de base.</description>
     </item>
     <item>
       <title>Adversarial Hiring</title>
@@ -153,6 +167,13 @@
       <description>À partir d'une base de données couvrant plus de 7 800 réformes fiscales dans l'ensemble des pays de l'OCDE de 1990 à 2025, l'étude montre que le mécontentement suscité par les hausses d'impôts est moindre lorsque celles-ci ciblent l'assiette plutôt que les taux, concernent des prélèvements directs et ne visent pas la consolidation budgétaire. Par ailleurs, l'accueil initial de l'opinion publique constitue un indicateur fiable de la crédibilité de la mesure, prédisant sa mise en œuvre réussie et un risque réduit d'annulation, sans qu'un sentiment négatif ne se traduise inévitablement par des pertes électorales.</description>
     </item>
     <item>
+      <title>Pricing Artificial Intelligence</title>
+      <link>https://doi.org/10.5089/9798229064125.001</link>
+      <guid isPermaLink="false">fmi-10-5089-9798229064125-001</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <description>À la suite du lancement de ChatGPT en novembre 2022, les entreprises américaines exposées à l'intelligence artificielle ont enregistré des rendements anormaux élevés et persistants, partiellement validés par leurs bénéfices ultérieurs. À l'inverse, la réaction en Europe a été plus modérée et moins liée aux bénéfices à court terme, ce qui est cohérent avec un choc de récit technologique ayant accéléré la réévaluation de la rentabilité future.</description>
+    </item>
+    <item>
       <title>Algorithms for Predictive Analytics: Communication, Privacy and Weights</title>
       <link>https://www.nber.org/papers/w36078#fromrss</link>
       <guid isPermaLink="false">nber-https-www-nber-org-papers-w36078-fromrss</guid>
@@ -193,27 +214,6 @@
       <guid isPermaLink="false">arxiv-2611.34099v1</guid>
       <pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
       <description>Une expérience de sondage menée auprès de 1 435 entreprises allemandes montre que la complexité des tâches réduit la volonté des dirigeants de remplacer les employés juniors par l'intelligence artificielle, avec une diminution de 0,54 point sur une échelle de cinq points pour les tâches complexes par rapport aux tâches standardisées. Les managers considèrent également que la disponibilité d'applications d'intelligence artificielle réduirait l'embauche de travailleurs juniors plus fortement que celle de travailleurs expérimentés.</description>
-    </item>
-    <item>
-      <title>Split-RL: Local Conflict Resolution in Reinforcement Learning</title>
-      <link>https://arxiv.org/abs/2611.34799v1</link>
-      <guid isPermaLink="false">arxiv-2611.34799v1</guid>
-      <pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
-      <description>Les auteurs introduisent Split-RL, un algorithme basé sur les arbres de gradient boosting qui utilise des étiquettes de guidance pour isoler localement les signaux contradictoires dans l'apprentissage par renforcement, là où les réseaux de neurones standards ne disposent pas du mécanisme structurel nécessaire. Split-RL intègre ces étiquettes dans la construction des arbres en routant les mises à jour vers des régions disjointes de l'espace d'état, et démontre théoriquement comment cette approche prévient l'interférence des signaux dans les contextes d'apprentissage par renforcement contraint et hors ligne avec des ensembles de données mixtes.</description>
-    </item>
-    <item>
-      <title>Worth the Wait? How Response Time and Streaming Shape Judgments of Generative AI Answers and Chatbot Engagement</title>
-      <link>https://arxiv.org/abs/2611.33050v1</link>
-      <guid isPermaLink="false">arxiv-2611.33050v1</guid>
-      <pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
-      <description>Les auteurs montrent que la présentation progressive d'une réponse d'IA, au fur et à mesure de sa rédaction, améliore significativement les jugements des utilisateurs par rapport à la même réponse affichée instantanément, avec une réduction de 25,8 points de pourcentage de la probabilité de victoire lors d'un vote à l'aveugle lorsque la réponse est rejouée. Cependant, le ralentissement des réponses en raison de la congestion du serveur n'améliore pas les votes mais réduit la probabilité que les utilisateurs posent des questions de suivi ou poursuivent la conversation.</description>
-    </item>
-    <item>
-      <title>How AI Impacts the Quest for Knowledge: Evidence from AlphaFold2</title>
-      <link>https://www.nber.org/papers/w36045#fromrss</link>
-      <guid isPermaLink="false">nber-https-www-nber-org-papers-w36045-fromrss</guid>
-      <pubDate>Mon, 23 Nov 2026 00:00:00 +0000</pubDate>
-      <description>En analysant les expériences menées sur 530 471 protéines entre 2017 et 2025, cette étude montre que le modèle d'intelligence artificielle AlphaFold2 incite la recherche en biologie structurale à approfondir les connaissances existantes plutôt qu'à explorer de nouvelles structures. Lorsque les prédictions sont très fiables, l'outil remplace les expériences établissant la première structure de protéines éloignées des familles connues et réduit le coût des travaux ultérieurs sur les protéines déjà identifiées.</description>
     </item>
   </channel>
 </rss>

@@ -1,5 +1,26 @@
 [
   {
+    "id": "nber-https-www-nber-org-papers-w36166-fromrss",
+    "titre": "Where the Young Learn: AI and the Pipeline of Experts",
+    "url": "https://www.nber.org/papers/w36166#fromrss",
+    "source": "NBER, nouveaux working papers",
+    "type": "papier",
+    "date_publication": "2026-12-26",
+    "resume_fr": "Un modèle de capital humain par génération technologique montre qu'une IA moins chère n'érode pas la valeur de l'expérience mais l'augmente, car les technologies anciennes l'adoptent le plus intensivement. En prolongeant l'usage des anciennes technologies, la baisse du coût de l'IA accentue la progression des carrières et augmente les gains sur la vie entière de chaque travailleur, tant que l'expérience reste peu substituable au travail junior.",
+    "angle_eco": "L'adoption d'une intelligence artificielle moins chère modifie les technologies au sein desquelles les jeunes travailleurs se forment plutôt que la quantité d'apprentissage qu'ils reçoivent, ce qui prolonge l'utilisation des anciennes technologies, rehausse la valeur de l'expérience et augmente les gains cumulés sur l'ensemble de la carrière.",
+    "themes": [
+      "travail-emploi"
+    ],
+    "score": 3,
+    "nb_eco": 3,
+    "nb_ia": 1,
+    "auteurs": "Fernando E. Alvarez, Francisco J. Buera, Nicholas Trachter",
+    "signal": false,
+    "llm": "gemini-3.6-flash",
+    "resume_en": "Using a model of vintage human capital, the paper shows that cheaper artificial intelligence increases the value of experience, steepens careers, and raises workers' lifetime earnings because mature technologies use artificial intelligence most intensively. These positive effects persist as long as experience is not too substitutable for junior work, leading young workers to train almost exclusively in the newest technology when artificial intelligence becomes nearly free.",
+    "angle_eco_en": "Lower costs of artificial intelligence redirect junior learning toward newer technologies by enabling mature vintages to automate junior labor, thereby extending the lifespan of older technologies and increasing both the value of experience and lifetime worker earnings."
+  },
+  {
     "id": "nber-https-www-nber-org-papers-w36164-fromrss",
     "titre": "Artificial Intelligence and the Brave New World in Finance",
     "url": "https://www.nber.org/papers/w36164#fromrss",
@@ -19,6 +40,28 @@
     "llm": "gemini-3.6-flash",
     "resume_en": "Agentic artificial intelligence creates an asymmetric understanding because AI agents can learn how humans think and respond, whereas humans may be unable to reliably anticipate how those agents will act. Asymmetric understanding can make financial prices less informationally efficient and put central banks at a strategic disadvantage, calling for segmented markets with human fallbacks and simpler, more robust central bank rules.",
     "angle_eco_en": "The introduction of agentic AI creates an asymmetric understanding by enabling AI to learn human behavior while leaving humans unable to reliably anticipate AI actions, which degrades market price efficiency and puts central banks at a strategic disadvantage."
+  },
+  {
+    "id": "arxiv-2612.41057v1",
+    "titre": "Nesterov Policy Optimization",
+    "url": "https://arxiv.org/abs/2612.41057v1",
+    "source": "arXiv cs.LG / cs.CL / stat.ML (filtre economie)",
+    "type": "papier",
+    "date_publication": "2026-12-24",
+    "resume_fr": "Dans le cadre de l'apprentissage par renforcement hors politique pour les grands modèles de langage, l'algorithme Nesterov Policy Optimization (NPO) résout l'instabilité causée par les décalages d'entraînement asynchrones en régularisant les mises à jour autour d'une politique d'ancrage évolutive. Lors d'évaluations de raisonnement sous entraînement asynchrone FP4, NPO prévient l'effondrement des performances, améliore la précision spécifique par rapport aux algorithmes existants et maintient la perplexité du texte général proche de celle du modèle de base.",
+    "angle_eco": "L'arbitrage entre le gain de performances sur des tâches spécifiques et la préservation des capacités générales lors de l'apprentissage par renforcement hors-politique des modèles de langage est résolu par la régularisation des mises à jour autour d'une politique ancre glissante ajustée par un mécanisme de Nesterov, évitant ainsi l'instabilité et l'effondrement des performances dus au décalage d'entraînement.",
+    "themes": [
+      "llm",
+      "politique-publique"
+    ],
+    "score": 6,
+    "nb_eco": 2,
+    "nb_ia": 3,
+    "auteurs": "Yuzhong Zhao, Lingjie Jiang, Yilin Jia, Xun Wu, Daixuan Cheng, Tengchao Lv, Zhiliang Peng, Shaohan Huang, Li Dong, Lei Cui, Furu Wei",
+    "signal": false,
+    "llm": "gemini-3.6-flash",
+    "resume_en": "To address instability caused by asynchronous rollouts, policy staleness, and training-inference mismatch in off-policy reinforcement learning for large language models, researchers developed Nesterov Policy Optimization, an algorithm that regularizes updates toward a Nesterov-updated anchor policy derived from Policy Mirror Descent. Across reasoning and multi-environment agentic benchmarks under FP4 asynchronous training, Nesterov Policy Optimization prevents performance collapse, substantially improves task accuracy over existing off-policy baselines, and keeps general-text perplexity close to the base model.",
+    "angle_eco_en": "Realistic off-policy reinforcement learning with asynchronous rollouts and policy staleness creates a sharp trade-off between advancing task-specific reasoning and preserving general capabilities, which can be mitigated by regularizing updates toward a moving anchor policy that uses slow parameter averaging and lookahead."
   },
   {
     "id": "arxiv-2612.38607v1",
@@ -85,7 +128,7 @@
     "nb_eco": 3,
     "nb_ia": 2,
     "auteurs": "Arnau Quera-Bofarull, Sebastian Towers, Sophia Davies, Maarten Scholl, José Moran, François Lafond, Luca Mungo, Anton Pichler, Dan Eichelsdoerfer, Eric Beinhocker, J. Doyne Farmer",
-    "signal": true,
+    "signal": false,
     "llm": "claude-haiku-4-5",
     "resume_en": "The paper proposes a scalable architecture for constructing economic world models that addresses the persistent lack of improvement in macroeconomic forecasting accuracy over the past fifty years. The architecture comprises five core elements including an ontology for economic entities, a perception layer linking to real-world data, a mechanism library with economic building blocks, simulators, and inference engines, along with three feedback loops for control, learning, and meta-learning to guide model development.",
     "angle_eco_en": "Macroeconomic forecasting accuracy has stagnated despite advances in artificial intelligence, suggesting that standard machine learning approaches fail to capture the complex adaptive dynamics of economic systems without architectural innovations that integrate domain knowledge, mechanistic components, and iterative model refinement.",
@@ -475,6 +518,30 @@
     "llm": "gemini-3.6-flash",
     "resume_en": "Based on a dataset of more than 7,800 OECD tax reforms from 1990 to 2025, research shows that public sentiment toward revenue-raising tax reforms is generally negative, though resistance is milder for direct taxes, tax base adjustments, smaller reforms, and non-consolidation motives. Furthermore, favorable initial public reception strongly predicts successful policy implementation and a lower risk of subsequent reversal, whereas initial negative sentiment does not inevitably result in electoral losses.",
     "angle_eco_en": "Public opposition to revenue-raising tax reforms is shaped by reform scale, structural design, and underlying motivations, while early public sentiment serves as a key indicator of policy credibility that predicts successful implementation and lowers the risk of legislative reversal."
+  },
+  {
+    "id": "fmi-10-5089-9798229064125-001",
+    "titre": "Pricing Artificial Intelligence",
+    "url": "https://doi.org/10.5089/9798229064125.001",
+    "source": "IMF Working Papers",
+    "type": "papier",
+    "date_publication": "2026-12-01",
+    "resume_fr": "À la suite du lancement de ChatGPT en novembre 2022, les entreprises américaines exposées à l'intelligence artificielle ont enregistré des rendements anormaux élevés et persistants, partiellement validés par leurs bénéfices ultérieurs. À l'inverse, la réaction en Europe a été plus modérée et moins liée aux bénéfices à court terme, ce qui est cohérent avec un choc de récit technologique ayant accéléré la réévaluation de la rentabilité future.",
+    "angle_eco": "La réévaluation boursière des entreprises exposées à l'intelligence artificielle après la sortie de ChatGPT traduit un choc narratif technologique réévaluant la rentabilité future, partiellement validé par les bénéfices réels aux États-Unis mais plus modéré et moins lié aux résultats à court terme en Europe.",
+    "themes": [
+      "inference-causale",
+      "llm",
+      "outils-recherche"
+    ],
+    "score": 6,
+    "nb_eco": 3,
+    "nb_ia": 2,
+    "auteurs": "Burcu Hacibedel, Tara Iyer",
+    "signal": true,
+    "llm": "gemini-3.6-flash",
+    "resume_en": "Analyzing stock market responses to the release of ChatGPT in November 2022, the paper finds that United States artificial intelligence-exposed firms experienced large, persistent abnormal returns that were partly validated by subsequent earnings. By contrast, European market responses were positive but more muted and less tied to near-term earnings, supporting the conclusion that a technology-narrative shock accelerated the repricing of expected future profitability.",
+    "angle_eco_en": "The surge in stock valuations of artificial intelligence-exposed firms following major technological releases illustrates how technology-narrative shocks accelerate the repricing of expected future profitability, raising the question of whether market gains reflect speculative hype or underlying firm fundamentals.",
+    "deja_signal": true
   },
   {
     "id": "nber-https-www-nber-org-papers-w36078-fromrss",
@@ -2036,29 +2103,5 @@
     "llm": "gemini-3.6-flash",
     "resume_en": "Between January 2020 and June 2023, the Swiss State Secretariat for Migration conducted a double-blind randomized trial assigning approximately 2,000 refugee cases to receive either an algorithmically optimized canton placement recommendation or a control recommendation approximating standard procedures. The algorithmic placement recommendations increased the pooled intention-to-treat share of months employed during the first three years by 2.2 percentage points above the 22.3 percent control mean, with the effect rising to 3.9 percentage points for the 2022 to 2023 cohorts.",
     "angle_eco_en": "Algorithmic geographic assignment using machine learning and administrative data addresses placement officers' information limitations, improving refugee employment by optimizing refugee-location match quality within fixed quota constraints."
-  },
-  {
-    "id": "arxiv-2609.32476v1",
-    "titre": "Economic Governance of Autonomous Agents and Robots: Factor-Origin Accounting and Social Automation Funds",
-    "url": "https://arxiv.org/abs/2609.32476v1",
-    "source": "arXiv econ.EM / econ.GN",
-    "type": "papier",
-    "date_publication": "2026-09-26",
-    "resume_fr": "La diffusion rapide de l'intelligence artificielle et de la robotique érode les bases fiscales fondées sur le travail humain et accentue la concentration des revenus du capital. Ce papier présente CivicDividendOS, un cadre budgétaire computationnel qui rattache l'activité automatisée aux entreprises bénéficiaires, calcule la contribution marginale de chaque facteur et prélève une contribution dynamique sur la valeur ajoutée automatisée.",
-    "angle_eco": "L'érosion des assiettes fiscales basées sur le travail humain face à l'essor des systèmes autonomes nécessite de tracer la contribution marginale de chaque facteur de production pour prélever une contribution dynamique sur la valeur ajoutée automatisée.",
-    "themes": [
-      "inference-causale",
-      "travail-emploi",
-      "politique-publique"
-    ],
-    "score": 10,
-    "nb_eco": 7,
-    "nb_ia": 2,
-    "auteurs": "Toqeer Ali Syed, Ali Akarma, Adeel Ahmad, Muhammad Umair Younus",
-    "signal": false,
-    "llm": "gemini-3.6-flash",
-    "resume_en": "The paper introduces CivicDividendOS, a computational fiscal framework created to address the erosion of traditional tax bases and rising capital-income concentration caused by advancing automation. This architecture anchors machine activity to corporate beneficiaries using an Autonomous Economic Activity Passport and employs a Factor-Origin Ledger to levy a dynamic Social Automation Contribution on automated value added while offering offset credits for worker upskilling.",
-    "angle_eco_en": "The decoupling of economic output from human labor hours through autonomous software and robotics erodes traditional tax bases, complicating the attribution of value across mixed human-machine workflows and the assignment of corporate fiscal liability.",
-    "deja_signal": true
   }
 ]
