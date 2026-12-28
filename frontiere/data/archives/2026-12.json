@@ -1,5 +1,49 @@
 [
   {
+    "id": "nber-https-www-nber-org-papers-w36172-fromrss",
+    "titre": "When Does AI's Bitter Lesson Hold?",
+    "url": "https://www.nber.org/papers/w36172#fromrss",
+    "source": "NBER, nouveaux working papers",
+    "type": "papier",
+    "date_publication": "2026-12-28",
+    "themes": [],
+    "score": 0,
+    "nb_eco": 3,
+    "nb_ia": 0,
+    "auteurs": "Joshua S. Gans",
+    "signal": false
+  },
+  {
+    "id": "nber-https-www-nber-org-papers-w36180-fromrss",
+    "titre": "Data-Center Backlash and Political Risk to the AI Build-Out",
+    "url": "https://www.nber.org/papers/w36180#fromrss",
+    "source": "NBER, nouveaux working papers",
+    "type": "papier",
+    "date_publication": "2026-12-28",
+    "themes": [
+      "donnees"
+    ],
+    "score": 0,
+    "nb_eco": 3,
+    "nb_ia": 0,
+    "auteurs": "Junho Choi, Harrison Hong",
+    "signal": false
+  },
+  {
+    "id": "nber-https-www-nber-org-papers-w36195-fromrss",
+    "titre": "Investment Tournaments",
+    "url": "https://www.nber.org/papers/w36195#fromrss",
+    "source": "NBER, nouveaux working papers",
+    "type": "papier",
+    "date_publication": "2026-12-28",
+    "themes": [],
+    "score": 0,
+    "nb_eco": 3,
+    "nb_ia": 0,
+    "auteurs": "Efraim Benmelech, Nicolas Crouzet, Janice C. Eberly",
+    "signal": false
+  },
+  {
     "id": "awesome-ai-economists-9a39eea0af",
     "titre": "Mise a jour de la liste awesome : Write \"Cursor (now Grok Build)\" where the old name is still used (#60)",
     "url": "https://github.com/hanlulong/awesome-ai-for-economists/commit/9a39eea0afbf0181bd942f869ff61928930f73da",

@@ -1,5 +1,46 @@
 [
   {
+    "id": "nber-https-www-nber-org-papers-w36170-fromrss",
+    "titre": "The Limits of AI Trading",
+    "url": "https://www.nber.org/papers/w36170#fromrss",
+    "source": "NBER, nouveaux working papers",
+    "type": "papier",
+    "date_publication": "2026-12-28",
+    "resume_fr": "Dans des marchés financiers concurrentiels où des traders IA apprennent par Q-learning face à des humains appliquant un raisonnement de niveau k, la demande moyenne des algorithmes converge vers le repère des anticipations rationnelles malgré un comportement de troupeau. Toutefois, en l'absence de signaux privés, les traders IA obtiennent des profits inférieurs à ceux d'humains naïfs quand la volatilité de l'offre est élevée ou que la précision du signal humain sort d'une plage intermédiaire, sachant que leur entraînement avec des humains moins sophistiqués réduit leur propre sophistication.",
+    "angle_eco": "L'apprentissage par renforcement amène les traders algorithmiques à adopter un comportement grégaire qui rejoint l'équilibre des anticipations rationnelles, sans pour autant leur garantir des profits supérieurs aux investisseurs humains en cas de forte volatilité de l'offre ou en l'absence de signaux privés.",
+    "themes": [],
+    "score": 3,
+    "nb_eco": 3,
+    "nb_ia": 1,
+    "auteurs": "Winston Wei Dou, Itay Goldstein, Zigang Li, Liyan Yang",
+    "signal": false,
+    "llm": "gemini-3.6-flash",
+    "resume_en": "This paper examines competitive financial markets with Q-learning AI traders and level-k reasoning human traders, finding that AI traders exhibit algorithmic herding even though their average demand schedule converges to the rational-expectations benchmark. Without private signals, AI traders underperform even naive humans when supply volatility is high or human signal precision lies outside an intermediate range, and training with less sophisticated humans reduces AI sophistication.",
+    "angle_eco_en": "Algorithmic herding among Q-learning AI traders causes their aggregate demand to converge to rational expectations, yet AI traders without private signals still underperform level-k human traders when supply volatility is high, human signal precision lies outside an intermediate range, or training occurs alongside less sophisticated human counterparts."
+  },
+  {
+    "id": "nber-https-www-nber-org-papers-w36173-fromrss",
+    "titre": "Human Decisions and Machine Predictions in Multistage Systems",
+    "url": "https://www.nber.org/papers/w36173#fromrss",
+    "source": "NBER, nouveaux working papers",
+    "type": "papier",
+    "date_publication": "2026-12-28",
+    "resume_fr": "Dans les systèmes de décision à plusieurs étapes comme la protection de l'enfance, remplacer les évaluateurs initiaux par un algorithme génère des gains plus faibles que prévu, car l'ajustement du comportement des enquêteurs en aval compense les bénéfices du filtrage algorithmique. Afin d'optimiser la prise de décision, l'algorithme de filtrage doit plutôt exploiter la complémentarité entre l'humain et la machine en réservant les enquêtes aux situations où l'information recueillie a le plus de valeur.",
+    "angle_eco": "Dans les processus de décision à plusieurs étapes, le déploiement d'un algorithme prédictif modifie les cas transmis aux intervenants humains en aval, dont la réaction peut compenser les gains d'efficacité observés et conduire à surestimer largement les bénéfices réels.",
+    "themes": [
+      "prevision",
+      "outils-recherche"
+    ],
+    "score": 3,
+    "nb_eco": 3,
+    "nb_ia": 1,
+    "auteurs": "E. Jason Baron, Will S. Dobbie, Richard Lombardo, Ashesh Rambachan, Joseph P. Ryan",
+    "signal": false,
+    "llm": "gemini-3.6-flash",
+    "resume_en": "This paper develops a framework to analyze algorithmic decision-making in multistage systems and demonstrates that conventional single-stage evaluations overstate the gains of deploying intake screening algorithms in child protective services. Algorithmic screening alters which cases reach downstream human investigators whose subsequent responses largely offset initial performance gains, highlighting the need for algorithms designed to reserve human investigations for cases where human-uncovered information is most valuable.",
+    "angle_eco_en": "Conventional single-stage evaluations of predictive algorithms in multistage decision systems overstate efficiency gains because downstream human decision-makers adjust their behavior to the altered case flow, largely offsetting the benefits of algorithmic screening."
+  },
+  {
     "id": "nber-https-www-nber-org-papers-w36166-fromrss",
     "titre": "Where the Young Learn: AI and the Pipeline of Experts",
     "url": "https://www.nber.org/papers/w36166#fromrss",
@@ -58,10 +99,11 @@
     "nb_eco": 2,
     "nb_ia": 3,
     "auteurs": "Yuzhong Zhao, Lingjie Jiang, Yilin Jia, Xun Wu, Daixuan Cheng, Tengchao Lv, Zhiliang Peng, Shaohan Huang, Li Dong, Lei Cui, Furu Wei",
-    "signal": false,
+    "signal": true,
     "llm": "gemini-3.6-flash",
     "resume_en": "To address instability caused by asynchronous rollouts, policy staleness, and training-inference mismatch in off-policy reinforcement learning for large language models, researchers developed Nesterov Policy Optimization, an algorithm that regularizes updates toward a Nesterov-updated anchor policy derived from Policy Mirror Descent. Across reasoning and multi-environment agentic benchmarks under FP4 asynchronous training, Nesterov Policy Optimization prevents performance collapse, substantially improves task accuracy over existing off-policy baselines, and keeps general-text perplexity close to the base model.",
-    "angle_eco_en": "Realistic off-policy reinforcement learning with asynchronous rollouts and policy staleness creates a sharp trade-off between advancing task-specific reasoning and preserving general capabilities, which can be mitigated by regularizing updates toward a moving anchor policy that uses slow parameter averaging and lookahead."
+    "angle_eco_en": "Realistic off-policy reinforcement learning with asynchronous rollouts and policy staleness creates a sharp trade-off between advancing task-specific reasoning and preserving general capabilities, which can be mitigated by regularizing updates toward a moving anchor policy that uses slow parameter averaging and lookahead.",
+    "deja_signal": true
   },
   {
     "id": "arxiv-2612.38607v1",
@@ -537,7 +579,7 @@
     "nb_eco": 3,
     "nb_ia": 2,
     "auteurs": "Burcu Hacibedel, Tara Iyer",
-    "signal": true,
+    "signal": false,
     "llm": "gemini-3.6-flash",
     "resume_en": "Analyzing stock market responses to the release of ChatGPT in November 2022, the paper finds that United States artificial intelligence-exposed firms experienced large, persistent abnormal returns that were partly validated by subsequent earnings. By contrast, European market responses were positive but more muted and less tied to near-term earnings, supporting the conclusion that a technology-narrative shock accelerated the repricing of expected future profitability.",
     "angle_eco_en": "The surge in stock valuations of artificial intelligence-exposed firms following major technological releases illustrates how technology-narrative shocks accelerate the repricing of expected future profitability, raising the question of whether market gains reflect speculative hype or underlying firm fundamentals.",
@@ -2057,51 +2099,5 @@
     "llm": "gemini-3.6-flash",
     "resume_en": "In Afghanistan, where quarterly gross domestic product data is unavailable and annual figures are published with considerable delays, this paper estimates quarterly economic activity by interpolating annual figures using money supply as a proxy indicator. By leveraging machine learning along with traditional macroeconomic and non-traditional satellite data, the approach provides real-time insights into the underlying direction of the Afghan economy at a relatively high frequency and with partial information.",
     "angle_eco_en": "The lack of timely GDP data in fragile, cash-dominated economies can be addressed by using money supply as a proxy indicator and applying machine learning to traditional macroeconomic and satellite data to interpolate high-frequency economic activity from delayed annual figures."
-  },
-  {
-    "id": "nber-https-www-nber-org-papers-w35782-fromrss",
-    "titre": "An LLM Workflow That Reproduces, Improves, and Extends Published Economics Research",
-    "url": "https://www.nber.org/papers/w35782#fromrss",
-    "source": "NBER, nouveaux working papers",
-    "type": "papier",
-    "date_publication": "2026-09-28",
-    "resume_fr": "Ce travail présente un flux de travail en accès libre utilisant un modèle de langage pour reproduire, améliorer et étendre des publications en économie, révélant des divergences dans 3 460 articles sur 4 452 dossiers de réplication examinés. L'outil parvient également à diviser le temps de calcul par plus de 10 pour 496 articles et propose des extensions méthodologiques pertinentes pour 923 d'entre eux.",
-    "angle_eco": "L'utilisation d'un flux de travail open source basé sur les grands modèles de langage permet d'automatiser la reproduction des calculs d'articles d'économie, d'en accélérer l'exécution algorithmique et de formuler des extensions scientifiques inédites à partir de leurs packages de réplication.",
-    "themes": [
-      "llm",
-      "outils-recherche"
-    ],
-    "score": 6,
-    "nb_eco": 3,
-    "nb_ia": 2,
-    "auteurs": "Matthew Schwartz, Isaiah Andrews, Jesse M. Shapiro",
-    "signal": false,
-    "llm": "claude-haiku-4-5",
-    "resume_en": "The authors introduce an open-source workflow that uses large language models to reproduce, improve, and extend economics research by processing published replication packages, finding discrepancies in 3,460 of 4,452 articles across five economics journals and performing automated sensitivity analysis. The workflow also improves computational efficiency in 496 articles by reducing calculation time by more than a factor of 10 while maintaining accuracy, and develops novel extensions aligned with original research goals in 923 articles.",
-    "angle_eco_en": "Large language models can identify computational discrepancies, inefficiencies, and unexplored analytical extensions in published economics research by systematically processing replication packages.",
-    "deja_signal": true
-  },
-  {
-    "id": "arxiv-2609.35448v1",
-    "titre": "AI-based matching improves refugee employment in a double-blind randomized trial",
-    "url": "https://arxiv.org/abs/2609.35448v1",
-    "source": "arXiv econ.EM / econ.GN",
-    "type": "papier",
-    "date_publication": "2026-09-28",
-    "resume_fr": "Entre janvier 2020 et juin 2023, le Secrétariat d'État aux migrations en Suisse a mené un essai randomisé en double aveugle auprès d'environ 2 000 réfugiés pour tester un algorithme orientant leur placement cantonal en fonction de leurs perspectives d'emploi. L'affectation algorithmique a augmenté la proportion de mois travaillés durant les trois premières années de 2,2 points de pourcentage sur l'ensemble de la période, soit une hausse d'environ 10 % par rapport au groupe témoin, ce gain atteignant 3,9 points de pourcentage pour les cohortes de 2022-2023.",
-    "angle_eco": "L'optimisation algorithmique de la répartition géographique des réfugiés selon leurs caractéristiques individuelles permet d'accroître leur taux d'emploi grâce à un meilleur appariement avec les marchés du travail locaux à quotas constants.",
-    "themes": [
-      "travail-emploi",
-      "politique-publique",
-      "donnees"
-    ],
-    "score": 6,
-    "nb_eco": 3,
-    "nb_ia": 2,
-    "auteurs": "Kirk Bansak, Jens Hainmueller, Dominik Hangartner, Jeremy Ferwerda, Elisabeth Paulson, Angie Delevoye, Nicholas Adams-Cohen, Ashwin Ramaswami, Selina Kurer, Joelle Pianzola, Michael Hotard",
-    "signal": false,
-    "llm": "gemini-3.6-flash",
-    "resume_en": "Between January 2020 and June 2023, the Swiss State Secretariat for Migration conducted a double-blind randomized trial assigning approximately 2,000 refugee cases to receive either an algorithmically optimized canton placement recommendation or a control recommendation approximating standard procedures. The algorithmic placement recommendations increased the pooled intention-to-treat share of months employed during the first three years by 2.2 percentage points above the 22.3 percent control mean, with the effect rising to 3.9 percentage points for the 2022 to 2023 cohorts.",
-    "angle_eco_en": "Algorithmic geographic assignment using machine learning and administrative data addresses placement officers' information limitations, improving refugee employment by optimizing refugee-location match quality within fixed quota constraints."
   }
 ]

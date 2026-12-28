@@ -6,6 +6,20 @@
     <description>Veille automatisee IA, economie et machine learning, selon des criteres thematiques definis par un economiste.</description>
     <language>fr-ca</language>
     <item>
+      <title>The Limits of AI Trading</title>
+      <link>https://www.nber.org/papers/w36170#fromrss</link>
+      <guid isPermaLink="false">nber-https-www-nber-org-papers-w36170-fromrss</guid>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Dans des marchés financiers concurrentiels où des traders IA apprennent par Q-learning face à des humains appliquant un raisonnement de niveau k, la demande moyenne des algorithmes converge vers le repère des anticipations rationnelles malgré un comportement de troupeau. Toutefois, en l'absence de signaux privés, les traders IA obtiennent des profits inférieurs à ceux d'humains naïfs quand la volatilité de l'offre est élevée ou que la précision du signal humain sort d'une plage intermédiaire, sachant que leur entraînement avec des humains moins sophistiqués réduit leur propre sophistication.</description>
+    </item>
+    <item>
+      <title>Human Decisions and Machine Predictions in Multistage Systems</title>
+      <link>https://www.nber.org/papers/w36173#fromrss</link>
+      <guid isPermaLink="false">nber-https-www-nber-org-papers-w36173-fromrss</guid>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Dans les systèmes de décision à plusieurs étapes comme la protection de l'enfance, remplacer les évaluateurs initiaux par un algorithme génère des gains plus faibles que prévu, car l'ajustement du comportement des enquêteurs en aval compense les bénéfices du filtrage algorithmique. Afin d'optimiser la prise de décision, l'algorithme de filtrage doit plutôt exploiter la complémentarité entre l'humain et la machine en réservant les enquêtes aux situations où l'information recueillie a le plus de valeur.</description>
+    </item>
+    <item>
       <title>Where the Young Learn: AI and the Pipeline of Experts</title>
       <link>https://www.nber.org/papers/w36166#fromrss</link>
       <guid isPermaLink="false">nber-https-www-nber-org-papers-w36166-fromrss</guid>
@@ -200,20 +214,6 @@
       <guid isPermaLink="false">voxeu-mns-demographics-technology-adoption-and-productivity-growth</guid>
       <pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
       <description>Des données issues des marchés locaux du travail américains montrent que les travailleurs jeunes adoptent les nouvelles technologies à un rythme très supérieur à celui des plus âgés, stimulant l'innovation et la croissance salariale. Un modèle calibré attribue ainsi environ un quart du boom de productivité américain de la fin des années 1990 à la jeunesse de la génération du baby-boom, indiquant que le vieillissement de la main-d'œuvre constitue un frein à la croissance portée par l'adoption sans pour autant annihiler les gains d'une rupture technologique comme l'intelligence artificielle.</description>
-    </item>
-    <item>
-      <title>AI, Automation, and Fiscal Pressure</title>
-      <link>https://arxiv.org/abs/2611.34234v1</link>
-      <guid isPermaLink="false">arxiv-2611.34234v1</guid>
-      <pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
-      <description>Les auteurs étudient comment l'automatisation affecte les finances publiques dans les pays qui taxent le travail plus fortement que le capital et financent les services publics par les impôts plutôt que par des frais d'utilisation, en utilisant un modèle d'équilibre général calibré sur les données de l'Union européenne. Dans leur scénario de référence pour l'UE-27, où l'automatisation progresse plus rapidement dans le secteur marchand, le déficit budgétaire s'accroît d'près d'un point de pourcentage de la valeur ajoutée tandis que l'économie croît de douze pour cent du fait de l'automatisation.</description>
-    </item>
-    <item>
-      <title>Will AI Replace Juniors? How Task Complexity Reduces Automation Risk</title>
-      <link>https://arxiv.org/abs/2611.34099v1</link>
-      <guid isPermaLink="false">arxiv-2611.34099v1</guid>
-      <pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
-      <description>Une expérience de sondage menée auprès de 1 435 entreprises allemandes montre que la complexité des tâches réduit la volonté des dirigeants de remplacer les employés juniors par l'intelligence artificielle, avec une diminution de 0,54 point sur une échelle de cinq points pour les tâches complexes par rapport aux tâches standardisées. Les managers considèrent également que la disponibilité d'applications d'intelligence artificielle réduirait l'embauche de travailleurs juniors plus fortement que celle de travailleurs expérimentés.</description>
     </item>
   </channel>
 </rss>
