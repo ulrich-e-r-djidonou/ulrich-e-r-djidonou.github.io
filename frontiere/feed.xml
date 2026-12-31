@@ -20,11 +20,32 @@
       <description>Dans les systèmes de décision à plusieurs étapes comme la protection de l'enfance, remplacer les évaluateurs initiaux par un algorithme génère des gains plus faibles que prévu, car l'ajustement du comportement des enquêteurs en aval compense les bénéfices du filtrage algorithmique. Afin d'optimiser la prise de décision, l'algorithme de filtrage doit plutôt exploiter la complémentarité entre l'humain et la machine en réservant les enquêtes aux situations où l'information recueillie a le plus de valeur.</description>
     </item>
     <item>
+      <title>Inference limits tacit collusion among language-model sellers in a uniform-price auction</title>
+      <link>https://arxiv.org/abs/2612.44627v1</link>
+      <guid isPermaLink="false">arxiv-2612.44627v1</guid>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Lorsqu'ils doivent maximiser leur profit dans des enchères à prix unique répétées, quatre grands modèles de langage restreignent leur offre en situation de duopole, mais trois d'entre eux avec trois vendeurs et la totalité avec cinq vendeurs soumissionnent à l'équilibre. Bien que chaque modèle réponde aux rivaux qu'il peut observer, aucun ne suit deux rivaux cachés qui restreignent leur offre, ce qui montre que l'incapacité d'inférence limite la collusion tacite à moins qu me communication privée ne soit établie.</description>
+    </item>
+    <item>
+      <title>Age Meets AI: Workforce Age, Demographic Renewal, and the Speed of Automation</title>
+      <link>https://arxiv.org/abs/2612.44049v1</link>
+      <guid isPermaLink="false">arxiv-2612.44049v1</guid>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
+      <description>À partir d'un modèle calibré sur le marché du travail américain, cette étude montre que l'âge des travailleurs exposés détermine principalement les coûts d'ajustement et la vitesse optimale d'adoption de l'intelligence artificielle, l'adoption devant être la plus lente quand l'exposition concerne les travailleurs d'âge intermédiaire. À l'inverse, le renouvellement démographique de la main-d'œuvre régit les gains économiques de l'automatisation, une absence d'immigration réduisant les gains par année-travailleur potentiel de 6 à 7 % tout en n'allongeant la transition optimale que de 0,3 an au maximum.</description>
+    </item>
+    <item>
       <title>Where the Young Learn: AI and the Pipeline of Experts</title>
       <link>https://www.nber.org/papers/w36166#fromrss</link>
       <guid isPermaLink="false">nber-https-www-nber-org-papers-w36166-fromrss</guid>
       <pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
       <description>Un modèle de capital humain par génération technologique montre qu'une IA moins chère n'érode pas la valeur de l'expérience mais l'augmente, car les technologies anciennes l'adoptent le plus intensivement. En prolongeant l'usage des anciennes technologies, la baisse du coût de l'IA accentue la progression des carrières et augmente les gains sur la vie entière de chaque travailleur, tant que l'expérience reste peu substituable au travail junior.</description>
+    </item>
+    <item>
+      <title>The Reach of AI at Work: Evidence from Large-Scale US Worker Interviews</title>
+      <link>https://arxiv.org/abs/2612.42986v1</link>
+      <guid isPermaLink="false">arxiv-2612.42986v1</guid>
+      <pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
+      <description>S'appuyant sur des entretiens qualitatifs à grande échelle menés auprès de travailleurs américains, cette étude montre que bien que l'usage de l'intelligence artificielle soit répandu, plus de la moitié des travailleurs ne l'utilisent que pour au maximum un dixième de leurs tâches principales. La technologie fonctionne principalement en complément de l'humain pour améliorer la qualité du travail, son adoption restant limitée par la nature physique de certaines tâches, le besoin d'interaction humaine, les limites des capacités technologiques et des restrictions d'accès institutionnelles.</description>
     </item>
     <item>
       <title>Artificial Intelligence and the Brave New World in Finance</title>
@@ -193,27 +214,6 @@
       <guid isPermaLink="false">nber-https-www-nber-org-papers-w36078-fromrss</guid>
       <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
       <description>Les auteurs proposent les poids de prédiction, une mesure transparente évaluant la contribution de chaque observation du jeu d'entraînement à la génération d'une prédiction pour des méthodes économétriques et d'apprentissage automatique. En utilisant des données de l'industrie cinématographique et du marché immobilier, l'étude montre que ces poids permettent de comprendre l'extraction d'information par les algorithmes et d'évaluer leur crédibilité sans en dévoiler les détails techniques complexes.</description>
-    </item>
-    <item>
-      <title>What Would Jeeves Do? Inflation Expectations, AI Advice, and Household Spending</title>
-      <link>https://www.nber.org/papers/w36084#fromrss</link>
-      <guid isPermaLink="false">nber-https-www-nber-org-papers-w36084-fromrss</guid>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
-      <description>À partir d'une expérience contrôlée randomisée, cette étude montre que les conseils d'une intelligence artificielle générative incitent généralement les ménages à réduire leurs dépenses, modifiant ainsi la façon dont leurs anticipations d'inflation se traduisent en achats prévus et réels. Toutefois, ces échanges laissent l'incertitude et la compréhension des concepts économiques largement inchangées, ce qui suggère que les ménages peuvent anticiper la hausse des prix sans savoir quelle décision adopter sans aide.</description>
-    </item>
-    <item>
-      <title>Chips &amp; Tokens at the Fault Lines: Two Stacks in One Fragmenting World</title>
-      <link>https://www.nber.org/papers/w36056#fromrss</link>
-      <guid isPermaLink="false">nber-https-www-nber-org-papers-w36056-fromrss</guid>
-      <pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate>
-      <description>Les États-Unis et la Chine ont chacun construit la capacité d'infliger des dommages économiques graves à l'autre, ce qui crée une vulnérabilité mutuelle contraignant désormais les deux puissances et empêchant un découplage économique supplémentaire, selon une analyse des appels de résultats d'entreprises mondiaux et des deux piliers que sont l'économie réelle des semi-conducteurs et des terres rares d'une part, et la finance numérique dominée par le dollar d'autre part. L'auteur soutient que la finance numérique pourrait basculer cet équilibre fragile dans l'un ou l'autre sens, tandis que les deux pays maintiennent des politiques internes contradictoires, les États-Unis fermant leur porte au commerce tout en gardant un compte financier ouvert et la Chine faisant l'inverse, des configurations jugées insoutenables à long terme.</description>
-    </item>
-    <item>
-      <title>The demographics of technology adoption and productivity growth</title>
-      <link>https://cepr.org/voxeu/columns/demographics-technology-adoption-and-productivity-growth</link>
-      <guid isPermaLink="false">voxeu-mns-demographics-technology-adoption-and-productivity-growth</guid>
-      <pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
-      <description>Des données issues des marchés locaux du travail américains montrent que les travailleurs jeunes adoptent les nouvelles technologies à un rythme très supérieur à celui des plus âgés, stimulant l'innovation et la croissance salariale. Un modèle calibré attribue ainsi environ un quart du boom de productivité américain de la fin des années 1990 à la jeunesse de la génération du baby-boom, indiquant que le vieillissement de la main-d'œuvre constitue un frein à la croissance portée par l'adoption sans pour autant annihiler les gains d'une rupture technologique comme l'intelligence artificielle.</description>
     </item>
   </channel>
 </rss>

@@ -1,15 +1,15 @@
 {
-  "derniere_mise_a_jour": "2026-12-28",
-  "nb_entrees_flux": 94,
+  "derniere_mise_a_jour": "2026-12-31",
+  "nb_entrees_flux": 86,
   "compte_par_theme": {
     "inference-causale": 12,
-    "llm": 53,
-    "prevision": 16,
+    "llm": 52,
+    "prevision": 15,
     "travail-emploi": 28,
-    "politique-publique": 38,
-    "outils-recherche": 22,
-    "donnees": 35,
-    "macro-finance": 18
+    "politique-publique": 32,
+    "outils-recherche": 18,
+    "donnees": 33,
+    "macro-finance": 15
   },
   "mois_archives": [
     "2026-06",
@@ -25,8 +25,8 @@
     "2026-07": 61,
     "2026-08": 379,
     "2026-09": 402,
-    "2026-10": 449,
+    "2026-10": 460,
     "2026-11": 433,
-    "2026-12": 341
+    "2026-12": 389
   }
 }
