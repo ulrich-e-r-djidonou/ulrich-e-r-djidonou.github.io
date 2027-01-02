@@ -6996,6 +6996,28 @@
     "signal": false
   },
   {
+    "id": "arxiv-2610.03480v1",
+    "titre": "Metropolis-Hastings Dominates Importance Resampling for Policy Composition",
+    "url": "https://arxiv.org/abs/2610.03480v1",
+    "source": "arXiv cs.LG / cs.CL / stat.ML (filtre economie)",
+    "type": "papier",
+    "date_publication": "2026-10-02",
+    "resume_fr": "La composition de politiques au moment du décodage permet d'ajuster les compromis entre différentes récompenses dans les grands modèles de langage sans réentraînement coûteux, bien que l'association standard des probabilités par jeton introduise un biais d'échantillonnage. Cette étude démontre qu'une correction iterative fondée sur l'algorithme de Metropolis-Hastings produit, pour tout budget de simulation, une distribution au moins aussi proche de la cible que le rééchantillonnage par importance selon toute f-divergence convexe, tout en caractérisant les erreurs d'échantillonnage dans plusieurs régimes asymptotiques.",
+    "angle_eco": "La correction itérative de la composition de politiques lors du décodage par l'algorithme de Metropolis-Hastings réduit le biais d'échantillonnage des modèles de langage en garantissant une distribution au moins aussi proche de la cible que le rééchantillonnage par importance, pour tout budget de simulation et toute f-divergence convexe.",
+    "themes": [
+      "llm",
+      "politique-publique"
+    ],
+    "score": 4,
+    "nb_eco": 2,
+    "nb_ia": 2,
+    "auteurs": "Alexey Kurennoy, Ramil Yarullin, Fergal Reid",
+    "signal": false,
+    "llm": "gemini-3.6-flash",
+    "resume_en": "Combining reward-specific policies at inference time allows large language models to manage multi-reward trade-offs without costly retraining, though standard next-token probability combinations introduce sampling bias relative to the target response distribution. Mathematical analysis demonstrates that an independence Metropolis-Hastings correction produces an output distribution at least as close to the target target distribution as sampling-importance-resampling under every convex f-divergence for any given rollout budget.",
+    "angle_eco_en": "Combining reward-specific policies at inference time by multiplying next-token probabilities introduces sampling bias relative to the target distribution over complete responses, a problem that an iterative Metropolis-Hastings correction reduces at least as effectively as sampling-importance-resampling across all rollout budgets."
+  },
+  {
     "id": "arxiv-2610.01935v1",
     "titre": "Pragmatic DML with AI-Learned Representations",
     "url": "https://arxiv.org/abs/2610.01935v1",

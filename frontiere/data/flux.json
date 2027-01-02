@@ -1,5 +1,48 @@
 [
   {
+    "id": "arxiv-2612.50985v1",
+    "titre": "Neural Space Programming: Compiling Natural Language into Biological Neural System",
+    "url": "https://arxiv.org/abs/2612.50985v1",
+    "source": "arXiv cs.LG / cs.CL / stat.ML (filtre economie)",
+    "type": "papier",
+    "date_publication": "2026-12-31",
+    "resume_fr": "Les auteurs introduisent la programmation d'espace neural, une approche dans laquelle des modèles de langage de pointe traduisent des descriptions comportementales écrites en systèmes neuraux biologiques simulés autonomes, permettant aux modèles GPT et Gemini de synthétiser des circuits complets pour l'apprentissage olfactif, la navigation et la marche sans entraînement par gradient, avec une précision moyenne de 87,2% et 75,7% selon les tâches. Ces circuits compilés produisent des réseaux clairsemés et auditables dont les sous-circuits identifiables peuvent être modifiés directement dans l'espace des poids pour altérer un comportement unique, en ajouter un nouveau ou être transplantés entre systèmes indépendants sans réentraînement.",
+    "angle_eco": "La capacité des grands modèles de langage à compiler directement des descriptions comportementales en systèmes neuraux biologiques simulés, sans entraînement par gradient, révèle un écart fondamental entre la programmation symbolique et l'optimisation numérique pour la synthèse de circuits neuraux complexes.",
+    "themes": [
+      "inference-causale",
+      "llm"
+    ],
+    "score": 3,
+    "nb_eco": 1,
+    "nb_ia": 3,
+    "auteurs": "Yuxiang Wei, Zundong Wu, Weiyu Sun, Qizhen Lan, Yanteng Zhang, Vince D. Calhoun",
+    "signal": false,
+    "llm": "claude-haiku-4-5",
+    "resume_en": "Neural Space Programming enables large language models to translate natural language descriptions of behaviors into simulated biological neural systems by generating compact wiring code that compiles into static networks, achieving average task accuracy of 87.2% and 75.7% across odor learning, navigation, and walking tasks without gradient training. The resulting sparse circuits are interpretable and modular, allowing independent language models to identify causal neurons and synapses with 92.0% accuracy and enabling direct weight-space edits to modify, add, or transplant behaviors across systems without retraining.",
+    "angle_eco_en": "Large language models can translate behavioral descriptions into functional simulated neural networks without gradient training, achieving higher task accuracy than traditional machine learning approaches while producing interpretable circuits whose causal mechanisms can be identified and modified directly in weight space."
+  },
+  {
+    "id": "arxiv-2612.49269v1",
+    "titre": "Markov Perfect Industry Dynamics with Deep Learning",
+    "url": "https://arxiv.org/abs/2612.49269v1",
+    "source": "arXiv econ.EM / econ.GN",
+    "type": "papier",
+    "date_publication": "2026-12-30",
+    "resume_fr": "Les auteurs développent une méthode d'apprentissage profond permettant de résoudre l'équilibre de Markov parfait dans des oligopoles dynamiques avec de nombreuses entreprises hétérogènes, en exploitant la capacité des réseaux de neurones à apprendre les fonctions de valeur et de politique d'équilibre tout en préservant la structure informationnelle du modèle original. Ils appliquent cette méthode au modèle d'échelle de qualité canonique pour réexaminer deux questions économiques : l'information que les entreprises doivent suivre sur leurs concurrents pour prendre des décisions d'investissement quasi optimales, et les implications en matière de bien-être de la tarification du carbone dans l'industrie cimentière américaine.",
+    "angle_eco": "La complexité computationnelle de la résolution d'équilibres de Markov parfait dans les oligopoles dynamiques avec de nombreuses entreprises hétérogènes peut être surmontée par l'apprentissage profond, qui permet d'approximer les fonctions de valeur et de politique d'équilibre à travers les états de l'industrie tout en préservant la structure informationnelle et l'environnement stratégique du modèle original.",
+    "themes": [
+      "politique-publique"
+    ],
+    "score": 8,
+    "nb_eco": 4,
+    "nb_ia": 2,
+    "auteurs": "Daniel Yi Xu, Yucheng Yang",
+    "signal": true,
+    "llm": "claude-haiku-4-5",
+    "angle_eco_en": "The computational intractability of solving Markov perfect equilibrium in oligopolistic industries with numerous heterogeneous firms has prevented empirical researchers from analyzing how competition and policy affect market structure evolution across realistic industry configurations.",
+    "deja_signal": true
+  },
+  {
     "id": "nber-https-www-nber-org-papers-w36170-fromrss",
     "titre": "The Limits of AI Trading",
     "url": "https://www.nber.org/papers/w36170#fromrss",
@@ -1897,27 +1940,5 @@
     "signal": false,
     "llm": "claude-haiku-4-5",
     "angle_eco_en": "Identifying causal relationships and their lag structures in multivariate time series requires simultaneously addressing nonlinear confounding, data-driven lag selection, and control of false discovery rates, which existing methods cannot accomplish together."
-  },
-  {
-    "id": "arxiv-2610.03480v1",
-    "titre": "Metropolis-Hastings Dominates Importance Resampling for Policy Composition",
-    "url": "https://arxiv.org/abs/2610.03480v1",
-    "source": "arXiv cs.LG / cs.CL / stat.ML (filtre economie)",
-    "type": "papier",
-    "date_publication": "2026-10-02",
-    "resume_fr": "La composition de politiques au moment du décodage permet d'ajuster les compromis entre différentes récompenses dans les grands modèles de langage sans réentraînement coûteux, bien que l'association standard des probabilités par jeton introduise un biais d'échantillonnage. Cette étude démontre qu'une correction iterative fondée sur l'algorithme de Metropolis-Hastings produit, pour tout budget de simulation, une distribution au moins aussi proche de la cible que le rééchantillonnage par importance selon toute f-divergence convexe, tout en caractérisant les erreurs d'échantillonnage dans plusieurs régimes asymptotiques.",
-    "angle_eco": "La correction itérative de la composition de politiques lors du décodage par l'algorithme de Metropolis-Hastings réduit le biais d'échantillonnage des modèles de langage en garantissant une distribution au moins aussi proche de la cible que le rééchantillonnage par importance, pour tout budget de simulation et toute f-divergence convexe.",
-    "themes": [
-      "llm",
-      "politique-publique"
-    ],
-    "score": 4,
-    "nb_eco": 2,
-    "nb_ia": 2,
-    "auteurs": "Alexey Kurennoy, Ramil Yarullin, Fergal Reid",
-    "signal": false,
-    "llm": "gemini-3.6-flash",
-    "resume_en": "Combining reward-specific policies at inference time allows large language models to manage multi-reward trade-offs without costly retraining, though standard next-token probability combinations introduce sampling bias relative to the target response distribution. Mathematical analysis demonstrates that an independence Metropolis-Hastings correction produces an output distribution at least as close to the target target distribution as sampling-importance-resampling under every convex f-divergence for any given rollout budget.",
-    "angle_eco_en": "Combining reward-specific policies at inference time by multiplying next-token probabilities introduces sampling bias relative to the target distribution over complete responses, a problem that an iterative Metropolis-Hastings correction reduces at least as effectively as sampling-importance-resampling across all rollout budgets."
   }
 ]

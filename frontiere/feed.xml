@@ -6,6 +6,20 @@
     <description>Veille automatisee IA, economie et machine learning, selon des criteres thematiques definis par un economiste.</description>
     <language>fr-ca</language>
     <item>
+      <title>Neural Space Programming: Compiling Natural Language into Biological Neural System</title>
+      <link>https://arxiv.org/abs/2612.50985v1</link>
+      <guid isPermaLink="false">arxiv-2612.50985v1</guid>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Les auteurs introduisent la programmation d'espace neural, une approche dans laquelle des modèles de langage de pointe traduisent des descriptions comportementales écrites en systèmes neuraux biologiques simulés autonomes, permettant aux modèles GPT et Gemini de synthétiser des circuits complets pour l'apprentissage olfactif, la navigation et la marche sans entraînement par gradient, avec une précision moyenne de 87,2% et 75,7% selon les tâches. Ces circuits compilés produisent des réseaux clairsemés et auditables dont les sous-circuits identifiables peuvent être modifiés directement dans l'espace des poids pour altérer un comportement unique, en ajouter un nouveau ou être transplantés entre systèmes indépendants sans réentraînement.</description>
+    </item>
+    <item>
+      <title>Markov Perfect Industry Dynamics with Deep Learning</title>
+      <link>https://arxiv.org/abs/2612.49269v1</link>
+      <guid isPermaLink="false">arxiv-2612.49269v1</guid>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Les auteurs développent une méthode d'apprentissage profond permettant de résoudre l'équilibre de Markov parfait dans des oligopoles dynamiques avec de nombreuses entreprises hétérogènes, en exploitant la capacité des réseaux de neurones à apprendre les fonctions de valeur et de politique d'équilibre tout en préservant la structure informationnelle du modèle original. Ils appliquent cette méthode au modèle d'échelle de qualité canonique pour réexaminer deux questions économiques : l'information que les entreprises doivent suivre sur leurs concurrents pour prendre des décisions d'investissement quasi optimales, et les implications en matière de bien-être de la tarification du carbone dans l'industrie cimentière américaine.</description>
+    </item>
+    <item>
       <title>The Limits of AI Trading</title>
       <link>https://www.nber.org/papers/w36170#fromrss</link>
       <guid isPermaLink="false">nber-https-www-nber-org-papers-w36170-fromrss</guid>
@@ -200,20 +214,6 @@
       <guid isPermaLink="false">fmi-10-5089-9798229068949-001</guid>
       <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
       <description>À partir d'une base de données couvrant plus de 7 800 réformes fiscales dans l'ensemble des pays de l'OCDE de 1990 à 2025, l'étude montre que le mécontentement suscité par les hausses d'impôts est moindre lorsque celles-ci ciblent l'assiette plutôt que les taux, concernent des prélèvements directs et ne visent pas la consolidation budgétaire. Par ailleurs, l'accueil initial de l'opinion publique constitue un indicateur fiable de la crédibilité de la mesure, prédisant sa mise en œuvre réussie et un risque réduit d'annulation, sans qu'un sentiment négatif ne se traduise inévitablement par des pertes électorales.</description>
-    </item>
-    <item>
-      <title>Pricing Artificial Intelligence</title>
-      <link>https://doi.org/10.5089/9798229064125.001</link>
-      <guid isPermaLink="false">fmi-10-5089-9798229064125-001</guid>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-      <description>À la suite du lancement de ChatGPT en novembre 2022, les entreprises américaines exposées à l'intelligence artificielle ont enregistré des rendements anormaux élevés et persistants, partiellement validés par leurs bénéfices ultérieurs. À l'inverse, la réaction en Europe a été plus modérée et moins liée aux bénéfices à court terme, ce qui est cohérent avec un choc de récit technologique ayant accéléré la réévaluation de la rentabilité future.</description>
-    </item>
-    <item>
-      <title>Algorithms for Predictive Analytics: Communication, Privacy and Weights</title>
-      <link>https://www.nber.org/papers/w36078#fromrss</link>
-      <guid isPermaLink="false">nber-https-www-nber-org-papers-w36078-fromrss</guid>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
-      <description>Les auteurs proposent les poids de prédiction, une mesure transparente évaluant la contribution de chaque observation du jeu d'entraînement à la génération d'une prédiction pour des méthodes économétriques et d'apprentissage automatique. En utilisant des données de l'industrie cinématographique et du marché immobilier, l'étude montre que ces poids permettent de comprendre l'extraction d'information par les algorithmes et d'évaluer leur crédibilité sans en dévoiler les détails techniques complexes.</description>
     </item>
   </channel>
 </rss>

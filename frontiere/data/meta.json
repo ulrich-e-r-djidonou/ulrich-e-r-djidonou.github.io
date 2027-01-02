@@ -1,8 +1,8 @@
 {
-  "derniere_mise_a_jour": "2026-12-31",
-  "nb_entrees_flux": 86,
+  "derniere_mise_a_jour": "2027-01-02",
+  "nb_entrees_flux": 87,
   "compte_par_theme": {
-    "inference-causale": 12,
+    "inference-causale": 13,
     "llm": 52,
     "prevision": 15,
     "travail-emploi": 28,
@@ -25,8 +25,8 @@
     "2026-07": 61,
     "2026-08": 379,
     "2026-09": 402,
-    "2026-10": 460,
+    "2026-10": 461,
     "2026-11": 433,
-    "2026-12": 389
+    "2026-12": 421
   }
 }
